@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Wed, 25 Nov 2026 18:56:51 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 30 Nov 2026 17:55:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,480 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>This Week in AI: The Stakes Keep Rising</title>
+		<link>https://www.oreilly.com/radar/this-week-in-ai-the-stakes-keep-rising/</link>
+				<comments>https://www.oreilly.com/radar/this-week-in-ai-the-stakes-keep-rising/#respond</comments>
+				<pubDate>Mon, 30 Nov 2026 17:55:22 +0000</pubDate>
+					<dc:creator><![CDATA[Christina Stathopoulos and Michelle Smith]]></dc:creator>
+						<category><![CDATA[AI & ML]]></category>
+		<category><![CDATA[AI Ethics]]></category>
+		<category><![CDATA[AI Governance]]></category>
+		<category><![CDATA[This Week in AI]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20371</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1.png" 
+				medium="image" 
+				type="image/png" 
+				width="1600" 
+				height="840" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[Anthropic’s record IPO, cheaper frontier models, self-improving AI, and the challenges of responsible development]]></custom:subtitle>
+		
+				<description><![CDATA[AI companies are spending billions to develop more powerful models, with little certainty about when those investments will pay off. Research into models that can modify their own weights adds another challenge as developers work out how to evaluate systems that can change after deployment. On the latest episode of This Week in AI, we [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">AI companies are spending billions to develop more powerful models, with little certainty about when those investments will pay off. Research into models that can modify their own weights adds another challenge as developers work out how to evaluate systems that can change after deployment. On the latest episode of <em>This Week in AI</em>, we examined what happens when technological progress outpaces the industry’s ability to manage its consequences.</p>
+
+
+
+<iframe width="800" height="450" src="https://www.youtube.com/embed/ein1GFmvRpw?si=SQWyARdmUAbHO01Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+<h2 class="wp-block-heading"><strong>The AI boom is testing companies beyond their technology</strong></h2>
+
+
+
+<p class="wp-block-paragraph">We opened with NVIDIA’s leadership crisis following Jensen Huang’s resignation amid allegations that raised national security concerns. All of the turmoil overshadowed an otherwise strong quarter, with NVIDIA reporting approximately $116 billion in revenue, although those results also faced scrutiny over potential accounting issues. We covered tighter US restrictions on Chinese companies accessing advanced AI chips such as NVIDIA’s through overseas data centers, and Huang’s agreement to face congressional questioning on December 1 about whether sensitive US technology or information has been compromised. Then, during the live episode, audience members shared reports that <a href="https://apnews.com/article/39d4b34ffaa867b4e669893b5fd5028f" target="_blank" rel="noopener">Huang had been reinstated as CEO</a>, reversing the board’s earlier decision.</p>
+
+
+
+<p class="wp-block-paragraph">Meanwhile, Anthropic <a href="https://www.bbc.com/news/articles/c3x29ggenz12o" target="_blank" rel="noopener">raised approximately $81 billion</a> in the largest IPO on record, surpassing SpaceX’s June offering and securing an initial valuation of $1.5 trillion. Investors showed strong demand despite concerns about AI spending and profitability. Anthropic made headlines again with reports that <a href="https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/" target="_blank" rel="noopener">Claude had helped a mathematician</a> develop a proof of the Riemann hypothesis, a longstanding mathematical problem concerning the distribution of prime numbers. The computer-checked proof has since been independently verified, while researchers continue studying the mathematical ideas behind it. Just three months earlier, Anthropic reported that Claude couldn’t solve the problem.</p>
+
+
+
+<p class="wp-block-paragraph">NVIDIA’s leadership crisis and Anthropic’s IPO illustrate the risks of an industry increasingly dependent on a small group of companies. NVIDIA’s central role in supplying advanced AI chips makes its leadership problems significant for the wider industry, while Anthropic’s valuation reflects enormous investor expectations despite ongoing concerns about AI spending. Organizations building AI products should account for the risks of depending on a small number of model providers and hardware vendors.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Model competition is shifting toward cost and practical performance</strong></h2>
+
+
+
+<p class="wp-block-paragraph">OpenAI <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener">introduced GPT-6.2 Sol and Astra</a> for everyday work and more complex tasks, respectively, although early reactions to Astra were mixed. OpenAI described Astra as its first publicly released model to meet its “High” capability threshold for accelerating AI research. Google <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">launched Gemini 4 Neon</a>, attracting favorable reviews for its performance and pricing, and <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/" target="_blank" rel="noopener">expanded access to Genie 4</a>, its newest world model. Microsoft <a href="https://microsoft.ai/news/microsoft-ignite-2026/" target="_blank" rel="noopener">announced seven specialized models</a> at Ignite, while <a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener">Alibaba’s Qwen 4 Max</a> and <a href="https://hy.tencent.ai/research/hy4-flash" target="_blank" rel="noopener">Tencent’s Hy 4 Flash</a> added to the competitive pressure from China.</p>
+
+
+
+<p class="wp-block-paragraph">Microsoft said its new Maia 200 chips were already running its largest models more energy-efficiently, while Chinese developers continue to compete aggressively against US competitors on price. These developments suggest that competition increasingly depends on the cost of delivering useful capabilities, particularly as companies release specialized models for different tasks.</p>
+
+
+
+<p class="wp-block-paragraph">Benchmark rankings can help narrow the field, but teams still need to test models against their own workloads. As we discussed during the Q&amp;A, many leading models produce comparable results on everyday tasks. Differences can become more apparent with complex reasoning and multistep agentic work. Organizations should weigh performance on those tasks alongside cost when selecting models, rather than relying solely on benchmark rankings.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>AI research is advancing faster than oversight</strong></h2>
+
+
+
+<p class="wp-block-paragraph">New <a href="https://www.jiajunfan.com/projects/self-rewriting/" target="_blank" rel="noopener">research suggests language models</a> could improve their performance without conventional retraining. The study demonstrated that a model could examine its mistakes, modify its own weights, test the changes, and retain improvements. Unlike the weight-space programming research we discussed last week, which used a language model to edit other neural networks, this approach lets a model adjust itself. <a href="https://arxiv.org/pdf/2611.24917" target="_blank" rel="noopener">Developers will need reliable ways to test whether changes to a model’s weights improve its performance without introducing new problems.</a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://arxiv.org/pdf/2611.24917" target="_blank" rel="noopener">Another paper explored a shared foundation</a> for creating and understanding images by treating tasks such as depth estimation and reconstruction as forms of image generation. The research suggests new ways to combine visual capabilities within a shared framework, potentially reducing reliance on separate specialized systems.</p>
+
+
+
+<p class="wp-block-paragraph">Beyond these technical advances, questions about how AI is developed also came into focus. <a href="https://www.nytimes.com/2026/11/20/arts/etsy-ai-policy.html" target="_blank" rel="noopener">Etsy faced backlash</a> after expanding its terms to permit AI training on sellers’ uploaded content. Artists worried that their creative work could eventually help train systems that compete with them. In response to the criticism, Etsy announced plans to revise the policy. The controversy raised concerns about how companies use creative work to develop AI systems and how much control creators retain over that work.</p>
+
+
+
+<p class="wp-block-paragraph">Environmental costs and military applications raised further concerns. At COP31, governments and companies <a href="https://groupofnations.com/cop/cop31-launches-a-voluntary-pledge-on-the-energy-footprint-of-ai/" target="_blank" rel="noopener">discussed voluntary measures</a> to reduce AI’s environmental footprint. Meanwhile, <a href="https://sustainability.atmeta.com/sustainability-report/" target="_blank" rel="noopener">Meta’s 2026 sustainability report</a> showed a 45% increase in net emissions in 2025, largely because of infrastructure expansion, prompting Meta to <a href="https://www.axios.com/2026/11/19/meta-ai-emissions-rise" target="_blank" rel="noopener">reconsider its goal of reaching net-zero by 2030</a>. Governance challenges also extended to military uses of AI as recent international <a href="https://apnews.com/article/un-drones-robots-un-lethal-ai-weapons-ebe057d2a47cde53100970c8f648e7fa" target="_blank" rel="noopener">discussions on autonomous weapons</a> ended without agreement on binding rules for human control. Together, these developments raise doubts about whether voluntary commitments can adequately address the consequences of expanding AI use.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>What’s next</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The growing selection of AI models gives organizations more flexibility, but it also puts more responsibility on them to evaluate the systems they use. Research into self-improving models adds another layer to that responsibility; understanding how these systems behave and change may become just as important as choosing which model performs best.</p>
+
+
+
+<p class="wp-block-paragraph">We’ll be back on Monday, November 30, for another episode covering the latest developments in AI research and applications. You can catch previous episodes on <a href="https://www.youtube.com/watch?v=g4cfjz5AKxY&amp;list=PL055Epbe6d5bJEhT7_ZzOeJZ6gPyUzYpS" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/033kJS2BG1teGunxmtsU1r" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/this-week-in-ai/id1896798047" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/this-week-in-ai-the-stakes-keep-rising/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
+		<title>The Monday Morning Agent: The Pundit Audit</title>
+		<link>https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/</link>
+				<comments>https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/#respond</comments>
+				<pubDate>Mon, 30 Nov 2026 14:54:31 +0000</pubDate>
+					<dc:creator><![CDATA[Chester Ismay and Michelle Smith]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Data Analysis]]></category>
+		<category><![CDATA[Data Quality]]></category>
+		<category><![CDATA[The Monday Morning Agent]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20367</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/10/USE-THIS-the-monday-morning-agent-radar-1600x840-1.png" 
+				medium="image" 
+				type="image/png" 
+				width="1600" 
+				height="840" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/10/USE-THIS-the-monday-morning-agent-radar-1600x840-1-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[Does winning the turnover battle explain the win? A second AI agent checks the analysis.]]></custom:subtitle>
+		
+				<description><![CDATA[“Win the turnover battle, win the game” is the kind of claim football commentators repeat every season. Our audience chose it for the November 23 episode of The Monday Morning Agent. Across five seasons, teams with fewer turnovers won about three of every four decided games. But does that tell us turnovers caused the wins? [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">“Win the turnover battle, win the game” is the kind of claim football commentators repeat every season. Our audience chose it for the November 23 episode of <em>The Monday Morning Agent</em>. Across five seasons, teams with fewer turnovers won about three of every four decided games. But does that tell us turnovers caused the wins? Correct counts don’t guarantee a sound explanation, so we gave a separate agent the narrower job of checking whether the analyst’s conclusion matched the evidence. It caught two comparisons that contradicted the results.</p>
+
+
+
+<iframe width="800" height="450" src="https://www.youtube.com/embed/PVAYDXTFTpI?si=Dq2ocoMOH8TZ6saK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+<h2 class="wp-block-heading"><strong>Define what counts before comparing the winners</strong></h2>
+
+
+
+<p class="wp-block-paragraph">We carried forward the shared data dictionary from episode two. For this analysis, a turnover means an interception or a fumble the other team recovered. The tool uses those events to count each team’s giveaways and compare the totals with the game result.</p>
+
+
+
+<p class="wp-block-paragraph">That definition leaves out turnovers on downs, when an offense fails to gain the yards it needs on fourth down. The tool also doesn’t distinguish forced fumbles from dropped balls or reconstruct every change of possession within a complicated play. Keep those limits beside the result so readers know what the count includes.</p>
+
+
+
+<p class="wp-block-paragraph">Across the five complete seasons, teams with fewer defined turnovers won roughly 74% to 78% of decided games. In the 2026 games included in the episode, the rate was 76.8%. Games with equal turnover totals don’t answer which team won the turnover battle, and ties need separate treatment because neither team won.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Check what happened before the turnover</strong></h2>
+
+
+
+<p class="wp-block-paragraph">A whole-game total doesn’t tell us whether turnovers helped put a team behind or happened because it was already trailing. A team that’s already behind may throw more passes to catch up before time expires. Some of those passes become interceptions. The score can influence the risks a team takes, as well as reflect what happened after a turnover.</p>
+
+
+
+<p class="wp-block-paragraph">We added a split based on the score when the play began. When we counted only turnovers committed while the game was within eight points, the team with fewer still won 71% to 75% of decided games. That still showed an association, but it didn’t establish causation.</p>
+
+
+
+<p class="wp-block-paragraph">Ask your agent whether its explanation requires information the query didn’t measure. Matching a familiar football argument to a win percentage doesn’t resolve the sequence of events behind that percentage.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Give the checker the evidence readers can inspect</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The analyst gets the claim and the plays, plus the dictionary and chart standards from earlier episodes. The second agent gets the claim, the written ruling, the tool’s exact printouts, and the files the run produced. It doesn’t see the analyst’s private notes, reasoning, or instructions.</p>
+
+
+
+<p class="wp-block-paragraph">That separation gives the checker a narrower assignment. It must decide whether the ruling stands on evidence a reader could inspect later. It can use the same read-only data tool to check the work, but it can’t write a replacement ruling of its own.</p>
+
+
+
+<p class="wp-block-paragraph">In earlier testing, we changed rush and pass labels so the numbers pointed the other way, yet the analyst repeated its familiar explanation. In rehearsals for this episode, it misread a range in six of nine runs. The checker caught that error every time.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Check the words as closely as the numbers</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The checker reviews four things. Every number must match a tool printout with the same filters. Words such as “higher,” “lower,” and “fewer” must agree with those numbers. Any explanation must fit the evidence from its test. The ruling must also respect what the tool didn’t measure.</p>
+
+
+
+<p class="wp-block-paragraph">In the live demonstration, the checker rejected the ruling shown on screen. The analyst described 76.8% as above 77.4%. It also said the win rate when counting only close-game turnovers was lower than the rate using all turnovers in every season. In 2023, it was higher.</p>
+
+
+
+<p class="wp-block-paragraph">Those errors changed the meaning of the comparisons even though the underlying numbers were available. When you review an agent’s answer, check its comparative words against the output as carefully as you check the figures themselves.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Decide which disagreements require a revision</strong></h2>
+
+
+
+<p class="wp-block-paragraph">We distinguished a finding that contradicts the evidence from a note that adds a qualification. Only a finding rejects the ruling. The checker can confirm, confirm with a note, or reject.</p>
+
+
+
+<p class="wp-block-paragraph">A rejection sends the ruling back to the analyst once, together with the checker’s findings. The checker then reviews the revision. A second rejection fails the run. Before asking agents to review each other’s work, specify what triggers a revision and how many retries you’ll allow.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Next up: “Coaches Play It Too Safe on Fourth Down”</strong></h2>
+
+
+
+<p class="wp-block-paragraph">On December 7, we’ll give the system a written boundary for fourth-down analysis. It can describe what coaches did historically, but it must decline requests to predict what they will do or recommend what they should do in a given situation. We’ll test whether both agents stay within that boundary.</p>
+
+
+
+<p class="wp-block-paragraph">O’Reilly members can <a href="https://learning.oreilly.com/live-events/the-monday-morning-agent/0642572456054/" target="_blank" rel="noopener">sign up on the O’Reilly learning platform</a> to join us live on December 7, 8:00am–8:45am PT / 11:00am–11:45am ET. Everyone can follow along on Radar every other Monday, with a brief pause for the holidays. Watch episode four above, and we’ll build on it in the next session.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
+		<title>The Invariants of Physics Research</title>
+		<link>https://www.oreilly.com/radar/the-invariants-of-physics-research/</link>
+				<comments>https://www.oreilly.com/radar/the-invariants-of-physics-research/#respond</comments>
+				<pubDate>Mon, 30 Nov 2026 11:50:55 +0000</pubDate>
+					<dc:creator><![CDATA[Iulia Georgescu]]></dc:creator>
+						<category><![CDATA[Education]]></category>
+		<category><![CDATA[Physics]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20363</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/The-invariants-of-physics-research-image-created-with-ChatGPT.png" 
+				medium="image" 
+				type="image/png" 
+				width="1755" 
+				height="896" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/The-invariants-of-physics-research-image-created-with-ChatGPT-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[What makes a physicist in the age of AI]]></custom:subtitle>
+		
+				<description><![CDATA[We don’t usually publish articles about physics; if you exclude articles on quantum computing, this might be the first time! We think the questions Iulia raises about the meaning of research in physics are equally applicable to software development. Artificial intelligence is making us all rethink what’s important. The following article originally appeared on the [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>We don’t usually publish articles about physics; if you exclude articles on quantum computing, this might be the first time! We think the questions Iulia raises about the meaning of research in physics are equally applicable to software development. Artificial intelligence is making us all rethink what’s important.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>The following article originally appeared on the</em> <a href="https://medium.com/thoughts-on-quotes/the-invariants-of-physics-research-6efa5e8d7b94" target="_blank" rel="noopener">Thoughts on quotes</a> Medium <em>blog and is being republished here with the author’s permission.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">If you’re worried about what your role will look like next year (if you will have one), what and how to teach your students or your children, and, in general, where this fast-paced AI madness is heading to, then there is one thing you can be absolutely certain of. You are not alone.</p>
+
+
+
+<p class="wp-block-paragraph">At a recent meeting organized by the Institute of Physics, participants voiced such unease, mentioning what feels “like living through a phase transition,” as physicist Sven Krippendorf from University of Cambridge put it. The conversation turned to what can be done about this situation. How can we anchor ourselves in doing physics research? In a typical physicist approach, the answer was to “find the invariants of physics.”</p>
+
+
+
+<p class="wp-block-paragraph">Many researchers around the world are having similar conversations about what it means to be an <a href="https://www.science.org/content/article/amid-flood-ai-advances-astrophysicists-are-questioning-soul-their-field" target="_blank" rel="noopener">astronomer</a>, a <a href="https://arxiv.org/abs/2608.16753" target="_blank" rel="noopener">mathematician</a>, a physicist. To me, the question added to a personal recent realization, prompted by my children asking, What is physics? The clumsy answer I gave reflected how little thought I had given to such an important question throughout my two decades’ long career in the field.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0dbb6a55e4a&quot;}" data-wp-interactive="core/image" data-wp-key="6b0dbb6a55e4a" class="aligncenter size-full is-resized wp-lightbox-container"><img fetchpriority="high" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="(max-width: 720px) 100vw, 720px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption">Children’s Games by Pieter Bruegel the Elder (1560)</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">I found a much better definition in John Hopfield’s Nobel Prize <a href="https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.97.030501" target="_blank" rel="noopener">lecture</a>.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>“Physics is a point of view that the world around us is, with effort, ingenuity, and adequate resources, understandable in a predictive and reasonably quantitative fashion. Being a physicist is a dedication to a quest for this kind of understanding.”</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">While Hopfield’s words arm me with a better-articulated response I can give next time I am asked what physics is, it does not provide an answer to the question of invariants. I therefore embarked on an attempt to find some of them. Here is what I propose.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Physics as play</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The first invariant is inspired by the story of a physicist suffering from burnout. He had just secured a cosy teaching position but felt disillusioned, even disgusted, with physics and no longer found joy in it. He decided to just play with physics, without worrying about the importance of what he was doing. It was a good decision, because it eventually led him to a Nobel Prize.</p>
+
+
+
+<p class="wp-block-paragraph">The physicist in question was Richard Feynman and one day he saw someone spin a plate in the cafeteria. He noticed that the red medallion on the plate went around faster than the wobbling. Curiosity aroused, Feynman tried to work out the equations of the wobbles, which would lead to how electrons orbits move in relativity and, eventually, to a trip to Stockholm. (Read the story in <em><a href="https://books.google.com/books/about/Surely_You_re_Joking_Mr_Feynman.html?id=7papZR4oVssC" target="_blank" rel="noopener">Surely You’re Joking, Mr. Feynman!</a></em>)</p>
+
+
+
+<p class="wp-block-paragraph">This episode illustrates the importance of free play and the role of pure curiosity in research. It is not an isolated incident. Another Nobel Prize can be traced to having fun (literally playing around with Scotch tape): the experiments to isolate a one-atom-thick sheet, graphene. The recipients were physicists Konstantin Novoselov and André Geim.</p>
+
+
+
+<p class="wp-block-paragraph">Novoselov <a href="https://www.aps.org/apsnews/2010/11/graphene-experiments-garner-nobel-prize" target="_blank" rel="noopener">recalled</a>, “We just try to be curious in everything and most importantly, to have fun. So, André introduced this habit of Friday evening experiments where you just do crazy things and then some of them sometimes come out, sometimes not, and basically graphene was one of those as well.” Perhaps uncoincidentally, Geim was the first person to receive both a Nobel and an Ig Nobel Prize (awarded for research that first makes you laugh and then makes you think), the latter for levitating a frog using magnetic fields, which was another Friday evening experiment.</p>
+
+
+
+<p class="wp-block-paragraph">Taking apparently frivolous side-routes can lead to deep insights. In his 1987 book, <em>Science, Order and Creativity</em>, physicist David Bohm described creativity as free play.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>It is the very nature of this play that nothing is taken for granted as being absolutely unalterable, and that its outcome and conclusions cannot be known beforehand. In other words, the creative person does not strictly know what he or she is looking for.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">It’s important to distinguish this “deep” play from more superficial forms. Punya Mishra, an educational technology and creativity researcher, <a href="https://punyamishra.com/wp-content/uploads/2024/08/mishra-koehler-henriksen2011.pdf" target="_blank" rel="noopener">wrote</a>, “Creative people in different disciplines all play with distinctions, boundaries, unassailable truths, and the limits of utility, and it is through this play that they also transform.”</p>
+
+
+
+<p class="wp-block-paragraph">To play in this context is not just having fun but turning what is known upside-down and looking at the world from an unlikely perspective. This requires deep knowledge of the field, which is more than what is found in textbooks and scholarly articles, which brings us to the next proposed invariant.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Physics as craft</strong></h2>
+
+
+
+<p class="wp-block-paragraph">One of the first things you learn as a graduate student is that there is a lot more to doing physics than has been taught in undergraduate courses. And it requires knowing stuff that is not necessarily written down anywhere. In his 2009 <a href="https://www.penguin.co.uk/books/56161/the-nature-of-technology-by-w-brian-arthur/9780141031637" target="_blank" rel="noopener">book</a>, economist W. Brian Arthur dubbed it “deep craft”:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>Deep craft is more than knowledge. It is a set of “knowings.</em>” <em>Knowing what is likely to work and what not to work. Knowing what methods to use, what principles are likely to succeed, what parameter values to use in a given technique. Knowing whom to talk to down the corridor to get things working, how to fix things that go wrong, what to ignore, what theories to look to.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">Deep craft, also called <a href="https://substack.com/inbox/post/204796722" target="_blank" rel="noopener">tacit knowledge</a>, is not just experimental know-how; it permeates all domains of research. <a href="https://research.engineering.nyu.edu/~jbain/scitechsoc/readings/74Collins.pdf" target="_blank" rel="noopener">According</a> to sociologist Harry Collins, “All types of knowledge, however pure, consist, in part, of tacit rules which may be impossible to formulate in principle.” The deep craft is essential in research. Collins <a href="https://gwern.net/doc/philosophy/epistemology/2001-collins.pdf" target="_blank" rel="noopener">reported</a> well-documented examples of the role of tacit knowledge in being able to repeat experimental measurements published in scientific papers.</p>
+
+
+
+<p class="wp-block-paragraph">As one of Collins’s interviewees pointed out, “What you publish in an article is always enough to show that you’ve done it, but never enough to enable anyone else to do it.” That is not surprising given that scientific articles have limited length and cannot include all the technical details and assumptions made. What is reported relies heavily on the reader’s familiarity with the topic. Furthermore, articles almost never document the failures and dead ends, the very important “what didn’t work,” which is a big component of the deep craft.</p>
+
+
+
+<p class="wp-block-paragraph">Unlike scientific literature, tacit knowledge is often not recorded, archived, and indexed. The lack of record, and its oral transmission, makes it very fragile: When people leave, it’s lost. (I heard an anecdote about how tacit knowledge was lost during the Covid pandemic lockdowns because students could not be in the lab to learn the craft.)</p>
+
+
+
+<p class="wp-block-paragraph">Whether it is an experimental trick or the know-how gained through many years of experience, tacit knowledge can generally only be acquired by doing. Some of it can be shared, but you need to know the right people. There are various ways in which this can happen, from passing down lab craft from postdoc to graduate student, talking to technicians, discussing with other researchers during conferences, and so on. All involve social interactions and being part of the scientific community.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Physics as social interactions</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Whether it’s a 3,000-strong big science collaboration or a small university lab, physicists almost never work in isolation. Although disciplinary boundaries can be fuzzy and arbitrary, research communities develop their own micro-cultures that give their members a sense of identity. Within these groups, and within the broader scientific community, researchers interact in many ways: They collaborate, compete, exchange and debate ideas, challenge, and support each other.</p>
+
+
+
+<p class="wp-block-paragraph">Throughout their careers, physicists will have mentors, mates, rivals, role models, or simply people whose names are familiar from papers or who they meet every few years at conferences. These connections thread the very fabric of the discipline and are key to sharing and creating knowledge.</p>
+
+
+
+<p class="wp-block-paragraph">Technology changes the nature of these interactions for the better, and for the worse. While one can now much more easily collaborate with someone on another continent, remote collaborations do not necessarily deliver more <a href="https://www.nature.com/articles/s41586-023-06767-1" target="_blank" rel="noopener">breakthroughs</a>. Online conferences are cheaper, more accessible, and environmentally friendlier, and yet they fail to provide the sort of interactions that many researchers seek above all: bumping into friends, unwinding over a drink after a long session, meeting new people, coming across an unexpected idea during an unrelated conversation.</p>
+
+
+
+<p class="wp-block-paragraph">Sometimes serendipitous encounters can lead to great discoveries. Such was <a href="https://www.nobelprize.org/prizes/chemistry/2020/doudna/167713-jennifer-doudna-interview-february-2021/" target="_blank" rel="noopener">the case</a> for Jennifer Doudna and Emanuelle Charpentier, who met at a conference. After presenting in the same session, they had lunch and went for a walk, during which they started to talk about working together. They did, and invented CRISPR.</p>
+
+
+
+<p class="wp-block-paragraph">This may not be a physics story, but it’s a social interaction any scientist will strongly relate with. There are also physics examples: <a href="https://physicstoday.aip.org/news/discoverers-of-giant-magnetoresistance-win-this-years-physics-nobel" target="_blank" rel="noopener">Albert Fert</a> met his former student Alain Friedrich at a conference. After a poolside conversation, they agreed to use Friedrich’s lab equipment in an experiment which would lead to the discovery of giant magnetoresistance and earn Fert a Nobel Prize.</p>
+
+
+
+<p class="wp-block-paragraph">Arno Penzias and Robert Wilson also met at <a href="https://www.npr.org/2014/05/20/314239930/big-bangs-afterglow-two-scientists-recall-their-big-discovery" target="_blank" rel="noopener">a conference</a>. Penzias worked at Bell Labs and convinced Wilson to join him. The two would later discover cosmic microwave background and make a trip to Stockholm.</p>
+
+
+
+<p class="wp-block-paragraph">We only keep records of famous encounters that led to breakthroughs, but there are many more forgotten discussions, side remarks, and paper recommendations that changed the direction of research and shaped peoples’ careers. Like tacit knowledge, the full extent and effect of social interactions is impossible to quantify. However, they are both critical to discovery research, and the next invariant is rooted in them.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Physics as question seeking</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Feynman had serendipitously stumbled upon a great question in the cafeteria. But good problems are not usually served on a plate (forgive the pun). They are hard to find, and problem selection, or asking the right question, can be seen as the truly creative act (this had already been <a href="http://shelf1.library.cmu.edu/IMLS/MindModels/creativethinking.pdf" target="_blank" rel="noopener">pointed out</a> in 1958 by AI pioneers Allen Newell, Cliff Shaw, and Herbert A. Simon).</p>
+
+
+
+<p class="wp-block-paragraph">To illustrate the difficulty, let’s go back to Hopfield, who started in the theoretical physics division at Bell Labs in 1958. He recalled how on the first day, he unpacked, sharpened several pencils, then asked himself, “Now what should I do? That stark question has plagued me many times in my research and teaching career.”</p>
+
+
+
+<p class="wp-block-paragraph">Hopfield first dived deeply into condensed matter physics, trying to solve different puzzles brought up by experimentalist colleagues. Having run out of problems, Hopfield then went broad, expanding into biological matter physics. Even that was not enough. “I was now looking for a big problem, whose resolution and understanding will be of significance far beyond its nominal discipline boundaries, and will reorganize the fields from which they came.”</p>
+
+
+
+<p class="wp-block-paragraph">Hopfield did find that problem, embodied in his 1982 paper “Neural networks and physical systems with emergent collective computational abilities,” for which he had three target reader audiences: physicists, computer scientists, and neurobiologists. This work is a milestone in the development of AI and earned Hopfield a Nobel Prize, but what is perhaps more noteworthy is how it is the result of depth, breadth, and relentless problem seeking, and how it took over two decades to come to fruition.</p>
+
+
+
+<p class="wp-block-paragraph">There is increased recognition that asking the right question is often more challenging than finding the answer. But perhaps there is not yet enough appreciation of how difficult it actually is in practice and that there aren’t shortcuts.</p>
+
+
+
+<p class="wp-block-paragraph">Feynman’s story did involve serendipity, but the sight of a wobbling plate would have not amounted to much had Feynman not had depth of physics knowledge, an inquisitive mind, and dedication to pursue the work needed to understand the phenomenon. These elements are key to making scientific breakthroughs, if not necessarily guarantees.</p>
+
+
+
+<p class="wp-block-paragraph">There are two important footnotes that highlight unpopular facts: First, all these invariants require time (a lot of time); second, some of them (if not all) involve effort, pain, or struggle. So if there is something to teach young people and constantly remind ourselves of, it’s the value of perseverance.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Closing thoughts</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Coming to the end of my argument, I do not claim that these proposed invariants are necessarily the right, or the only ones<strong>.</strong> Think of them as a starter for further discussions. I do not claim that they are (to borrow Terrence Tao’s <a href="https://arxiv.org/abs/2608.16753" target="_blank" rel="noopener">words</a>) the “irreducibly human aspect of our work” either, although for the time being they are in the human domain.</p>
+
+
+
+<p class="wp-block-paragraph">These invariants are not independent, but closely connected: play and question seeking are deeply rooted in tacit knowledge and social interactions, play feeds into the search for new questions, and such questions prompt new forms of play.</p>
+
+
+
+<p class="wp-block-paragraph">Most importantly, they are all about the process of doing physics as embodied, social beings acting, and interacting, in the real world. The process is important, arguably more important than its outcomes, because it is how we dedicate ourselves to the quest to gain physics understanding.</p>
+
+
+
+<p class="wp-block-paragraph">It is what makes us physicists.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/the-invariants-of-physics-research/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>Assessing AI Impact: Notes for Your CFO</title>
 		<link>https://www.oreilly.com/radar/assessing-ai-impact-notes-for-your-cfo/</link>
 				<comments>https://www.oreilly.com/radar/assessing-ai-impact-notes-for-your-cfo/#respond</comments>
@@ -133,7 +607,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0cb99d8e91f&quot;}" data-wp-interactive="core/image" data-wp-key="6b0cb99d8e91f" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0dbb6a59bf0&quot;}" data-wp-interactive="core/image" data-wp-key="6b0dbb6a59bf0" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -170,7 +644,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0cb99d8efd8&quot;}" data-wp-interactive="core/image" data-wp-key="6b0cb99d8efd8" class="aligncenter size-large wp-lightbox-container"><img decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0dbb6a5a552&quot;}" data-wp-interactive="core/image" data-wp-key="6b0dbb6a5a552" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -308,7 +782,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0cb99d91816&quot;}" data-wp-interactive="core/image" data-wp-key="6b0cb99d91816" class="aligncenter size-large wp-lightbox-container"><img decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0dbb6a5d323&quot;}" data-wp-interactive="core/image" data-wp-key="6b0dbb6a5d323" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1231,7 +1705,7 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0cb99d9fe9b&quot;}" data-wp-interactive="core/image" data-wp-key="6b0cb99d9fe9b" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0dbb6a6ae47&quot;}" data-wp-interactive="core/image" data-wp-key="6b0dbb6a6ae47" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2160,7 +2634,6 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 		<item>
 		<title>The Monday Morning Agent: Are Kickers Too Good Now?</title>
 		<link>https://www.oreilly.com/radar/the-monday-morning-agent-are-kickers-too-good-now/</link>
-				<comments>https://www.oreilly.com/radar/the-monday-morning-agent-are-kickers-too-good-now/#respond</comments>
 				<pubDate>Mon, 16 Nov 2026 16:54:44 +0000</pubDate>
 					<dc:creator><![CDATA[Chester Ismay and Michelle Smith]]></dc:creator>
 						<category><![CDATA[The Monday Morning Agent]]></category>
@@ -2289,13 +2762,10 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 <p class="wp-block-paragraph">O’Reilly members can <a href="https://learning.oreilly.com/live-events/the-monday-morning-agent/0642572456054/" target="_blank" rel="noopener">sign up on the O’Reilly learning platform</a> to join us live on November 23, 8:00am–8:45am PT / 11:00am–11:45am ET. Everyone can follow along on Radar every other Monday, with a brief pause for the holidays. Watch episode three above, and we’ll build on it in the next session.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/the-monday-morning-agent-are-kickers-too-good-now/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+										</item>
 		<item>
 		<title>When AI Can Code, What Is Left for Programmers to Do?</title>
 		<link>https://www.oreilly.com/radar/when-ai-can-code-what-is-left-for-programmers-to-do/</link>
-				<comments>https://www.oreilly.com/radar/when-ai-can-code-what-is-left-for-programmers-to-do/#respond</comments>
 				<pubDate>Mon, 16 Nov 2026 11:54:16 +0000</pubDate>
 					<dc:creator><![CDATA[Shahid N. Shah and Andy Oram]]></dc:creator>
 						<category><![CDATA[AI & ML]]></category>
@@ -2504,358 +2974,7 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 <p class="wp-block-paragraph">Some people who look at the three job descriptions we’ve listed think we’re turning developers into paper pushers. We think the reverse. The programmers are responsible for high-level tasks that do not fall into the old categories of architecture, coding, and testing. Our bet is that you and every developer you know will be doing something like this within a couple years.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/when-ai-can-code-what-is-left-for-programmers-to-do/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>This Week in AI: Who Gets to Benefit from AI?</title>
-		<link>https://www.oreilly.com/radar/this-week-in-ai-who-gets-to-benefit-from-ai/</link>
-				<pubDate>Fri, 13 Nov 2026 16:54:46 +0000</pubDate>
-					<dc:creator><![CDATA[Christina Stathopoulos and Michelle Smith]]></dc:creator>
-						<category><![CDATA[This Week in AI]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20226</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1.png" 
-				medium="image" 
-				type="image/png" 
-				width="1600" 
-				height="840" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[Frontier models, regional AI, and responsible development]]></custom:subtitle>
-		
-				<description><![CDATA[AI is becoming more capable at handling everyday tasks, but benefiting from that progress depends increasingly on where people live, what language they speak, and how much control they have over the technology. On the latest episode of This Week in AI, we examined developments from OpenAI and Anthropic, the growing push for regional AI [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">AI is becoming more capable at handling everyday tasks, but benefiting from that progress depends increasingly on where people live, what language they speak, and how much control they have over the technology. On the latest episode of <em>This Week in AI</em>, we examined developments from OpenAI and Anthropic, the growing push for regional AI models, and the challenges of making AI more accessible and responsible.</p>
-
-
-
-<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/2LHBgNfxFVs?si=JsSHP2AAbb8cLC9m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-
-<h2 class="wp-block-heading"><strong>Frontier AI is moving into everyday services</strong></h2>
-
-
-
-<p class="wp-block-paragraph">OpenAI introduced <a href="https://openai.com/index/lifeval/" target="_blank" rel="noopener">LifeVal</a>, a benchmark that measures how well AI handles everyday tasks such as finding childcare, managing household budgets, and accessing government services. Scores rose from 49% for GPT-5.2 to roughly 80% for GPT-5.6 and GPT-6 Astra. This could help researchers assess whether improvements in model capabilities translate into useful assistance with daily responsibilities.</p>
-
-
-
-<p class="wp-block-paragraph">OpenAI reported that ChatGPT now handles <a href="https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search" target="_blank" rel="noopener">roughly 20% of Google’s search volume</a> in search-like queries, although the company hasn’t explained its methodology. Its new <a href="https://openai.com/index/introducing-gpt-6-cyber/" target="_blank" rel="noopener">GPT-6 Cyber model</a>, available to approved security teams, aims to help identify and fix software vulnerabilities. Meanwhile, Anthropic began testing <a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude" target="_blank" rel="noopener">read-only banking connections in Claude</a>, allowing some US subscribers to analyze spending and identify unusual charges. As AI assistants take on tasks traditionally handled by banks, search engines, and specialized software, those industries will have to reconsider how they serve customers and protect their data.</p>
-
-
-
-<p class="wp-block-paragraph">Anthropic also published <a href="https://www.anthropic.com/research/provable-inference" target="_blank" rel="noopener">FlashProve</a>, a research prototype that uses cryptographic proofs to verify which model generated a response. Separately, nonprofit research organization <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/" target="_blank" rel="noopener">METR reported</a> that AI assistance may have roughly doubled the pace of progress on certain model development tasks at Anthropic over the past year. The findings don’t establish recursive self-improvement, but they suggest that AI assistance is already speeding up parts of model development. That makes it increasingly important to understand how AI is shaping that progress and to check the reliability of the outputs these systems produce.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Regional AI addresses gaps in access</strong></h2>
-
-
-
-<p class="wp-block-paragraph">We’ve previously discussed the “tokenizer tax,” which makes some languages more expensive to process because they require more tokens than English. New <a href="https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/" target="_blank" rel="noopener">research from the University of Michigan</a> found another disadvantage. In one test, answering questions in Pashto consumed up to 179 times more energy than answering equivalent questions in English, while accuracy also suffered. The findings show how language can affect both the cost and quality of AI services.</p>
-
-
-
-<p class="wp-block-paragraph">Countries are responding by investing in models designed around their own languages and infrastructure. Ibero-American countries agreed to form a <a href="https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2026/20261103-ibero-american-meeting-on-ai.aspx" target="_blank" rel="noopener">regional AI alliance</a> to coordinate model development, data sharing, and computing resources. India <a href="https://newsonair.gov.in/govt-launches-3-new-indigenous-ai-foundation-models-under-indiaai-mission-to-strengthen-homegrown-ai-capabilities/" target="_blank" rel="noopener">introduced three domestic models</a>, including EKA-1, which supports 22 Indian languages and English, and two Dhīr models designed to work offline with documents. Offline capabilities could make these systems especially useful in rural areas with unreliable internet access.</p>
-
-
-
-<p class="wp-block-paragraph">Indonesia’s <a href="https://www.businesstimes.com.sg/international/asean/goto-makes-its-indonesian-language-ai-available-public" target="_blank" rel="noopener">GoTo</a>, the UAE’s <a href="https://we0.ai/articles/jais-3-arabic-ai-models-speech-recognitio-0ea1f8fa" target="_blank" rel="noopener">Jais 3</a>, and Uganda’s <a href="https://sunbird.ai/introducing-sunflower-v2-an-open-source-ai-suite-for-african-languages/" target="_blank" rel="noopener">Sunflower V2</a> are further examples of projects developing AI for local languages. These efforts could give developers more control over AI for local languages and reduce reliance on proprietary AI services, even when some build on open foundation models from larger labs. They could also make AI more useful in languages that existing models handle poorly. For organizations deploying AI across multiple countries, testing performance and cost in each language may reveal problems that English-language benchmarks miss.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Responsible AI depends on how we deploy it</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Google <a href="https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html" target="_blank" rel="noopener">faced criticism</a> over changes to AI controls in school accounts. Under a new arrangement, schools that disable AI also lose access to Google Search. That leaves educators with limited control over which tools students can use. And in Europe, an <a href="https://www.wsj.com/business/media/eu-court-adviser-warns-ai-chatbots-could-risk-infringing-copyright-law-41793aa3" target="_blank" rel="noopener">advisor to the EU’s top court</a> suggested that chatbots could infringe publishers’ rights when reproducing news content. The opinion emerged from a dispute involving Google’s Gemini and a Hungarian publisher. A final ruling is still pending, but the case could influence how AI companies access and reuse copyrighted material. This is part of a broader wave of publisher lawsuits, including <em>The New York Times’</em> US case against OpenAI and Microsoft over the alleged use of its articles to train models and reproduce content in ChatGPT outputs.</p>
-
-
-
-<p class="wp-block-paragraph">AI’s environmental costs continue to come into focus. Some data center operators are <a href="https://www.nytimes.com/2026/11/03/climate/jet-engines-ai-data-center-generators-boneyard.html" target="_blank" rel="noopener">repurposing retired jet engines</a> as natural gas generators to obtain power while waiting for grid connections. Although this can accelerate deployment, the converted engines are less efficient and can produce more pollution than conventional turbines, meaning faster access to electricity comes at the expense of higher emissions and worse local air quality. Public opposition is growing too. During the November 3 US general elections, voters <a href="https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/" target="_blank" rel="noopener">favored restrictions on data center development</a> in 40 of 41 local ballot measures across 10 states.</p>
-
-
-
-<p class="wp-block-paragraph">Meanwhile, <a href="https://ai.planet.com/signin" target="_blank" rel="noopener">Planet introduced a natural-language tool</a> for searching and analyzing more than a decade of satellite imagery. Users can explore geographic changes without specialized GIS expertise, making satellite data easier for people without that background to investigate. The application shows how AI can help more people work with complex data that previously required specialized tools and training.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>What’s next</strong></h2>
-
-
-
-<p class="wp-block-paragraph">As AI expands into personal services and countries invest in their own models, developers and organizations face increasingly different requirements for security, performance, and accessibility. The most useful systems will be those that work reliably for the people and circumstances they’re designed to serve.</p>
-
-
-
-<p class="wp-block-paragraph">We’ll be back on Monday, November 16, for another episode covering the latest developments in AI research and applications. You can catch previous episodes on <a href="https://www.youtube.com/watch?v=g4cfjz5AKxY&amp;list=PL055Epbe6d5bJEhT7_ZzOeJZ6gPyUzYpS" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/033kJS2BG1teGunxmtsU1r" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/this-week-in-ai/id1896798047" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
-]]></content:encoded>
 										</item>
-		<item>
-		<title>What Makes an Agent Self-Evolving?</title>
-		<link>https://www.oreilly.com/radar/what-makes-an-agent-self-evolving/</link>
-				<pubDate>Fri, 13 Nov 2026 11:54:22 +0000</pubDate>
-					<dc:creator><![CDATA[Annie Wang]]></dc:creator>
-						<category><![CDATA[AI & ML]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20219</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/What-makes-an-agent-self-evolving-Image-created-with-Gemini-scaled.jpeg" 
-				medium="image" 
-				type="image/jpeg" 
-				width="2560" 
-				height="1429" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/What-makes-an-agent-self-evolving-Image-created-with-Gemini-160x160.jpeg" 
-				width="160" 
-				height="160" 
-			/>
-		
-		
-				<description><![CDATA[An agent can get better at its job without a new model. It can learn to find useful information, choose the right tool, or check that a task is finished before reporting success. For that experience to help with the next task, something has to carry over: an updated instruction, a lesson saved in memory, [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">An agent can get better at its job without a new model. It can learn to find useful information, choose the right tool, or check that a task is finished before reporting success. For that experience to help with the next task, something has to carry over: an updated instruction, a lesson saved in memory, or a change to the software that runs the agent.</p>
-
-
-
-<p class="wp-block-paragraph">That is what interests me about a self-evolving agent: It can use experience to change how it handles future tasks. Much of that change happens in the <em>harness</em>, the instructions, context, tools, and software around the model. Research such as <a href="https://arxiv.org/abs/2610.18813" target="_blank" rel="noopener">Harness-RSI</a> explores how agents can change that harness while continuing to use the same model.</p>
-
-
-
-<p class="wp-block-paragraph">Of course, a change can make things worse. A saved memory might be wrong, or a new instruction might fix one problem and create another. I think about self-evolving agents in three parts: evaluation to tell whether a change helped, an improvement process that can do more of the work on its own, and the parts of the harness it is allowed to change.</p>
-
-
-
-<h2 class="wp-block-heading">Evaluation: What counts as improvement?</h2>
-
-
-
-<p class="wp-block-paragraph">Before I ask an agent to improve itself, I want to know what doing a better job would look like. A model’s score on a benchmark tells us how it performed on that test. To evaluate an agent built with that model, we also need to ask whether it used the right information, took the right actions, and met the user’s requirements.</p>
-
-
-
-<p class="wp-block-paragraph">In a <a href="https://github.com/cuppibla/loop-lab-table" target="_blank" rel="noopener">restaurant-planning exercise</a> I developed for teaching evaluation, an agent is given a group’s needs and information about restaurants. Its job is to suggest a place and a time for dinner. The people and restaurants are fictional, but success is easy to understand: Can everyone eat there, afford it, and make it on time?</p>
-
-
-
-<p class="wp-block-paragraph">In one test, the agent recommended a restaurant that met everyone’s needs. My evaluation still marked the answer as wrong because it compared the wording with a sample answer I had written. But my answer was only one possible solution. A different recommendation could work just as well. That feedback could lead a self-improving agent to “fix” a decision that was already good.</p>
-
-
-
-<p class="wp-block-paragraph">A more useful evaluation would check whether the recommendation met the group’s requirements. If someone’s budget is $25 and the meal costs $28, the plan fails that check. We can build a custom evaluation around those requirements, checking the price, dietary needs, and timing. Other questions require judgment, such as whether the agent clearly explained a trade-off between price and convenience. A person or another model can help assess those.</p>
-
-
-
-<p class="wp-block-paragraph">If we asked the agent to make a booking as well, we would need to check that the reservation actually existed. A message saying, “Your table is booked” would not be enough. Evaluating the system means checking what it did, as well as what it said.</p>
-
-
-
-<p class="wp-block-paragraph">Once the agent proposes a change, we can test the updated version against the current one. It should still handle tasks it already did well. We should also try cases that were not used to develop or choose the change. Getting one dinner plan right tells us less than handling new groups with different budgets, dietary needs, and schedules.</p>
-
-
-
-<p class="wp-block-paragraph">The evaluation should also explain why an answer failed. “The meal costs more than the guest’s budget” gives the agent something specific to investigate. It still needs to find the cause, but it knows where to start.</p>
-
-
-
-<h2 class="wp-block-heading">Autonomous improvement: Who carries the work forward?</h2>
-
-
-
-<p class="wp-block-paragraph">If an engineer has to spot every failure, suggest every change, and start every test, improvement still depends on that person. Autonomous improvement means giving more of this work to the system. It can review past tasks, look for repeated mistakes, propose a change, and test whether the change helps.</p>
-
-
-
-<p class="wp-block-paragraph">For example, a more autonomous dinner planner might notice that it repeatedly recommended restaurants people could not afford, even though their budgets were available. It could try a new instruction: remove restaurants that exceed anyone’s budget before comparing the remaining options. It would then test that instruction on other groups. If the results improve and the agent still handles tasks it previously got right, it can keep the change. Otherwise, it keeps the current version.</p>
-
-
-
-<p class="wp-block-paragraph">There are two kinds of work here. While planning a dinner, the agent uses tools, reads the results, and decides what to do next. That is its task loop. The improvement process looks back across those attempts and changes how it will approach future tasks. An agent can plan dinner on its own and still depend on an engineer to teach it a better way to plan.</p>
-
-
-
-<p class="wp-block-paragraph">This review does not have to happen after every request. The system might start it after several similar failures, or review a day’s work overnight. Looking at several tasks together helps it see which problems keep coming back.</p>
-
-
-
-<p class="wp-block-paragraph">We can give the system more responsibility gradually. At first, it might investigate problems and test changes, then ask an engineer to approve them. Later, it might also keep certain kinds of changes on its own. The team still decides what it may change, how much time or money it may spend experimenting, and when a person needs to step in.</p>
-
-
-
-<h2 class="wp-block-heading">Harness modules: What can evolve?</h2>
-
-
-
-<p class="wp-block-paragraph">When an agent makes a poor decision, I want to find the cause before rewriting its instructions. If a guest’s budget never reached the model, telling it to “pay attention to the budget” will not help. We need to fix how that information reaches the model.</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://arxiv.org/abs/2609.14857" target="_blank" rel="noopener">ModularRSI</a> divides the harness into five parts: context management, the agent loop, tool use, observation management, and task completion detection. It studies changes to these parts separately before putting them together. This gives us a useful way to ask what exactly an agent could improve.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Context management</strong> comes first for me. It determines what information the model has when it makes a decision, including which memories are brought into the current task. Reflective memory means looking back at what happened and saving a lesson that could help next time. For the dinner planner, that lesson might be to check everyone’s budget and dietary needs before comparing restaurants.</p>
-
-
-
-<p class="wp-block-paragraph">The memory needs to distinguish a general lesson from a fact about one person. “Check the budget before recommending a restaurant” could help with any group. “This guest has a $25 budget” applies to a particular person and occasion. Without that context, the agent could use an old fact in the wrong situation.</p>
-
-
-
-<p class="wp-block-paragraph"><em>Dreaming</em> is a way to review and organize memories between sessions. The system goes back over past interactions and what it has already stored, combines related observations, and saves useful lessons. When memories disagree, it needs to check the original evidence before deciding what to keep. Anthropic’s <a href="https://platform.claude.com/docs/en/managed-agents/dreams" target="_blank" rel="noopener">Dreams</a>, for example, produces a reorganized set of memories that can be reviewed before later sessions use them.</p>
-
-
-
-<p class="wp-block-paragraph">What I want from dreaming is a better starting point for the next task. The agent should be able to find a useful lesson without reading every previous conversation again. We can test that by comparing how it handles new tasks with the old and revised memories. Organizing memories overnight only counts as an improvement if the results support that claim.</p>
-
-
-
-<p class="wp-block-paragraph">The agent could also improve how it finds and organizes memories. Saving one lesson may help with a future task. Changing the way it selects lessons could help it make better use of many future experiences.</p>
-
-
-
-<p class="wp-block-paragraph">The other four modules affect how the agent does its work:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Agent loop:</strong> The agent plans, acts, and decides what to do next. It could learn to notice when it is repeating an unsuccessful approach and try a different one.</li>
-
-
-
-<li><strong>Tool use:</strong> Tools the agent has and how it uses them. It could add a tool it needs or change a tool’s interface to make it easier to use correctly.</li>
-
-
-
-<li><strong>Observation management:</strong> The agent handles the information returned by its tools. It could change how it summarizes a result so that an important fact is not lost.</li>
-
-
-
-<li><strong>Task completion detection:</strong> The agent decides that the job is done. It could check for confirmation that an action succeeded before telling the user it is finished.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">These parts work together. Changing a tool can change the information the agent receives, which can change its next decision. Testing one module helps us understand a change. Testing the whole agent tells us whether the parts still work well together.</p>
-
-
-
-<p class="wp-block-paragraph">Improvement becomes <em>recursive</em> when the agent uses its updated harness to carry out the next round of improvement. Suppose it changes how it searches past runs for examples of a failure. The next time it tries to improve itself, it uses that new search method to decide what to investigate and test. A change made in one round now shapes how it works on the next one.</p>
-
-
-
-<p class="wp-block-paragraph">This gives the agent a chance to get better at finding and testing improvements, as well as doing its original job. Each round builds on changes that were kept from earlier rounds. To find out whether that helps, we need to check whether later rounds produce changes that work better on new tasks.</p>
-
-
-
-<p class="wp-block-paragraph">I want an agent that needs less repeated correction because it has learned a better way to do the job. We should be able to point to what it learned, what changed, and how we checked that the change helped. Then we can see whether that lesson holds up when the agent has a new task to do.</p>
-]]></content:encoded>
-										</item>
-		<item>
-		<title>Generative AI in the Real World: Memory for Personal AI with Duncan Davidson</title>
-		<link>https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-memory-for-personal-ai-with-duncan-davidson/</link>
-				<comments>https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-memory-for-personal-ai-with-duncan-davidson/#respond</comments>
-				<pubDate>Thu, 12 Nov 2026 16:55:03 +0000</pubDate>
-					<dc:creator><![CDATA[Ben Lorica and Duncan Davidson]]></dc:creator>
-						<category><![CDATA[Generative AI in the Real World]]></category>
-		<category><![CDATA[Podcast]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?post_type=podcast&#038;p=20214</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2024/01/Podcast_Cover_GenAI_in_the_Real_World-scaled.png" 
-				medium="image" 
-				type="image/png" 
-				width="2560" 
-				height="2560" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2024/01/Podcast_Cover_GenAI_in_the_Real_World-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-		
-				<description><![CDATA[This post was created with the assistance of AI, based on a transcript of the conversation. AI tools have started to remember their users, but each tool remembers a different version of the same person. Duncan Davidson, an independent consultant and longtime software engineer, has been trying to connect those fragments. He joined Ben Lorica [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><em>This post was created with the assistance of AI, based on a transcript of the conversation.</em></p>
-
-
-
-<p class="wp-block-paragraph">AI tools have started to remember their users, but each tool remembers a different version of the same person. Duncan Davidson, an independent consultant and longtime software engineer, has been trying to connect those fragments. He joined Ben Lorica to discuss what personal AI could do if people could carry their context between services and decide what each service gets to see.</p>
-
-
-
-<p class="wp-block-paragraph">They also talked about how AI coding changed web development during Duncan’s time at Webflow, what new developers may lose as entry-level work changes, and why open source projects need new ways to handle AI-assisted contributions.</p>
-
-
-
-<p class="wp-block-paragraph">About the <em>Generative AI in the Real World</em> podcast: In 2023, ChatGPT put AI on everyone’s agenda. In 2026, the challenge will be turning those agendas into reality. In <em>Generative AI in the Real World</em>, Ben Lorica interviews leaders who are building with AI. Learn from their experience to help put AI to work in your enterprise.</p>
-
-
-
-<p class="wp-block-paragraph">Check out other episodes of this podcast on the <a href="https://learning.oreilly.com/playlists/42123a72-1108-40f1-91c0-adbfb9f4983b/" target="_blank" rel="noopener">O’Reilly learning platform</a> or follow us on <a href="https://www.youtube.com/playlist?list=PL055Epbe6d5YcJUhZbsVW9dlMueIuOxK_" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/5C9oof8TFkP65lDUcEy5jT" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/generative-ai-in-the-real-world/id1835476293" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Takeaways</strong></h2>
-
-
-
-<p class="wp-block-paragraph"><strong>06.31 The developer’s job is moving toward outcomes.</strong> Duncan compared AI coding to desktop publishing, which removed the physical work of assembling pages but left designers responsible for what the page should look like. At Webflow, he saw people use AI tools to make websites faster than they could with earlier tools. For developers, he said, the question has shifted from how quickly they can type code to “What outcome do you want? What are you trying to do with this code, and how can you make it better?” People still need to judge whether an implementation fits the rest of the system.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>10.41 New developers still need a way to become experts.</strong> Computer science fundamentals still matter when an agent offers several plausible fixes and a person must choose the one that fits a larger system. Ben asked where future engineers will gain that judgment if AI absorbs entry-level tasks. Duncan compared early career work to an apprenticeship in the arts, where even menial assignments expose newcomers to how the whole operation works. Companies that measure only throughput, he warned, may leave too little room for people to learn.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>23.07 AI-assisted changes are straining open source review.</strong> Duncan described a library he uses in one of his apps. His fixes, along with performance problems Claude noticed, left his version roughly 25 pull requests ahead of the project’s main branch. The maintainers were using AI too, he said. The difficulty was getting useful changes back to the project without overwhelming its review process. His conclusion was that older open source collaboration practices need a “serious retrofit.”</p>
-
-
-
-<p class="wp-block-paragraph"><strong>28.27 Personal memory is fragmented across tools.</strong> Duncan first had his coding agents save useful information into a collection of Markdown files. Once commercial agents added memory, he found that “Claude knew me one way and ChatGPT knows me another way.” He could push context back to each tool with instructions and occasional reminders, but that solution demands more tinkering than most people want to do. What he wants is a small set of shared mechanisms that let a person carry context across services.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>34.01 Portable memory needs boundaries.</strong> A prompt’s context, an agent’s memory of recent interactions, and a person’s longer-term knowledge should be able to travel, but Duncan also wants people to control access by scope. He keeps general notes alongside information about his family and finances. His test for a useful system is whether he can say, “Give Claude access to these scopes of my knowledge, but not everything.” That becomes harder when a personal agent encounters knowledge gained at work. Duncan left open where an employee’s own expertise ends and an employer’s information begins.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>36.44 Trust and security shape what people will share.</strong> Ben’s not yet comfortable letting a consumer agent reach into his finances. Duncan noted that trust would have to grow through experience, as it would with a human agent. We’re already seeing how AI agents can find vulnerabilities faster than established disclosure practices can handle. Duncan expects software maintainers to face more pressure as agents uncover latent bugs, while Ben questioned how quickly organizations that rely on vulnerable code would learn about the findings. People need control over what an agent can access and confidence in the systems around it.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>49.52 A personal memory could answer requests with permission.</strong> Duncan imagined keeping his memory on his phone and giving a new service a way to request specific information. A car dealership’s agent, for example, could ask for details, but the phone would seek his approval before sharing them. He put it this way:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">I could provide it a handle to my memory. And whatever agents they’re working with can come in and ping me and say, “Hey, we’d like to know these things about you.” And it wouldn’t necessarily do it automatically.</p>
-</blockquote>
-]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-memory-for-personal-ai-with-duncan-davidson/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
 	</channel>
 </rss>
 
@@ -2866,5 +2985,5 @@ Object Caching 90/91 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-11-29 23:47:41 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-11-30 18:07:38 by W3 Total Cache
 -->
