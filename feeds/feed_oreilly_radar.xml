@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Tue, 01 Dec 2026 16:59:26 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 17:14:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,1025 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Beyond the Book: Mapping Experiences, Third Edition</title>
+		<link>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/</link>
+				<comments>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/#respond</comments>
+				<pubDate>Wed, 02 Dec 2026 17:13:42 +0000</pubDate>
+					<dc:creator><![CDATA[David Michelson]]></dc:creator>
+						<category><![CDATA[Beyond the Book]]></category>
+		<category><![CDATA[Collaboration]]></category>
+		<category><![CDATA[Customer Experience]]></category>
+		<category><![CDATA[Design Process]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20415</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy.png" 
+				medium="image" 
+				type="image/png" 
+				width="1600" 
+				height="840" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[Author Jim Kalbach on using experience maps to align teams and put customer needs first]]></custom:subtitle>
+		
+				<description><![CDATA[Customer journey maps give teams a shared view of problems they need to solve, and Jim Kalbach wrote the book on planning, creating, and using them. Mapping Experiences has just been rereleased in an updated third edition, so Jim sat down with host Vicki Reyzelman on Beyond the Book to talk about what’s changed and [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Customer journey maps give teams a shared view of problems they need to solve, and Jim Kalbach wrote the book on planning, creating, and using them. <em>Mapping Experiences</em> has just been rereleased in an updated third edition, so Jim sat down with host Vicki Reyzelman on <em>Beyond the Book</em> to talk about what’s changed and how to put mapping methods to work. Through examples from healthcare and event planning, Jim shows how short exercises, including dot voting, help teams set priorities. He and Vicki also discuss how maps can help you decide which tasks AI agents should handle and what customers need when technology acts on their behalf. Watch it now.</p>
+
+
+
+<iframe width="800" height="450" src="https://www.youtube.com/embed/p7615tsYXD4?si=c3Nc4zg-osHk18I1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+<h2 class="wp-block-heading">From Jim Kalbach’s <em>Mapping Experiences</em>, third edition</h2>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>Go deeper with this excerpt from the introduction of</em> Mapping Experiences<em>. Members can</em> <em><a href="https://learning.oreilly.com/library/view/mapping-experiences-3rd/0642572266486/" target="_blank" rel="noopener">read the full book on the O’Reilly learning platform</a>. Not a member? Sign up for a free trial or buy the book today.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">It’s not the map. It’s the mapping.</p>
+
+
+
+<p class="wp-block-paragraph">A lot has changed since I wrote the first edition of <em>Mapping Experiences</em> in 2016. Back then, the question was: what is an experience map and how do I create one? By the time the second edition was published in 2020, I’d started getting more questions about what to do with the map when it’s finished and incorporated more about the necessary follow-through.</p>
+
+
+
+<p class="wp-block-paragraph">This third edition goes one step further. It uses maps as a centripetal force for conversation and collaboration, showing that the process of mapping is just as important as the map itself.</p>
+
+
+
+<p class="wp-block-paragraph">Some practitioners argue that journey mapping is dead. They say static maps built for workshops can’t keep pace with real-time data and AI-driven personalization. This critique, however, confuses the artifact with the activity.</p>
+
+
+
+<p class="wp-block-paragraph">The problem stems from treating maps as deliverables rather than catalysts for ongoing dialogue. Those decorative “wall maps” with butterflies and unicorns never had a chance to be strategic tools. They failed because no one facilitated conversations around them. They were documentation, not dialogue to challenge assumptions, foster healthy debate, drive decisions, and sustain team alignment.</p>
+
+
+
+<p class="wp-block-paragraph">Critics also tend to narrow their focus too much, typically taking aim specifically at customer journey maps. This is just one type of diagram. My scope for mapping experiences includes far more than maps of a current customer experience. For example:</p>
+
+
+
+<ul class="wp-block-list">
+<li>&nbsp;&nbsp;&nbsp;&nbsp;Service blueprints connect frontstage and backstage operations.</li>
+
+
+
+<li>&nbsp;&nbsp;&nbsp;&nbsp;Job maps show what people are trying to accomplish.</li>
+
+
+
+<li>&nbsp;&nbsp;&nbsp;&nbsp;Mental model diagrams reveal how people think.</li>
+
+
+
+<li>&nbsp;&nbsp;&nbsp;&nbsp;Day-in-the-life diagrams capture broader contexts.</li>
+
+
+
+<li>&nbsp;&nbsp;&nbsp;&nbsp;Ecosystem models show relationships among stakeholders.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Each type of map serves a unique purpose and has its own sources of information beyond just customer data. Chapter 4 reviews the full range of options in more detail.</p>
+
+
+
+<p class="wp-block-paragraph">Organizations absolutely need the real-time visibility into customer experience that journey management platforms provide. Chapter 10 is devoted entirely to this evolution. But platforms solve for data integration and visibility, not organizational alignment or fostering a broader culture of customer centricity.</p>
+
+
+
+<p class="wp-block-paragraph">Mapping experiences focuses on the very real human challenge of interpreting all the available data and facilitating team conversations. It’s about helping teams move from “we see the problem” to “we’re aligned on the solution.”</p>
+
+
+
+<p class="wp-block-paragraph">The critics who say, “We need prescriptive, not descriptive” miss a fundamental truth: prescription without shared understanding leads to misalignment. AI can optimize journeys at scale, but it can’t create the moment when a cross-functional team collectively recognizes how its silos create customer pain.</p>
+
+
+
+<p class="wp-block-paragraph">That shared recognition is a differentiator. When AI can handle routine interactions, your competitive advantage lies in your organization’s collective ability to understand and respond to complex human needs. Mapping is part of the equation for building that capability. In my experience, mapping is one of the most frequently cited methods that demonstrates customer centricity, along with creating personas.</p>
+
+
+
+<p class="wp-block-paragraph">This book is about building collaborative sensemaking capability. All the real-time data in the world won’t truly get your teams aligned on what it means and what to do about it. You need to create a shared vision of reality, and you need to act on it.</p>
+
+
+
+<p class="wp-block-paragraph">You want a valid map, to be sure; it should be represented well and visually compelling. But it is of little value if you don’t activate it. The process matters as much as the artifact.</p>
+
+
+
+<h2 class="wp-block-heading">Customer Centricity Demands Better Collaboration</h2>
+
+
+
+<p class="wp-block-paragraph">A key addition to this third edition is the explicit inclusion of collaborative methods. At the end of Chapters 5–14, you’ll find instructions for techniques that are most compatible and most effective with mapping.</p>
+
+
+
+<p class="wp-block-paragraph">Customer centricity demands new ways of working. The customer’s experience crosses departmental lines. It doesn’t care about your org chart, your reporting structures, or your key performance indicators. A single customer journey might involve marketing, sales, service, operations, finance, IT, legal, and HR.</p>
+
+
+
+<p class="wp-block-paragraph">Yet while customer experience is inherently cross-functional, organizations are usually structured in silos. Journey management platforms can expose this tension by visualizing the end-to-end experience—but exposing the problem isn’t the same as solving it.</p>
+
+
+
+<p class="wp-block-paragraph">To become customer-centric, organizations must strive to work differently. They need the following:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Shared mental models across functions about what matters to customers</li>
+
+
+
+<li>Regular rhythms of collaboration that honor the cross-functional nature of customer experiences</li>
+
+
+
+<li>Facilitated conversations that surface conflicting priorities and build sustained alignment</li>
+
+
+
+<li>Trust and relationships that enable coordinated action despite siloed structures</li>
+
+
+
+<li>A common language for discussing customer needs that transcends departmental jargon</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Software platforms for journey management, discussed in Chapter 10, don’t provide these capabilities. The aspects of customer-centric organizations outlined here are instead cultivated through practice. Mapping, done as an ongoing collaborative exercise, is one way organizations can build customer centricity and align teams around the experience.</p>
+
+
+
+<p class="wp-block-paragraph">When marketing, operations, and IT get together to map a customer journey, they’re not just documenting an experience. They’re learning to see the world through the customer’s eyes and discovering how their individual actions create collective outcomes. And they’re building team connections that are fundamental when it comes to delivering and improving those experiences.</p>
+
+
+
+<p class="wp-block-paragraph">Modern AI-driven data platforms are powerful. But tools are only as effective as the people using them. If those people haven’t learned to work collaboratively across boundaries, the most sophisticated platform in the world won’t make you customer-centric.</p>
+
+
+
+<p class="wp-block-paragraph">Visual artifacts contribute to strategy making, outlined in Chapter 12. A job map, a mental model diagram, or an ecosystem visualization reveals patterns and opportunities that spreadsheets and reports obscure. After all, our growth plans are ultimately driven by customer action. Mapping supports the creation of customer-centered strategies and does so in a modern, open way that invites participation and creativity.</p>
+
+
+
+<h2 class="wp-block-heading">AI and Mapping</h2>
+
+
+
+<p class="wp-block-paragraph">AI is transforming how we create and analyze maps. Tools can now automatically generate draft journey maps from data, identify friction points, and surface patterns in minutes that would take humans hours to uncover. Organizations are moving from static maps to “living maps” that update continually based on real-time data.</p>
+
+
+
+<p class="wp-block-paragraph">But AI can’t replace the human judgment needed to navigate ambiguous situations. It also can’t replace empathy, ethical understanding, and imagination.</p>
+
+
+
+<p class="wp-block-paragraph">AI makes the human side of mapping more critical, not less. When every competitor has access to the same AI tools and real-time data, your competitive advantage lies in your organization’s collective ability to understand and respond to human needs in ways AI cannot.</p>
+
+
+
+<p class="wp-block-paragraph">Consider the speed at which AI enables execution. With AI, it’s now possible to go from idea to working software in hours, not weeks or months. Against this backdrop, the human side of the organization needs even more attention. Sustaining healthy, cohesive teams requires regular collaborative activities that maintain alignment and shared understanding.</p>
+
+
+
+<p class="wp-block-paragraph">But speed also changes what we can focus on. When execution time approaches zero, teams can be more strategic and visionary. They can focus more deeply on customer needs rather than getting mired in implementation details. AI-driven workflows and agents should give us more time to be more human. In this sense, mapping becomes even more strategic and critical in an AI-driven world.</p>
+
+
+
+<p class="wp-block-paragraph">As an example, consider the billing story I share at the start of Chapter 1: after research and mapping revealed that customers contesting invoices could still receive late payment warnings, a workshop produced collective outrage at this misalignment. AI couldn’t create that moment, or facilitate the shared recognition of organizational failure and the commitment to change that come from humans confronting evidence together.</p>
+
+
+
+<p class="wp-block-paragraph">I view AI as a complementary tool to human decision making. While it’s possible to have AI create a map with all the needed information, that misses the point: it’s not the artifact (the map), it’s the process (the mapping).</p>
+
+
+
+<h2 class="wp-block-heading">Further Trends</h2>
+
+
+
+<p class="wp-block-paragraph">Apart from the advent of AI, several other trends have shaped this third edition:</p>
+
+
+
+<h3 class="wp-block-heading">Journey management and orchestration</h3>
+
+
+
+<p class="wp-block-paragraph">Journey managers now use real-time data to coordinate diverse experiences across organizations. We’re seeing the emergence of “living maps” that update continually based on behavioral data, feedback, and contextual signals. Given the high costs and technical configuration, journey management remains the purview of an elite few, while mapping is for everyone. Chapter 10 covers experience intelligence platforms and continual mapping practices.</p>
+
+
+
+<h3 class="wp-block-heading">Systems thinking in experience design</h3>
+
+
+
+<p class="wp-block-paragraph">Customer experiences don’t exist in isolation. They’re interconnected with employee experiences, partner ecosystems, supply chains, and broader societal systems. This edition expands significantly on systems mapping approaches and frameworks for visualizing multistakeholder systems and complex interdependencies.</p>
+
+
+
+<h3 class="wp-block-heading">New models for work</h3>
+
+
+
+<p class="wp-block-paragraph">The COVID-19 pandemic accelerated changes in team collaboration. Distributed teams and hybrid work are now the norm. Experience mapping has proven its value not only as a tool for building customer centricity but as a fundamental capability for organizational resilience and adaptation.</p>
+
+
+
+<h3 class="wp-block-heading">Sustainability and regenerative experiences</h3>
+
+
+
+<p class="wp-block-paragraph">People increasingly evaluate experiences based on environmental and social impact, not just convenience and satisfaction. Chapter 13 introduces circular design, helping organizations visualize the environmental footprint of their services.</p>
+
+
+
+<p class="wp-block-paragraph">Each of these challenges requires organizations to step back, visualize their current state, and collectively envision better futures. Experience mapping provides the shared language and visual framework necessary for this work.</p>
+
+
+
+<p class="wp-block-paragraph"><em>Read</em> Mapping Experiences <em>and thousands of other books on the O’Reilly learning platform with a membership. And don’t forget to</em> <em><a href="https://learning.oreilly.com/live-events/beyond-the-book-kyle-stratis-on-ai-agents-with-mcp/0642572472214/" target="_blank" rel="noopener">join us this Friday, December 4</a>, for the next episode of Beyond the Book, where Kyle Stratis will be chatting about</em> AI Agents with MCP<em>.</em></p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
+		<title>Build an LLM Wiki from First Principles</title>
+		<link>https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/</link>
+				<comments>https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/#respond</comments>
+				<pubDate>Wed, 02 Dec 2026 11:33:00 +0000</pubDate>
+					<dc:creator><![CDATA[Paul Iusztin]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Knowledge Management]]></category>
+		<category><![CDATA[Retrieval Augmented Generation (RAG)]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20394</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Build-an-LLM-Wiki-from-first-pricipals-image-provided-by-author.png" 
+				medium="image" 
+				type="image/png" 
+				width="512" 
+				height="286" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Build-an-LLM-Wiki-from-first-pricipals-image-provided-by-author-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[One token-efficient memory for your repos, company docs, articles, and videos]]></custom:subtitle>
+		
+				<description><![CDATA[The following article was originally published on the Decoding AI Magazine site and is being republished here with the author’s permission. When I was researching harness engineering I asked Claude Code to compare seven large repos: Claude Code’s leaked source, OpenCode, Pi, and a bunch more. Directly pointing Claude Code to these repos was a [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>The following article was originally published on the</em> <a href="https://www.decodingai.com/p/build-llm-wiki-first-principles" target="_blank" rel="noopener">Decoding AI Magazine</a> <em>site and is being republished here with the author’s permission.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">When I was researching harness engineering I asked Claude Code to compare seven large repos: Claude Code’s leaked source, OpenCode, Pi, and a bunch more. Directly pointing Claude Code to these repos was a mess, generating superficial answers.</p>
+
+
+
+<p class="wp-block-paragraph">The standard fix is to ask the agent to compile notes for each repo and then compare them, which works, but it’s cumbersome to manage. Especially if you want to repeat the process. On top of that, what if you want to mix your research with other company docs, articles, papers, and YouTube videos?</p>
+
+
+
+<p class="wp-block-paragraph">That’s where an LLM wiki kicks in. It’s the best way I’ve found to merge all my research into one token-efficient memory layer that I can easily pass to my agent to anchor its reasoning.</p>
+
+
+
+<p class="wp-block-paragraph">The method is popularized by Andrej Karpathy as a pattern to give agents memory built only from Markdown files. He calls the wiki <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"></a>“<em><a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">a persistent, compounding artifact</a>.</em>” I use mine the opposite way: one wiki per project, deleted when the project ends.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e72e839&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e72e839" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="(max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button></figure>
+</div>
+
+
+<p class="wp-block-paragraph">You can use it as memory for coding, research, journaling, education, and brainstorming. The only issue is that it eats a lot of tokens unless you know how it works inside to customize it to your needs.</p>
+
+
+
+<p class="wp-block-paragraph">In my <a href="https://www.decodingai.com/p/llm-wiki-agent-memory" target="_blank" rel="noopener">previous piece</a>, I showed how I run it on top of my Second Brain.</p>
+
+
+
+<p class="wp-block-paragraph">In this article, I&#8217;ll show you how to build an LLM wiki from first principles in three exercises, each upgrading the same skill. Available in <a href="https://github.com/decodingai-magazine/llm-wiki-workshop" target="_blank" rel="noopener">this GitHub repo</a>:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Exercise 1, vanilla:</strong> Ingest, index, and query local files</li>
+
+
+
+<li><strong>Exercise 2, ingest:</strong> Add custom sources</li>
+
+
+
+<li><strong>Exercise 3, interactive:</strong> Learn continually from your questions</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Now, let’s go!</p>
+
+
+
+<h2 class="wp-block-heading"><strong>What are LLM wikis?</strong></h2>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/01-llm-wiki-vanilla" target="_blank" rel="noopener">exercise 1</a>, we have five notes on MCP and skills ingested into the LLM wiki. If, using our agent, we ask, “<em>What do my notes say about when to use an MCP server versus a CLI?</em>,” the agent finds the three most relevant wiki pages (agent-connectivity, cli, mcp) and answers with links to them. Each link leads down to the sources and raw notes behind the claim.</p>
+
+
+
+<p class="wp-block-paragraph">The LLM wiki is a directory of Markdown files that an LLM writes and an agent reads. Zero databases have seen the query. It’s surprising how much complexity you can squeeze out of Markdown files.</p>
+
+
+
+<p class="wp-block-paragraph">Sources go in; derived pages (the nodes) come out. As each page links to other relevant pages, plus the sources it was created from, the wiki indirectly forms a knowledge graph. To sum up:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>An LLM wiki is a knowledge graph represented with Markdown files.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">Image 1 shows the LLM wiki from <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/02-llm-wiki-ingest" target="_blank" rel="noopener">exercise 2</a>, rendered as an Obsidian graph, with 14 sources and 17 nodes.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e72f437&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e72f437" class="aligncenter size-full is-resized wp-lightbox-container"><img decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="(max-width: 725px) 100vw, 725px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 1: A small LLM wiki—14 sources, 17 nodes</em>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Image 2 shows an earlier snapshot of the wiki behind my current book, with 135 sources and 120 nodes.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e72fb87&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e72fb87" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 2: The same system on a real corpus—135 sources, 120 nodes</em>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">But Obsidian is only a viewer. Every tutorial recommends it because it renders linked Markdown beautifully. The files are still plain Markdown and work in any editor. The agent doesn’t need Obsidian to operate the wiki. Just point it to the wiki dir, and it’s good to go. Zero setup, zero dependencies.</p>
+
+
+
+<p class="wp-block-paragraph">The architecture comes down to four steps, illustrated in image 3:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Ingestion copies notes, repos, articles, and videos into <code>raw/</code>.</li>
+
+
+
+<li><code>raw/</code> is immutable: the source of truth, never edited.</li>
+
+
+
+<li>An LLM transforms it into <code>wiki/</code>, derived pages for what we know.</li>
+
+
+
+<li>The agent queries only <code>wiki/</code>.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The point is to turn raw data into something easy to query, instead of throwing all of it at the LLM and hoping for the best. In other words, we want to do RAG.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e73047b&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e73047b" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">On disk, one wiki looks like this:</p>
+
+
+
+<pre class="wp-block-code"><code>1 wiki-&lt;slug>/
+2 ├── log.md            # append-only history
+3 ├── raw/              # immutable copies of what was ingested
+4 │   ├── &lt;slug>.md
+5 │   └── assets/
+6 └── wiki/
+7       ├── index.md      # generated root
+8       ├── overview.md   # LLM-written summary of the whole wiki
+9       ├── sources/      # one page per raw file
+10      ├── entities/
+11      └── concepts/</code></pre>
+
+
+
+<p class="wp-block-paragraph">Each raw file gets exactly one source page, an executive summary of what matters in it: a summary, key claims, notable quotes, and connections. From it, the LLM extracts <strong>entities</strong> and <strong>concepts</strong>. Entities are tools or frameworks, clear things that you can point at, while concepts are more like theoretical ideas.</p>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/01-llm-wiki-vanilla" target="_blank" rel="noopener">exercise 1</a>, the five ingested notes yield five source pages, four entities, and five concepts. The note “The Future of MCP vs. Skills” alone yields three entities (MCP, Claude Code, FastMCP) and four concepts (skills, CLI, agent connectivity, orchestration).</p>
+
+
+
+<p class="wp-block-paragraph">Entities and concepts are just an ontology. Swap them for whatever your domain needs: people, companies, organizations, locations, tools. Go too narrow and extraction misses things. Go too wide and it extracts everything. “<em>Entities + Concepts</em>” is a very generic ontology that works on anything, which can be a blessing and a curse. To go deeper, see how to <a href="https://www.decodingai.com/p/ship-a-knowledge-graph-ontology-in-5-minutes" target="_blank" rel="noopener">ship a knowledge graph ontology in five minutes</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Next, follow a single item from the moment you ingest it to see where those pages come from.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>How ingestion builds the wiki</strong></h2>
+
+
+
+<p class="wp-block-paragraph">As shown in image 4, every item starts with the same two steps. First, the item is copied into <code>raw/</code>. We use the slug as its ID, so an item ingested twice is skipped. Second, the LLM writes its source page, listing in the frontmatter the entities and concepts it extracted.</p>
+
+
+
+<p class="wp-block-paragraph">An entity or concept gets its own page only when at least two distinct sources extract it. One note mentioning something is a fact about the note. Two notes mentioning it is a fact about your knowledge.</p>
+
+
+
+<p class="wp-block-paragraph">In exercise 1, Obsidian appeared in one source and stayed unpromoted. Agent memory appeared in two, so <code>wiki/concepts/agent-memory.md</code> was synthesized across both. The threshold is tunable, and it’s what <a href="https://www.decodingai.com/p/keep-knowledge-graph-clean" target="_blank" rel="noopener">keeps the knowledge graph clean</a>: it cuts noise and keeps what recurs across your data.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e730f01&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e730f01" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 4: A concept or entity earns its own page only once two sources engage with it.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">This is graph ingestion, scaled down: extract per document, merge across documents, threshold to cut noise. This strategy has a huge overlap with how you can actually do GraphRAG because, at its core, it is a very light GraphRAG technique. <a href="https://www.decodingai.com/p/agentic-graphrag" target="_blank" rel="noopener">See the full architecture</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Updates recompute only what changed. A new source triggers a recount, and only the entity and concept pages it touches are rewritten. The skill never overwrites <code>raw/</code>, so for a changed note we swap the raw copy, rewrite its source page, and recompute just the pages linked to it. There’s no full re-ingest.</p>
+
+
+
+<p class="wp-block-paragraph">Here is what the <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/blob/main/01-llm-wiki-vanilla/examples/wiki-01-ai-engineering/wiki/concepts/agent-memory.md" target="_blank" rel="noopener">agent memory concept from exercise 1</a> looks like:</p>
+
+
+
+<pre class="wp-block-code"><code>1   ---
+2   type: concept
+3   title: Agent Memory
+4   description: Unified, agent-accessible memory built from ingested 
+    documents, knowledge-graph extraction, and embeddings, exposed to
+    agents through MCP search/write tools.
+5   aliases:
+6     - unified memory
+7     - knowledge graph memory
+8     - GraphRAG
+9   sources:
+10    - "&#91;&#91;wiki/sources/the-right-way-of-building-agents-with-mcp-
+           servers]]"
+11    - "&#91;&#91;wiki/sources/why-mcp-is-not-dead]]"
+12  related:
+13    - "&#91;&#91;wiki/concepts/orchestration]]"
+14    - "&#91;&#91;wiki/entities/prefect]]"
+15    - "&#91;&#91;wiki/entities/mcp]]"
+16  created: 2026-08-29T15:32:43Z
+17  timestamp: 2026-08-29T15:32:43Z
+18  source_count: 2
+19  ---
+20  
+21  # Agent Memory
+22  ...
+23
+24  ## Definition
+25  ...
+26  
+27  ## Key claims
+28  ...
+29  
+30  ## Relationships
+31  ...</code></pre>
+
+
+
+<p class="wp-block-paragraph">The index is created by a Python script, not an LLM. After the pages, a script rebuilds one index per folder (<code>wiki/sources/</code>, <code>wiki/concepts/</code>, <code>wiki/entities/</code>), each a list of <code>title — description</code> bullets. For entities, it looks like this:</p>
+
+
+
+<pre class="wp-block-code"><code>1   # Entities
+2   
+3   - &#91;&#91;wiki/entities/claude-code|Claude Code]] — Anthropic's terminal-
+        based coding agent and MCP client, which also natively runs skills
+        placed in `.claude/skills/`.
+4   - &#91;&#91;wiki/entities/fastmcp|FastMCP]] — The de facto default Python SDK
+        for building MCP servers and clients, maintained by Prefect.</code></pre>
+
+
+
+<p class="wp-block-paragraph">As seen in Images 5, 6, and 7, the root <code>wiki/index.md</code> points to the three subindexes, with page counts. It’s the agent’s first entry point into the wiki. Finally, the skill rewrites the overview and appends the event to <code>log.md</code> as an append-only log.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full"><img loading="lazy" decoding="async" width="1200" height="469" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-6.png" alt="Image 5: Every ingest ends by rebuilding the index hierarchy, the overview, and the log." class="wp-image-20401" style="aspect-ratio:2.557377049180328" title="How the index works: pages feed per-folder indexes, which feed the root index, the overview, and the log." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-6.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-6-768x300.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-6-300x117.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><figcaption class="wp-element-caption"><em>Image 5: Every ingest ends by rebuilding the index hierarchy, the overview, and the log.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In Obsidian, you can see the hierarchy. The root <code>index.md</code> sits one hop from every section index:</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e731a9e&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e731a9e" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 6: The root index, one hop to every section</em>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">And <code>concepts/index.md</code> sits one hop from every concept page:</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e73220d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e73220d" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 7: The concepts index, one hop to every concept page</em>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">The agent walks these indexes every time it answers a question.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Querying the wiki via progressive disclosure</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The <code>raw/</code> directory is the last folder the agent accesses. It walks a three-step ladder and stops as soon as the question is answered, since each index line is enough to choose a page:</p>
+
+
+
+<ol class="wp-block-list">
+<li>The root <code>index.md</code>, then the one or two relevant subindexes</li>
+
+
+
+<li>Then 1–3 pages, preferring entity and concept pages, already synthesized across sources, over single-source pages</li>
+
+
+
+<li>Only if those fall short does it access the linked source pages, then the raw files</li>
+</ol>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e732a8a&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e732a8a" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 8: Each step down the ladder is taken only when the step above can’t answer.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">It’s RAG built from files. Reading 1–3 pages is the top-k: stop at the first hits. Following links from page to page is multi-hop graph traversal, used only when the top hits fall short. Beautiful!</p>
+
+
+
+<p class="wp-block-paragraph">This beats dumping files into context because every raw file is read in full once, at ingest. A query pays for a few index lines plus one to three curated pages (that already cross-pollinate ideas between docs), not your whole corpus. The MCP-vs-CLI question took three pages.</p>
+
+
+
+<p class="wp-block-paragraph">The price is latency and scalability. A graph database returns neighbors in one call. Here the agent opens one file, then another. And scaling ingestion and search past 1,000 sources can be challenging. That’s the trade-off of a knowledge graph built from Markdown files instead of Neo4j or Postgres.</p>
+
+
+
+<p class="wp-block-paragraph">Every claim cites the page it came from. To avoid hallucinations, if the wiki doesn’t know, the agent says so.</p>
+
+
+
+<p class="wp-block-paragraph">So how do I know it works? To be honest, with just vibes at this point. I don’t want to lie to you. Precision holds up when I check answers against topics I know. As for recall, I can’t tell whether it found everything relevant. Proper RAG-style evals are the next step.</p>
+
+
+
+<p class="wp-block-paragraph">Let’s take a look at the skill used for both ingestion and queries.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Implementing the skill</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The <code>llm-wiki-vanilla</code> skill from <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/01-llm-wiki-vanilla/.agents/skills/01-llm-wiki-vanilla" target="_blank" rel="noopener">exercise 1</a> is three Markdown files and two scripts:</p>
+
+
+
+<pre class="wp-block-code"><code>1   01-llm-wiki-vanilla/
+2    ├── SKILL.md              # the workflow: locate, detect mode,
+                                   ingest or query
+3    ├── CONVENTIONS.md        # the data contract: layout, threshold,           
+                                   links, log
+4    ├── PAGES.md              # one template per page type
+5    └── scripts/
+6          ├── count_mentions.py # which slugs crossed the ≥2 threshold
+7          └── build_index_md.py # regenerates every index.md</code></pre>
+
+
+
+<p class="wp-block-paragraph">The frontmatter is the trigger. Until the skill is invoked, only its name and description sit in the agent’s context, and the description is what makes the agent pick the skill for the right request:</p>
+
+
+
+<pre class="wp-block-code"><code>1   ---
+2     name: 01-llm-wiki-vanilla
+3     description: "Build and query a minimal LLM-maintained wiki 
+                    from local markdown notes (modes: ingest, query)."
+4     ---</code></pre>
+
+
+
+<p class="wp-block-paragraph"><code>SKILL.md</code> holds the core steps. Step 0 locates the wiki: a <code>wiki-*/</code> folder holding both <code>raw/</code> and <code>wiki/</code>. Step 1 detects the mode. It routes to ingest only on an explicit verb (ingest, add, build) or dropped paths, and to query otherwise.</p>
+
+
+
+<p class="wp-block-paragraph">The ingest path then runs collect and dedup, copy to <code>raw/</code>, source pages, count mentions, entity and concept pages, overview, rebuild index, and log.</p>
+
+
+
+<p class="wp-block-paragraph"><code>SKILL.md</code> stays lean. It tells the agent to read <code>CONVENTIONS.md</code> and <code>PAGES.md</code> only when it needs to write something, so queries <a href="https://www.decodingai.com/p/context-engineering-for-coding-agents" target="_blank" rel="noopener">keep the context small</a> via progressive disclosure.</p>
+
+
+
+<p class="wp-block-paragraph">The pages’ Markdown YAML frontmatter follows Google’s <a href="https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md" target="_blank" rel="noopener">Open Knowledge Format</a>, which requires a mandatory <code>type</code> field, plus a name and description. Other fields depend on the type. For example, ontology objects (entities and concepts) include graph attributes such as aliases, sources, and related concepts or entities. All of this is encoded in the <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/blob/main/01-llm-wiki-vanilla/.agents/skills/01-llm-wiki-vanilla/PAGES.md">PAGES.md</a> templates.</p>
+
+
+
+<p class="wp-block-paragraph"><code>count_mentions.py</code> walks every source page’s frontmatter and returns which entity or concept passed the two-source threshold. <code>build_index_md.py</code> regenerates every index from the frontmatter metadata.</p>
+
+
+
+<p class="wp-block-paragraph">Basic math and deterministic transformations belong in scripts. Otherwise, you uselessly consume tokens, and you kind of assume that the LLM will count right. It mostly does, but not always.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>A major advantage over passing all documents into context is that a smaller model handles ingestion, while a larger model queries only a fraction of the data.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">I ran ingestion with Sonnet 5.5 and queries with Opus 5.5 for better reasoning across pages and better goal execution.</p>
+
+
+
+<p class="wp-block-paragraph">So far, we’ve implemented a vanilla skill that reads only local Markdowns. In <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/02-llm-wiki-ingest" target="_blank" rel="noopener">exercise 2</a>, we show how to extend it with multiple sources.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>How to support multiple sources (exercise 2)</strong></h2>
+
+
+
+<p class="wp-block-paragraph">An LLM wiki gets powerful when local notes, web articles, code repos, YouTube videos, and Reddit threads are interconnected in one graph. Mine pulls from my Readwise saves, Obsidian vault, and GitHub stars: separate silos that the wiki compiles into one interface I can chat with.</p>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/02-llm-wiki-ingest" target="_blank" rel="noopener">upgraded skill from exercise 2</a> handles five sources, each with its own adapter script that turns one URI into exactly one raw artifact that has the same interface across sources (origin, original path, title, authors, published date, raw path):</p>
+
+
+
+<ul class="wp-block-list">
+<li>Local files use <code>cp</code>.</li>
+
+
+
+<li><code>fetch_article.py</code> is a <code>curl</code> plus HTML cleanup.</li>
+
+
+
+<li><code>clone_repo.py</code> is a shallow clone.</li>
+
+
+
+<li><code>fetch_youtube.py</code> and <code>reddit_threads.py</code> are API calls.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Everything downstream of raw/ is origin-agnostic, so adding a source is one small fetch-and-normalize script, a per-origin ETL pipeline.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e733995&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e733995" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Repos get their own page type, since a repo is a tree, not a file. Its writer produces one short <code>ARCHITECTURE.md</code> summary in <code>wiki/repos/&lt;repo&gt;/</code> and, to avoid assuming the consumer needs more, it goes deeper only on demand.</p>
+
+
+
+<p class="wp-block-paragraph">The exercise 2 skill grows the <code>agents/</code> and <code>scripts/</code> directories with one per source:</p>
+
+
+
+<pre class="wp-block-code"><code>1   02-llm-wiki-ingest/
+2    ├── SKILL.md
+3    ├── CONVENTIONS.md
+4    ├── PAGES.md
+5    ├── SOURCES.md            # adapter contract + routing table
+6    ├── agents/
+7    │   ├── source_writer.md
+8    │   ├── repo_writer.md
+9    │   ├── page_writer.md
+10   │   └── overview_writer.md
+11   └── scripts/
+12         ├── fetch_article.py
+13         ├── clone_repo.py
+14         ├── fetch_youtube.py
+15         ├── count_mentions.py
+16         └── build_index_md.py</code></pre>
+
+
+
+<p class="wp-block-paragraph">Fetching runs in parallel, then one source writer per raw file reads it exactly once. A barrier waits for every source page because page writers combine sources, then one page writer per qualifying slug runs, then the overview writer.</p>
+
+
+
+<p class="wp-block-paragraph">As shown in image 10, fetching and writing source pages happen in parallel. Entity and concept compilation requires all sources to determine what to combine. Ontology pages can also be written in parallel once all source pages are ready.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e7342b4&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e7342b4" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">The agents are plain .md files inside the skill. The main <code>SKILL.md</code> instructs the harness to “<em>create subagents</em>” based on these files, defaulting to Sonnet. This is a powerful and easy strategy to make your skills harness-agnostic.</p>
+
+
+
+<p class="wp-block-paragraph">So far, the wiki grows only when you ingest. In <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main/03-llm-wiki-interactive" target="_blank" rel="noopener">exercise 3</a>, we will see how to capture the interactions with the wiki as a signal.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Interactive LLM wikis (exercise 3)</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Your questions are data. They show what isn’t clear to you yet. For me, as a content creator, that’s often exactly what my audience won’t understand either. The questions leave breadcrumbs of my own learning curve.</p>
+
+
+
+<p class="wp-block-paragraph">So, with this upgrade, we add three new components:</p>
+
+
+
+<ul class="wp-block-list">
+<li>questions/ logs each question as a slim pointer page.</li>
+
+
+
+<li>notes/ is a second layer of pages on top of sources, entities, and concepts.</li>
+
+
+
+<li>open-questions.md lists what the wiki can’t answer yet.</li>
+</ul>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e734d65&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e734d65" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Every logged question has four possible outcomes:</p>
+
+
+
+<ul class="wp-block-list">
+<li>A single-concept answer stays an answer.</li>
+
+
+
+<li>An answer synthesizing two or more pages, or one you ask to save, becomes a note. If the wiki created notes out of every answer, it would quickly become useless.</li>
+
+
+
+<li>An unanswerable question gets saved in <code>open-questions.md</code>.</li>
+
+
+
+<li>A repo question that <code>ARCHITECTURE.md</code> can’t answer makes the agent read the clone and write a repo note, which re-enters ingest and can push a concept over the threshold.</li>
+</ul>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e735580&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e735580" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Image 12: One question, four possible outcomes. Only repo notes flow back into the graph.</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">One thing I am still trying to calibrate is when to create a note from multiple concepts or entities, since doing this every time can quickly add a lot of noise.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>So where are LLM wikis actually useful?</strong></h2>
+
+
+
+<p class="wp-block-paragraph">LLM wikis burn tokens at ingest, so for a one-off question over a pile of files, you waste tokens and time. They’re also hard to maintain and scale next to a full knowledge graph, which makes them the wrong long-term memory for a product serving millions of users. There, use a real database, as I show in <a href="https://www.decodingai.com/p/how-to-implement-a-unified-memory-from-scratch" target="_blank" rel="noopener">implementing a unified memory from scratch</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Also, transforming your codebase into a wiki is an antipattern. You’d re-sync the wiki on every commit, and the code is already a graph that coding agents are trained to walk. The repo is already the wiki. You have to pick your battles. It doesn’t work for everything.</p>
+
+
+
+<p class="wp-block-paragraph">Where they shine is personal long-term memory scoped to one project or use case. Unlike Karpathy’s wikis, mine don’t outlive the project. Even though I can maintain them, I use them as one-off memory layers for researching a project, writing an article, or implementing a feature. Whenever the project is done, I can just kill them.</p>
+
+
+
+<p class="wp-block-paragraph">The hardcore case is my book. One wiki holds 196 raw sources, 7 repos, and 399 nodes, and I’m only at chapter 5 of 12. A second, separate wiki models the context between chapters. It answers questions like “<em>Are chunking strategies already covered in depth in previous chapters?</em>” across a ~350-page draft with hundreds of layered concepts.</p>
+
+
+
+<p class="wp-block-paragraph">Alternatives exist, like <a href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener">graphify</a>, a Claude Code skill that turns any folder into a queryable knowledge graph, but I keep everything light with my own custom skill.</p>
+
+
+
+<p class="wp-block-paragraph">So I encourage you to go to <a href="https://github.com/decodingai-magazine/llm-wiki-workshop/tree/main" target="_blank" rel="noopener">our repository</a>, look at the three exercises (vanilla, ingest, and interactive), understand the principles behind them, and build your own version.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>AI Can Win a Game, but It Doesn’t Know How to Play</title>
 		<link>https://www.oreilly.com/radar/ai-can-win-a-game-but-it-doesnt-know-how-to-play/</link>
 				<comments>https://www.oreilly.com/radar/ai-can-win-a-game-but-it-doesnt-know-how-to-play/#respond</comments>
@@ -67,7 +1086,7 @@
 
 
 
-<iframe width="850" height="450" src="https://www.youtube.com/embed/VGrKRoYuAGg?si=-J331_JnCcl5J9My" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="850" height="450" src="https://www.youtube.com/embed/VGrKRoYuAGg?si=-J331_JnCcl5J9My" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 
@@ -686,7 +1705,7 @@
 
 
 
-<iframe width="800" height="450" src="https://www.youtube.com/embed/ein1GFmvRpw?si=SQWyARdmUAbHO01Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/ein1GFmvRpw?si=SQWyARdmUAbHO01Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 
@@ -792,7 +1811,7 @@
 
 
 
-<iframe width="800" height="450" src="https://www.youtube.com/embed/PVAYDXTFTpI?si=Dq2ocoMOH8TZ6saK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/PVAYDXTFTpI?si=Dq2ocoMOH8TZ6saK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 
@@ -939,7 +1958,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0efdbf2a621&quot;}" data-wp-interactive="core/image" data-wp-key="6b0efdbf2a621" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e747ba9&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e747ba9" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1226,7 +2245,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0efdbf2e3e7&quot;}" data-wp-interactive="core/image" data-wp-key="6b0efdbf2e3e7" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e74bc17&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e74bc17" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1263,7 +2282,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0efdbf2ec2d&quot;}" data-wp-interactive="core/image" data-wp-key="6b0efdbf2ec2d" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e74c588&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e74c588" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1401,7 +2420,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0efdbf31757&quot;}" data-wp-interactive="core/image" data-wp-key="6b0efdbf31757" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e74f89a&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e74f89a" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2324,7 +3343,7 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b0efdbf3f62b&quot;}" data-wp-interactive="core/image" data-wp-key="6b0efdbf3f62b" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e75e209&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e75e209" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2651,7 +3670,6 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 		<item>
 		<title>Modeling Software’s Business Impact</title>
 		<link>https://www.oreilly.com/radar/modeling-softwares-business-impact/</link>
-				<comments>https://www.oreilly.com/radar/modeling-softwares-business-impact/#respond</comments>
 				<pubDate>Wed, 18 Nov 2026 11:54:10 +0000</pubDate>
 					<dc:creator><![CDATA[James Shore]]></dc:creator>
 						<category><![CDATA[AI & ML]]></category>
@@ -2925,324 +3943,6 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 
 <ol class="wp-block-footnotes"><li id="60afac79-66ad-4bc2-94c9-159da0cd1b49">Many thanks to Jeff Patton for introducing me to Pirate Metrics. <a href="#60afac79-66ad-4bc2-94c9-159da0cd1b49-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="613bcd43-6181-44c0-b63d-29337dfd8206">If you choose a discount rate that represents the minimum rate of return you want to see, the net present value represents the most you can spend. <a href="#613bcd43-6181-44c0-b63d-29337dfd8206-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/modeling-softwares-business-impact/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>The Value of Human Expertise in The Software Factory</title>
-		<link>https://www.oreilly.com/radar/the-value-of-human-expertise-in-the-software-factory/</link>
-				<pubDate>Tue, 17 Nov 2026 16:55:03 +0000</pubDate>
-					<dc:creator><![CDATA[Louise Cox]]></dc:creator>
-						<category><![CDATA[AI & ML]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20241</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/The-value-of-human-expertise-in-the-software-factory-image-created-with-Gemini-scaled.jpeg" 
-				medium="image" 
-				type="image/jpeg" 
-				width="2560" 
-				height="1429" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/The-value-of-human-expertise-in-the-software-factory-image-created-with-Gemini-160x160.jpeg" 
-				width="160" 
-				height="160" 
-			/>
-		
-		
-				<description><![CDATA[“Any sufficiently advanced technology is indistinguishable from magic.” – Arthur C. Clarke Most developers now write less code by hand. Gergely Orosz recently posted that modern software engineering is no longer done without LLMs and will no longer be done without them. Some miss writing code, while others question how much of the code that [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>“Any sufficiently advanced technology is indistinguishable from magic.” – Arthur C. Clarke</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">Most developers now write less code by hand. Gergely Orosz recently <a href="https://lnkd.in/p/eZEBWQ5C" target="_blank" rel="noopener">posted</a> that modern software engineering is no longer done without LLMs and will no longer be done without them. Some miss writing code, while <a href="https://www.linkedin.com/posts/amandamayfielddev_okay-so-i-see-people-posting-about-not-share-7515808898981748736-pXs7/?utm_source=social_share_send&amp;utm_medium=member_desktop_web&amp;rcm=ACoAAAoBcr4BDAP5uaUTUZLtclCvsD9TH6BHG-o" target="_blank" rel="noopener">others</a> question how much of the code that agents produce should be read. Writing and reading code gave a lot of developers satisfaction and identity, and as Kent Beck has <a href="https://howmanyctos.com/episodes/92-the-human-needs-augmented-coding-conversation-kent-beck/" target="_blank" rel="noopener">put it</a>, a sense of competence. I saw this in real time.</p>
-
-
-
-<p class="wp-block-paragraph">Ten years ago, I’d sit at conferences and feel a sense of wonder whenever anyone was brave enough to do a live demo. I felt gleeful when they wrote lines of code, went back to fix mistakes, and made something cool and interesting appear on the screen in front of me. It was magical, and I’m sure that magic is why a lot of developers got into this industry. I can partly understand the sense of loss that people are experiencing. I saw magic, they were in charge of the craft of their code, and that hands-on task has now been given to agents. Where does that expertise go when AI is now writing so much of the code?</p>
-
-
-
-<p class="wp-block-paragraph">As Tim O’Reilly wrote in his recent <a href="https://oreillyradar.substack.com/p/superpowers-for-humans?r=1fls4c&amp;utm_campaign=post-expanded-share&amp;utm_medium=web" target="_blank" rel="noopener">Radar post</a>, O’Reilly is a business built on cultivating and sharing human expertise. Our job is to find the high ground where that expertise still matters. For developers working in a new world of agentic software factories, I think the expertise you built writing and maintaining software hasn’t gone, it’s just moved. Your expertise now shapes how agents produce software and what evidence you need before we trust the result. To me, AI is enabling you to be magical <a href="https://lnkd.in/p/eFSWBsav" target="_blank" rel="noopener">faster</a>.</p>
-
-
-
-<p class="wp-block-paragraph">Agents amplify whatever you give them, but you need to understand it in the first place. I couldn’t swarm a fleet of agents in the same way a developer can because I don’t have the expertise. You need to understand code. The expertise has gone to a new level of abstraction.</p>
-
-
-
-<p class="wp-block-paragraph">When I spoke recently with Avi Flombaum, the founder of Flatiron School, he agreed that developers’ value was never solely in writing or reading code. AI changes the mechanics, but experience still matters for understanding complex problem domains, articulating what needs to be built, and bringing judgment and ambition to the work. In a separate conversation with Ken Kousen, he pointed out, “We’ve been working with third-party code generators for years; we just called it outsourcing.” This new world of designing AI workflows, setting guardrails, and managing agents much as you would an engineering team, reveals a chance to use accumulated expertise more. It’s your software engineering expertise that matters.</p>
-
-
-
-<p class="wp-block-paragraph">Software factories make this shift especially visible. Companies are now putting agents to work across the development lifecycle, aiming to take work from an initial signal through implementation, validation, and deployment without a person at every step. But generating more code is only part of that process. Without changes elsewhere, you can burn a lot of tokens producing a pile of pull requests that someone still has to review. Anthropic’s <a href="https://claude.com/resources/articles/the-ai-native-sdlc-playbook" target="_blank" rel="noopener">AI-native SDLC playbook</a> points out that speeding up implementation shifts pressure onto planning, testing, review, handoffs and approvals, and faster coding tools don’t speed those up on their own. Someone has to understand the whole process well enough to redesign it.</p>
-
-
-
-<p class="wp-block-paragraph">In a software factory, that judgment has to be built into the system. Humans design the workflow, define the conditions under which work can proceed, and decide which exceptions need their attention. Anthropic <a href="https://claude.com/blog/how-anthropic-secures-its-ai-native-software-development-lifecycle" target="_blank" rel="noopener">reports</a> that Claude authors about 80% of the code merged into its codebase, alongside a review process that combines automated checks with human oversight according to risk.</p>
-
-
-
-<p class="wp-block-paragraph">The state of the code matters too. <a href="https://codescene.com/blog/unhealthy-code-is-burning-your-token-usage-heres-the-data" target="_blank" rel="noopener">Adam Tornhill</a> and the CodeScene research team found that across C++, Java, and Python codebases, agents working on unhealthy code used 35–45% more tokens to complete the same tasks. That makes refactoring the parts of a codebase agents touch most a sensible investment, but someone has to know which parts those are, decide what “better” looks like, and confirm that behavior hasn’t changed.</p>
-
-
-
-<p class="wp-block-paragraph">Context works the same way. In <a href="https://newsletter.port.io/p/how-to-build-context-lake-that-saves-tokens" target="_blank" rel="noopener">Port’s testing</a>, giving agents structured context cut costs by about 58% compared with direct access to separate MCP servers. Adding instructions on where to find relevant information pushed the savings to around 80%. Those figures are specific to Port’s experiment, but the work behind them will be familiar to any experienced developer: knowing which relationships in a system matter, and keeping that knowledge accurate as the system changes. Testing tells you whether a particular change works, but evaluating the workflow tells you how reliably it produces acceptable changes and when a person needs to step in.</p>
-
-
-
-<p class="wp-block-paragraph">In <em><a href="https://learning.oreilly.com/library/view/-/9798341660717/ch03.html" target="_blank" rel="noopener">Evals for AI Engineers</a></em>, Shreya Shankar and Hamel Husain describe starting with real traces of what the system did. First comes open coding: reading the traces and writing short notes on what went wrong. Then comes axial coding: grouping those notes into failure categories based on what you actually see. A developer who has spent years debugging production systems will spot the failures that matter and set aside the ones that don’t far faster than someone who hasn’t. That’s where developers’ experience shows up now: in the problems they define, the standards they set, and the evidence they demand before anything ships.</p>
-
-
-
-<p class="wp-block-paragraph">Every shift in every industry has made some people miss the old ways, but the industry has survived. Back in December 2025 I <a href="https://www.oreilly.com/radar/software-in-the-age-of-ai/" target="_blank" rel="noopener">wrote</a>: “AI rewards strong engineering; it doesn’t replace it,” and I stand by that statement. Developers are still magical to me, even when they’re not the ones writing the code. I couldn’t build a software factory myself because I don’t have the years of experience it takes to know where agents should work, how to guardrail them, and how to judge what they produce. The developers who do are the ones I trust to build it. And, as Ben O’Mahony pointed out to me recently, “Those who have a lot of exposure to Agentic engineering have seen past the magic and are back to engineering!” It’s an exciting time to be involved.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Want to understand how to think about engineering craft in this new world? Join Avi Flombaum for his new series, <a href="https://learning.oreilly.com/live-events/the-agentic-rethink-with-avi-flombaum/0642572481711/" target="_blank" rel="noopener">The Agentic Rethink</a>, starting Wednesday, Jan. 13, 2027, on the O’Reilly platform.</p>
-]]></content:encoded>
-										</item>
-		<item>
-		<title>When AI-Generated Data Becomes Tomorrow’s Ground Truth</title>
-		<link>https://www.oreilly.com/radar/when-ai-generated-data-becomes-tomorrows-ground-truth/</link>
-				<pubDate>Tue, 17 Nov 2026 11:54:15 +0000</pubDate>
-					<dc:creator><![CDATA[Shreshta Shyamsundar and Chidambaram GS]]></dc:creator>
-						<category><![CDATA[AI & ML]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20237</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/When-AI-generated-data-becomes-tomorrows-ground-truth-image-created-with-Gemini-scaled.jpeg" 
-				medium="image" 
-				type="image/jpeg" 
-				width="2560" 
-				height="1429" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/When-AI-generated-data-becomes-tomorrows-ground-truth-image-created-with-Gemini-160x160.jpeg" 
-				width="160" 
-				height="160" 
-			/>
-		
-		
-				<description><![CDATA[Manufacturers qualify suppliers before trusting them with critical work. Before a supplier can provide parts for a regulated product such as a medical device, the manufacturer collects evidence: quality certifications, test reports, insurance documents, and regulatory approvals. Increasingly, an AI agent reads that evidence first. The agent reviews the documents and proposes a finding, and [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Manufacturers qualify suppliers before trusting them with critical work. Before a supplier can provide parts for a regulated product such as a medical device, the manufacturer collects evidence: quality certifications, test reports, insurance documents, and regulatory approvals. Increasingly, an AI agent reads that evidence first. The agent reviews the documents and proposes a finding, and a business process decides whether the finding is good enough for the supplier to be accepted. Once a supplier is accepted, that decision is recorded in the manufacturer’s supplier-management system. From there, sourcing workflows, readiness dashboards, and program reports all rely on that record without repeating the review.</p>
-
-
-
-<p class="wp-block-paragraph">Here is how that process can go wrong. A supplier-review agent examines a new supplier’s documents and concludes that a mandatory quality certificate is valid. The qualification workflow accepts the finding, the supplier is recorded as compliant, and the procurement lead approves the supplier for an upcoming order. A few days later, a human reviewer notices that the certificate does not cover the part being sourced; the agent had misread the certificate’s scope. At 11:00am, the reviewer corrects the supplier record and sends the supplier back for review. At 2:00pm, the readiness dashboard still shows the supplier as cleared, and a program report still lists the supplier as compliant. The procurement lead’s sourcing decision remains in force, and nothing tells the procurement lead that the evidence behind it has changed.</p>
-
-
-
-<p class="wp-block-paragraph">A misread scope is only one way a certificate finding can fail. A certificate may be revoked after it was checked, expire before the order ships, apply to a different plant than the one making the part, or turn out to be forged. In each case, someone can correct the supplier record while the systems that already used the old finding keep acting on it.</p>
-
-
-
-<p class="wp-block-paragraph">No system in this example malfunctioned. Each one processed information that appeared valid under its local contract, yet the combined result was wrong. The manufacturer had corrected a value without correcting its influence. Part of this is a familiar problem: Enterprise systems have always struggled to keep reports, indexes, caches, and workflow state in line with the source record. Agents make the problem harder because they generate conclusions. A conclusion can be assembled from several sources, rewritten in reports, and retrieved later as if it were independent evidence. Reconciliation can make stored values agree. It cannot reveal that differently worded records come from the same conclusion, or find the decisions that already relied on that conclusion.</p>
-
-
-
-<p class="wp-block-paragraph">This problem is not limited to manufacturing. In our work across banking, telecommunications, and resources, it appears wherever an agent’s output becomes a record that other systems trust. A fraud classification is written into a case record. A risk assessment is summarized in a management report. An incident diagnosis becomes part of a knowledge base. In each of these cases, as in the supplier example, the conclusion loses some of its original context at every step it passes through and begins to influence decisions made later.</p>
-
-
-
-<p class="wp-block-paragraph">The conclusion can also travel back into model development. Accepted findings become labeled examples, evaluation sets, and fine-tuning data, where they are treated as ground truth for the next model. If an incorrect supplier finding survives correction in the operational systems, a future model may learn it. Whether the conclusion ends up in a dashboard, a report, or a training set, the hard problem is the same: finding every consequential decision that depends on a result that can change.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>When an answer acquires authority</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Look again at the supplier-review agent’s conclusion that the certificate is valid. When the agent produces that conclusion, it is a generated assertion: a claim made by a model, with no business authority until the qualification workflow accepts it for a specific use, such as approving the supplier for sourcing. The words “certificate valid” also change character as they move. In the agent’s response, they are visibly part of an AI-assisted assessment. In the supplier master record, the same words look like an established fact. The dashboard strips away more context: It shows the supplier as cleared, with no sign of which checks were incomplete or whether a review was pending. The program report compresses the finding into a sentence, and the search index splits that sentence into passages that can be retrieved on their own.</p>
-
-
-
-<p class="wp-block-paragraph">Along the way, enterprise systems tend to keep the value the agent produced and lose the conditions under which it was produced. A label saying that the finding was AI-generated may survive on the supplier record and disappear from a dashboard total, a data export, or a retrieval chunk. As that context falls away, the conclusion takes on the authority of whichever system is carrying it.</p>
-
-
-
-<p class="wp-block-paragraph">That is why two questions need to be kept separate: Who produced a result? And who is allowed to rely on it? An agent may be allowed to record a proposed finding without being allowed to establish a business fact. The same finding may be good enough to move a supplier up a review queue and not good enough to approve the supplier or release a payment. Where that line falls depends on what is at stake and which controls grant authority for that use. Once the qualification workflow accepts a finding, downstream systems usually treat it as settled and do not repeat the checks. That is efficient, and it creates an obligation: Those systems still need to know which decisions rely on the finding and under what conditions.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>When repetition looks like corroboration</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Acceptance also multiplies the finding. Once the supplier is recorded as compliant, the readiness dashboard shows the supplier as cleared, the sourcing workflow moves forward, and the program report repeats the approval. A later agent, when asked about the supplier, can retrieve the supplier record and the program report as two separate documents, each appearing to support the same conclusion. Across the supplier record, the program report, and the dashboard, one says the evidence was verified, another says the controls passed, and a third shows an approved outcome. What appears to be corroboration is propagation: several records repeating one finding. Because each system changes the wording or format, the duplication is easy to miss.</p>
-
-
-
-<p class="wp-block-paragraph">A stronger model will not reliably catch this duplication when the retrieval system presents the copies as unrelated documents. Reranking improves relevance, but every copy may be relevant. Telling the model to look for independent evidence cannot restore ancestry that was discarded before the documents reached it. Agent memory makes the problem worse. An agent that records its own finding and retrieves it a week later is citing itself, and nothing in the retrieved passage says so. In multi-agent workflows, one agent’s summary becomes another agent’s context, and a third agent’s supposedly independent check may read both.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Decision lineage is the missing recovery path</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Existing tools cover parts of this problem. W3C PROV models the entities, activities, and agents involved in producing data, establishing origin and responsibility.<sup>[1]</sup> OpenLineage standardizes lineage metadata around datasets, jobs, and runs.<sup>[2]</sup> Event sourcing records changes to application state as a sequence of events.<sup>[3]</sup> PROV is expressive enough to model the whole supplier example. The gap is in implementation. Lineage tooling often stops at dataset and job boundaries and rarely reaches the decision record or the retrieval layer that assembles an agent’s context. As usually deployed, none of these tools answers the question that matters after the certificate finding changes: Which decisions still depend on it? Decision lineage extends these mechanisms. It records the relationship between the source evidence, the generated assertion, the authority granted to that assertion, and the decisions that rely on it.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="has-text-align-center wp-block-paragraph"><em>Data lineage tells us where an assertion traveled. Decision lineage tells us what the organization did because it believed the assertion.</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">In the supplier example, the chain runs from the certificate to the agent’s finding to the accepted supplier record to the procurement lead’s sourcing decision and on to the dashboard, report, and search index that reuse the finding. If the certificate turns out to be invalid, that chain lets the system find the sourcing decision and identify every report, workflow, and AI output that inherited the old finding, before any of them influence another decision.</p>
-
-
-
-<p class="wp-block-paragraph">The chain also marks where automated recovery and business accountability separate. Software can identify the affected artifacts, stop the withdrawn finding from appearing as current evidence, and open a review task for the person who owns the decision. That person decides whether the decision still stands, needs to be reversed, or needs to be communicated to customers or regulators. An implementation might remove stale search entries automatically while still requiring human approval to change a sourcing decision that has already been made.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>A production pattern for preserving decision dependence</strong></h2>
-
-
-
-<p class="wp-block-paragraph">The pattern starts where the agent’s output enters the system of record. The agent records its finding as a proposal, tied to the evidence it reviewed. A deterministic workflow, owned by the business, decides whether that proposal gains authority for a defined use. If a required check cannot run, the finding stays a proposal and is never silently promoted. Keeping proposals separate from accepted findings prevents accidental promotion, but it does not record what happens next, when the sourcing decision relies on the accepted finding. The decision needs a link back to that finding and to the version of the evidence behind it. This does not require a universal graph of everything the agent touched. For a high-consequence decision, it is enough that the finding’s influence can still be traced after the workflow has finished.</p>
-
-
-
-<p class="wp-block-paragraph">The dependency record that holds this link can be small. For the supplier example, it might look like this:</p>
-
-
-
-<pre class="wp-block-code"><code>{
-  "assertion_id": "asr-7781",
-  "claim": "Mandatory certificate valid for supplier S-204",
-  "evidence_snapshot": "evd-2291@v3",
-  "authority": {
-    "granted_by": "qualification-workflow",
-    "scope": &#91;"sourcing-approval"]
-  },
-  "dependent_decisions": &#91;"sourcing-5520"],
-  "derived_artifacts": &#91;"dashboard:readiness",
-                        "report:program-q3",
-                        "index:supplier-docs"],
-  "status": "accepted"
-}
-</code></pre>
-
-
-
-<p class="wp-block-paragraph">When the certificate finding is withdrawn, the record’s status changes to withdrawn, and the <code>dependent_decisions</code> and <code>derived_artifacts</code> fields become the list of everything that needs to be revisited.</p>
-
-
-
-<p class="wp-block-paragraph">The dependency record has to survive as the finding is copied downstream, because the same finding may come back through the program report or the search index. When a later agent retrieves both the supplier record and the program report, the retrieval layer should recognize that they share an origin and present them as two copies of one finding. If the finding has been withdrawn, the retrieval layer should filter or flag both copies before they reach the agent.</p>
-
-
-
-<p class="wp-block-paragraph">When a finding turns out to be wrong it is withdrawn, and the supplier goes back to review. The dependency record lets services find the decisions that relied on the finding, recompute dashboards, flag reports for regeneration, remove stale search results, and stop pending workflows. Decisions that have already taken effect go back to their owners, and nothing is reversed automatically. Cache invalidation, vector-index refresh, report regeneration, and workflow reversal are all parts of the same recovery job. A correction has traveled far enough only when the old finding no longer drives any current decision.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Where the pattern is worth the cost</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Not every AI output needs decision lineage. An answer that is low-stakes, never stored, never reused as evidence, and cheap to regenerate can live with ordinary logging. Decision lineage earns its cost once an AI-generated finding can affect an approval, a payment, safety, compliance, or later machine decisions. By the time an error in such a finding is discovered, the finding may already have changed what the organization did, so recovery has to finish within the time the business process can tolerate. That recovery work, finding and reconsidering the decisions affected when evidence changes, is what the pattern makes cheaper.</p>
-
-
-
-<p class="wp-block-paragraph">The pattern also does not require tracking every word an agent produces. The unit to track is the material assertion: a specific claim, such as “the certificate is valid,” that could change a decision if it were wrong. A long supplier assessment may contain only one or two material assertions. Recording dependencies for those claims is more useful than keeping a complete trace of everything the agent wrote, and it costs less in storage, privacy exposure, and operations.</p>
-
-
-
-<p class="wp-block-paragraph">Tracking ancestry also has to be precise enough to keep independent evidence independent. If two laboratories separately validate the same certificate, the system should not merge their results into a single source just because they agree. What matters is whether the observations share an origin, and similar wording proves nothing either way.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>How to test whether correction traveled far enough</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Recording dependencies proves little unless a correction actually travels through them, so the pattern needs a test. In a controlled environment, introduce an incorrect finding, let it reach a report and a search index, and then withdraw it. The test passes only if the affected decision can be found, and the stale copies stop appearing as evidence within the recovery time the process requires.</p>
-
-
-
-<p class="wp-block-paragraph">Three indicators show how well the test went. Decision coverage is the share of high-consequence decisions that can be traced back to a supporting finding. Time to impact is the time between withdrawing a finding and identifying the decisions it affected. Stale-evidence leakage counts the withdrawn copies still returned as current evidence. Targets depend on the process. A payment approval might need affected decisions identified within the hour, with zero leakage, while a review-queue priority may tolerate a day.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Replay the supplier decision</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Now return to the supplier example and run it again with the pattern in place. When the supplier-review agent concludes that the certificate is valid, its finding is recorded as a proposal tied to the documents it reviewed. The qualification workflow checks the finding, grants it authority for the sourcing decision, and writes the dependency record shown earlier. The dashboard and program report still pick up the accepted finding, and a later agent that retrieves both sees them as two copies of one finding.</p>
-
-
-
-<p class="wp-block-paragraph">When the reviewer corrects the record at 11:00am, the finding is withdrawn and the supplier goes back to review. This time the correction travels. The dashboard recomputes, the program report is flagged for regeneration, stale entries drop out of the search index, and the procurement lead gets a task to review the sourcing decision. By 2:00pm, the dashboard shows the supplier as under review.</p>
-
-
-
-<p class="wp-block-paragraph">The procurement lead can now see that the certificate finding changed, which decision relied on it, and which reports and records carried it. The original mistake still happened. Its spread is now visible, and its consequences go back to someone who can act on them.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Ground truth begins with the next decision</strong></h2>
-
-
-
-<p class="wp-block-paragraph">In the supplier example, the procurement lead never treated the model’s response as final. The finding became organizational truth because the supplier system accepted it, the workflow advanced, the report repeated it, and later systems inherited its authority.</p>
-
-
-
-<p class="wp-block-paragraph">Decision lineage does not prove that the original evidence is authentic, replace data-quality or entitlement controls, or make a model’s conclusions accurate. It addresses what happens after a finding exists: how its influence is recorded, found, and reconsidered across the decisions that depend on it. For the manufacturer, correcting the certificate record was only the first step. Recovery also meant finding the sourcing decision that relied on the finding and stopping stale copies from coming back as current evidence.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><strong>AI-generated data becomes ground truth the moment the next decision stops asking where it came from.</strong></p>
-</blockquote>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<h3 class="wp-block-heading">References</h3>
-
-
-
-<ol class="wp-block-list">
-<li>World Wide Web Consortium, “PROV-Overview: An Overview of the PROV Family of Documents,” April 30, 2013. <a href="https://www.w3.org/TR/prov-overview/" target="_blank" rel="noopener">View the W3C PROV overview.</a></li>
-
-
-
-<li>OpenLineage, “An Open Framework for Data Lineage Collection and Analysis.” <a href="https://openlineage.io/" target="_blank" rel="noopener">View the OpenLineage documentation.</a></li>
-
-
-
-<li>Martin Fowler, “Event Sourcing,” December 12, 2005. <a href="https://martinfowler.com/eaaDev/EventSourcing.html" target="_blank" rel="noopener">Read “Event Sourcing.</a>”</li>
-</ol>
-]]></content:encoded>
 										</item>
 	</channel>
 </rss>
@@ -3250,9 +3950,9 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 90/90 objects using Memcached
+Object Caching 114/115 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-01 17:02:55 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-02 17:14:15 by W3 Total Cache
 -->
