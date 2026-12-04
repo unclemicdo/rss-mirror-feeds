@@ -4,7 +4,7 @@
 		<description><![CDATA[We help founders make something people want. The Y Combinator Podcast is where builders talk about building. From the earliest days of an idea to scaling a company that changes the world, YC partners and founders share real stories, lessons, and tactics from the frontlines.]]></description>
 		<link>http://www.ycombinator.com</link>
 		<generator>Anchor Podcasts</generator>
-		<lastBuildDate>Wed, 02 Dec 2026 06:43:21 GMT</lastBuildDate>
+		<lastBuildDate>Thu, 03 Dec 2026 17:50:36 GMT</lastBuildDate>
 		<atom:link href="https://anchor.fm/s/8c1524bc/podcast/rss" rel="self" type="application/rss+xml"/>
 		<author><![CDATA[Y Combinator]]></author>
 		<copyright><![CDATA[Y Combinator]]></copyright>
@@ -21,19 +21,19 @@
 		<itunes:category text="Technology"/>
 		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/23401959/23401959-1715188660604-894894aeaa81c.jpg"/>
 		<item>
-			<title><![CDATA[How To Build The Future: Supabase]]></title>
-			<description><![CDATA[<p>Supabase (YC S20) is a backend-as-a-service built around Postgres, and it’s completely changed the way companies manage their data.<strong>Today, they oversee more than 50 million databases and deploy over a million new ones every week, 70% of which are created by AI agents.</strong>For How to Build the Future, co-founders Paul Copplestone and Ant Wilson sit down with Jared and Harj to tell the story of how Supabase got here, from an unfinished product that unexpectedly took off on Hacker News to becoming one of the default backends for a new generation of AI-built software.They also explore what happens as the ability to build software spreads far beyond traditional developers, and what the world could look like when almost anyone can become a builder.</p>
+			<title><![CDATA[He Helped Build Grok. Now He’s Betting Against the Labs.]]></title>
+			<description><![CDATA[<p>For years, the most powerful AI has come from a handful of labs. Igor Babuschkin thinks the next chapter will look very different, with companies training and owning intelligence of their own.</p><p>He’s helped build some of the world’s most advanced AI systems, from AlphaStar and AlphaCode at DeepMind to OpenAI’s reasoning work and Grok at xAI. Now he’s building River AI, which has raised more than $1 billion and grown past $100 million in ARR around that same bet.</p><p>In this episode of the Lightcone, Igor joins Garry, Jared, and Harj to explain why training your own models suddenly makes sense again, how agents are making that dramatically easier, and why the next generation of companies may be much smaller teams with far more leverage.</p><p>He also shares a vision for a more distributed future for AI, where intelligence is cheaper, more personal, and owned by the people and companies using it.</p>
 ]]></description>
-			<link>https://podcasters.spotify.com/pod/show/ycombinator/episodes/How-To-Build-The-Future-Supabase-e3td2p2</link>
-			<guid isPermaLink="false">2edba0ca-423c-4a1e-8df1-ff76e177aec7</guid>
+			<link>https://podcasters.spotify.com/pod/show/ycombinator/episodes/He-Helped-Build-Grok--Now-Hes-Betting-Against-the-Labs-e3tggt4</link>
+			<guid isPermaLink="false">f791116a-3a9e-474f-a06f-f67ebcf07f34</guid>
 			<dc:creator><![CDATA[Y Combinator]]></dc:creator>
-			<pubDate>Wed, 02 Dec 2026 06:40:40 GMT</pubDate>
-			<enclosure url="https://anchor.fm/s/8c1524bc/podcast/play/130500834/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438163703-44100-2-ec93922084e4a8.mp3" length="1296508" type="audio/mpeg"/>
-			<itunes:summary>&lt;p&gt;Supabase (YC S20) is a backend-as-a-service built around Postgres, and it’s completely changed the way companies manage their data.&lt;strong&gt;Today, they oversee more than 50 million databases and deploy over a million new ones every week, 70% of which are created by AI agents.&lt;/strong&gt;For How to Build the Future, co-founders Paul Copplestone and Ant Wilson sit down with Jared and Harj to tell the story of how Supabase got here, from an unfinished product that unexpectedly took off on Hacker News to becoming one of the default backends for a new generation of AI-built software.They also explore what happens as the ability to build software spreads far beyond traditional developers, and what the world could look like when almost anyone can become a builder.&lt;/p&gt;
+			<pubDate>Thu, 03 Dec 2026 17:34:07 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/8c1524bc/podcast/play/130613604/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438317953-44100-2-b4ba1cabf08c98.mp3" length="46665141" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;For years, the most powerful AI has come from a handful of labs. Igor Babuschkin thinks the next chapter will look very different, with companies training and owning intelligence of their own.&lt;/p&gt;&lt;p&gt;He’s helped build some of the world’s most advanced AI systems, from AlphaStar and AlphaCode at DeepMind to OpenAI’s reasoning work and Grok at xAI. Now he’s building River AI, which has raised more than $1 billion and grown past $100 million in ARR around that same bet.&lt;/p&gt;&lt;p&gt;In this episode of the Lightcone, Igor joins Garry, Jared, and Harj to explain why training your own models suddenly makes sense again, how agents are making that dramatically easier, and why the next generation of companies may be much smaller teams with far more leverage.&lt;/p&gt;&lt;p&gt;He also shares a vision for a more distributed future for AI, where intelligence is cheaper, more personal, and owned by the people and companies using it.&lt;/p&gt;
 </itunes:summary>
 			<itunes:explicit>false</itunes:explicit>
-			<itunes:duration>00:01:21</itunes:duration>
-			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/23401959/23401959-1796193542013-7034444882d7e8.jpg"/>
+			<itunes:duration>00:48:36</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/23401959/23401959-1796318922772-95f3a362a29ab.jpg"/>
 			<itunes:episodeType>full</itunes:episodeType>
 		</item>
 		<item>

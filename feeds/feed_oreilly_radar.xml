@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Wed, 02 Dec 2026 17:14:03 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 17:02:22 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,158 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>The Scaffolding Under the Speed</title>
+		<link>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/</link>
+				<comments>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/#respond</comments>
+				<pubDate>Thu, 03 Dec 2026 11:54:34 +0000</pubDate>
+					<dc:creator><![CDATA[Sar Haidar]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[DevOps]]></category>
+		<category><![CDATA[Software Development]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20419</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/The-scaffolding-underneath-the-speed-image-created-with-ChatGPT.png" 
+				medium="image" 
+				type="image/png" 
+				width="1755" 
+				height="896" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/The-scaffolding-underneath-the-speed-image-created-with-ChatGPT-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+		
+				<description><![CDATA[In early October, I was watching 60 Minutes when Jon Wertheim started interviewing Brendan Foody, the CEO of Mercor. I hadn’t heard of the company. Mercor has assembled “an army of more than 100,000 freelancers,” including winemakers, music producers, and a physician, who are paid $20 to $200 an hour to teach AI models how [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">In early October, I was watching <em>60 Minutes</em> when Jon Wertheim started interviewing Brendan Foody, the CEO of <a href="https://www.cbsnews.com/news/will-ai-take-my-job-60-minutes-transcript/" target="_blank" rel="noopener">Mercor</a>. I hadn’t heard of the company. Mercor has assembled “an army of more than 100,000 freelancers,” including winemakers, music producers, and a physician, who are paid <a href="https://www.cbsnews.com/news/artificial-intelligence-trained-to-help-with-careers-60-minutes/" target="_blank" rel="noopener">$20 to $200 an hour</a> to teach AI models how to do their jobs. The physician said that on one project, “We were training the AI to be able to accurately interpret laboratory results.”</p>
+
+
+
+<p class="wp-block-paragraph">The segment got me thinking about my own work. I’m a DevOps engineer. AI now reaches into almost every stage of the software lifecycle I work in. My wife is an executive director in healthcare administration. Her work has, as of now, very little to do with AI. The difference between us is that my profession spent decades building the scaffolding that AI now climbs. Hers, which works in a different way, hasn&#8217;t built it.</p>
+
+
+
+<p class="wp-block-paragraph">The speed we’re seeing from AI in software is not merely the brilliance of the models. It is decades of tooling, automation, and process that developers built for themselves.</p>
+
+
+
+<h2 class="wp-block-heading">The scaffolding</h2>
+
+
+
+<p class="wp-block-paragraph">Watch a coding agent close a GitHub issue and count what it relies on. It clones a repository, reads its history, changes some files, runs the tests, pushes a branch, and waits for the pipeline to go green. Developers built that machinery over decades, well before using AI to generate code made any sense. Each piece fixed a human problem: losing work, shipping broken code, configuring servers by hand, throwing releases over the wall to operations. Solving those problems had a side effect: Software work became something a machine could read, check, and change.</p>
+
+
+
+<p class="wp-block-paragraph">It started with the most basic frustration: losing track of what changed. Version control runs from SCCS <a href="https://en.wikipedia.org/wiki/Version_control" target="_blank" rel="noopener">in 1972</a> through CVS and Subversion to Git in 2005, with <a href="https://en.wikipedia.org/wiki/GitHub" target="_blank" rel="noopener">GitHub</a> arriving in 2008. Every change became recorded, attributed, and reversible. For developers, that meant they could experiment without fear of breaking something for good.</p>
+
+
+
+<p class="wp-block-paragraph">Knowing what changed was only half the problem. A program was assembled from many source files. After every change, someone had to remember which ones to recompile. Stuart Feldman wrote Make at Bell Labs in the mid-1970s (his <a href="https://doi.org/10.1002/spe.4380090402" target="_blank" rel="noopener">1979 paper</a> says it had been “in use on UNIX systems since 1975”) after Steve Johnson came “<a href="http://www.catb.org/esr/writings/taoup/html/ch15s04.html" target="_blank" rel="noopener">storming into my office</a>, cursing the Fates that had caused him to waste a morning debugging a correct program.” The bug had been fixed; the file just hadn’t been recompiled. Feldman’s answer was to let the machine compare what had changed against what had been built. That pattern repeats: A developer gets frustrated, the frustration becomes a tool, and the tool becomes infrastructure.</p>
+
+
+
+<p class="wp-block-paragraph">Make came out of Unix, which gave this whole tradition its shape. Doug McIlroy summed up the <a href="https://en.wikipedia.org/wiki/Unix_philosophy" target="_blank" rel="noopener">Unix philosophy</a> as: “Write programs that do one thing and do it well. Write programs to work together. Write programs to handle text streams, because that is a universal interface.” In 1991 Linus Torvalds announced a free Unix-like system that was “<a href="https://en.wikipedia.org/wiki/History_of_Linux" target="_blank" rel="noopener">just a hobby, won’t be big and professional like gnu</a>.” Linux became the floor nearly everything else stands on. A coding agent works the way a sysadmin does, by typing commands into a shell and reading the text that comes back. The universal interface McIlroy described turned out to be the one a language model speaks natively.</p>
+
+
+
+<p class="wp-block-paragraph">Automating builds raised the next question: Did the thing that was built work? Testing frameworks answered it. As <a href="https://martinfowler.com/bliki/Xunit.html" target="_blank" rel="noopener">Martin Fowler tells it</a>, “JUnit was born on a flight from Zurich to the 1997 OOPSLA in Atlanta,” pair-programmed by Kent Beck and Erich Gamma. Automated tests turned “it works” from an opinion into something a machine could check. Continuous integration, which Fowler’s <a href="https://martinfowler.com/articles/continuousIntegration.html" target="_blank" rel="noopener">2000 essay</a> helped spread, ran those checks on every change. GitHub Actions moved them inside the repository in 2019. That loop of change, test, and fix is the loop an agent runs today. A model can’t understand why a codebase is correct. The tests tell it when it isn’t.</p>
+
+
+
+<p class="wp-block-paragraph">Operations was still handcraft. A server was a physical machine that someone named, racked, and nursed back to health. Virtualization changed that. With <a href="https://en.wikipedia.org/wiki/VMware" target="_blank" rel="noopener">ESX Server in 2001</a>, VMware turned a server into a file that could be copied. In 2006 Amazon launched EC2, which cut “<a href="https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/" target="_blank" rel="noopener">the time required to obtain and boot new server instances to minutes</a>.”</p>
+
+
+
+<p class="wp-block-paragraph">The habits took longer to change than the hardware. Randy Bias popularized Bill Baker’s analogy of <a href="https://cloudscaling.com/blog/cloud-computing/the-history-of-pets-vs-cattle/" target="_blank" rel="noopener">pets and cattle</a>: Pets are “manually built, managed, and ‘hand fed’”; cattle are “built using automated tools and are designed for failure.” Fowler warned that a hand-configured server becomes “<a href="https://martinfowler.com/bliki/SnowflakeServer.html" target="_blank" rel="noopener">a unique snowflake</a>—good for a ski resort, bad for a data center.” The cure was to describe servers in code, with tools like <a href="https://en.wikipedia.org/wiki/Infrastructure_as_code" target="_blank" rel="noopener">Puppet, Chef, Ansible and Terraform</a>. Once infrastructure was code, it could be versioned, reviewed, and tested like any other software.</p>
+
+
+
+<p class="wp-block-paragraph">Cloud migrations did the rest. Moving to the cloud forced every team to write down what had only ever lived in someone’s head: which services talk to which, what each one needs to start, what breaks if it moves. Many teams used the move to break monoliths into smaller services with defined interfaces.</p>
+
+
+
+<p class="wp-block-paragraph">Developers and operations still worked on opposite sides of a wall. DevOps took it down. In 2009 Patrick Debois, a sysadmin frustrated by that wall, <a href="https://developer.hpe.com/blog/celebrate-the-beginning-of-devops" target="_blank" rel="noopener">organized the first devopsdays</a> in Ghent. The same year, John Allspaw and Paul Hammond showed how Flickr managed “<a href="https://www.slideshare.net/slideshow/10-deploys-per-day-dev-and-ops-cooperation-at-flickr/1628368" target="_blank" rel="noopener">10+ Deploys Per Day</a>” at O’Reilly’s Velocity conference. DevOps joined the two halves into one pipeline, wrote operations knowledge down, automated it and, with the <a href="https://en.wikipedia.org/wiki/DevOps" target="_blank" rel="noopener">DORA metrics</a>, measured it. By the late 2010s, the whole path from a line of code to a running service was text: versioned, tested, and measured.</p>
+
+
+
+<p class="wp-block-paragraph">Much of that text was also public. Decades of <a href="https://en.wikipedia.org/wiki/Open_source" target="_blank" rel="noopener">open source</a> had put millions of working projects in the open. OpenAI trained Codex on code from <a href="https://ar5iv.labs.arxiv.org/html/2107.03374" target="_blank" rel="noopener">54 million public GitHub repositories</a> and graded it with unit tests. <a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener">SWE-bench</a>, the benchmark for coding agents, counts a fix only if it passes the repository’s own “<a href="https://www.swebench.com/original.html" target="_blank" rel="noopener">Fail-to-Pass</a>” tests.</p>
+
+
+
+<p class="wp-block-paragraph">Monthly questions on Stack Overflow, meanwhile, are down <a href="https://en.wikipedia.org/wiki/Stack_Overflow" target="_blank" rel="noopener">more than 99% from their 2014 peak</a>, partly because people now ask the models instead. The machines are drinking from a well they’ve stopped refilling.</p>
+
+
+
+<p class="wp-block-paragraph">AI codes fast because developers spent decades making their own work legible to machines.</p>
+
+
+
+<h2 class="wp-block-heading">Where the scaffolding was never built</h2>
+
+
+
+<p class="wp-block-paragraph">Mercor’s own research shows the other side. Its <a href="https://www.mercor.com/research/labor-index/benchmark-map/" target="_blank" rel="noopener">Benchmark Map</a> checks 29 AI benchmarks, the test suites labs use to measure their models, against the Department of Labor’s 923 occupations. It finds that “90% of American working hours are spent on tasks with little or no coverage.” Benchmarks cover 29 of 36 computer and math occupations and 12 of 89 healthcare practitioner occupations. That isn’t a ranking of what AI is good at. It’s a map of where the scaffolding exists. Where AI doesn’t “perform,” it’s mostly because those fields never built the tooling and automation the software industry did, partly because so much of their work happens in the physical world and between people. My wife’s work isn’t missing AI because it’s simple. It’s missing AI because no one ever turned it into a pipeline.</p>
+
+
+
+<p class="wp-block-paragraph">Under software there’s a second layer of scaffolding: the internet itself, and the Linux machines it runs on. Writing code and having AI agents running around doing things is comparatively easy because the whole environment is already digital. Every resource has an address, every action is an API call, and every mistake leaves a log. The physical world offers none of that. Self-driving cars show what that costs.</p>
+
+
+
+<p class="wp-block-paragraph">In 2004 DARPA ran its first <a href="https://en.wikipedia.org/wiki/DARPA_Grand_Challenge" target="_blank" rel="noopener">Grand Challenge</a>, a 150-mile autonomous race across the Mojave Desert. No vehicle finished; the best got 7.32 miles before it got hung up on a rock. Google started its self-driving project in 2009. <a href="https://en.wikipedia.org/wiki/Waymo" target="_blank" rel="noopener">Waymo</a>, as it became, didn’t offer public rides without a safety driver until October 2020. By June 2026 it was delivering 500,000 paid rides a week. Driving took more than two decades to get from a desert rock to a robotaxi you can hail. Software went from Codex in 2021 to agents that close real GitHub issues in a few years.</p>
+
+
+
+<p class="wp-block-paragraph">A big part of the delay was data. A codebase comes with its own history. A road doesn’t. Every edge case has to be met in the physical world and recorded by a vehicle that happened to be there. Tesla’s answer was to sell cars to the people who would collect that data. Since 2016 its cars have run Autopilot in “<a href="https://spectrum.ieee.org/tesla-autopilot-data-deluge" target="_blank" rel="noopener">shadow mode</a>,” predicting what to do alongside the human driver and capturing a snapshot when the two disagree. “Essentially everyone’s training the network all the time,” Elon Musk said in 2019. Andrej Karpathy admitted, “I’m not exactly sure how you build out a dataset like this without the fleet.” Mercor pays experts to teach its clients’ models. Tesla got its drivers to pay for the privilege.</p>
+
+
+
+<h2 class="wp-block-heading">Fitted to the machine’s mold</h2>
+
+
+
+<p class="wp-block-paragraph">The obvious fix is to let AI build the missing scaffolding. If healthcare administration, plant operations, and legal support lack the structure that made software tractable, have the models write it: the standard operating procedures, the checklists, the intake workflows. It’s fast, it’s cheap, and it looks like progress.</p>
+
+
+
+<p class="wp-block-paragraph">The products already exist. <a href="https://scribe.com/" target="_blank" rel="noopener">Scribe</a> promises to “automatically capture how work gets done” and to “discover and improve workflows with AI.” <a href="https://www.harvey.ai/en-US/blog/introducing-workflow-builder" target="_blank" rel="noopener">Harvey’s Agent Builder</a> turns a law firm’s “best practices into one-click, guided experiences.” Siemens has announced an <a href="https://assets.new.siemens.com/siemens/assets/api/uuid:ce0ea29d-0431-4b8f-96c9-47d986eb4624/HQDIPR202505097159EN.pdf" target="_blank" rel="noopener">Operations Copilot</a> for the shop floor that will “provide machine instructions and operator guidance,” under the banner of “automating automation.”</p>
+
+
+
+<p class="wp-block-paragraph">Software’s scaffolding was built by the people who did the work. This scaffolding would be built for them.</p>
+
+
+
+<p class="wp-block-paragraph">If AI develops the structure with minimal feedback or instruction from humans, it will develop it as it best sees it, and we humans will then have to fit into that AI-defined structure. The structure will be fluent, consistent, and plausible. It will also miss what Michael Polanyi meant in 1966 when he wrote that “<a href="https://en.wikipedia.org/wiki/Tacit_knowledge" target="_blank" rel="noopener">we can know more than we can tell</a>.” The plant operator who hears that a pump sounds wrong and the healthcare administrator who knows which approval actually matters both carry knowledge that never made it into a document, and so never made it into the training data. Lisanne Bainbridge saw the consequence in “<a href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf" target="_blank" rel="noopener">Ironies of Automation</a>” (1983): “The designer who tries to eliminate the operator still leaves the operator to do the tasks which the designer cannot think how to automate.”</p>
+
+
+
+<p class="wp-block-paragraph">I’ve argued <a href="https://www.oreilly.com/radar/soloists-copy-pasters-and-tourists/" target="_blank" rel="noopener">before on Radar</a> that structure is now the scarce part of software work. Software’s history shows that the structure worth having is built from the inside. No two engineering teams run the same pipeline. Branching rules, review habits, deploy windows, the check someone added after an outage nobody wants to repeat: Every team’s scaffolding carries its own history. Git doesn’t tell you how to work. It records how you do.</p>
+
+
+
+<p class="wp-block-paragraph">A model asked to write a process from scratch has none of that history. Ask it for a hospital discharge workflow and you’ll get a reasonable one: the version in the textbook, not the one at your hospital, with its staffing, its patients, and the step that exists because of something that went wrong years ago. Roll the same tool out across a thousand organizations and you get a thousand copies of the same reasonable process, with the local knowledge that made each one work quietly written out.</p>
+
+
+
+<p class="wp-block-paragraph">Some work shouldn’t be scaffolded at all. Not every gap in Mercor’s map is a pipeline waiting to be built. A nurse sitting with a frightened family, a manager telling someone their job is changing, a director talking a department through a hard quarter: In those moments the human contact isn’t overhead to automate away. It is the work. A process can make room for that conversation or route around it. A tool sold on efficiency will drift toward routing around it unless someone decides otherwise.</p>
+
+
+
+<p class="wp-block-paragraph">So lead it. Let AI do the typing, the formatting, even the first draft. The people who do the work decide what goes in and what stays between people, and they keep the right to change it. Version the process the way developers version code, so it can be argued with. The intricacies that make a process yours are exactly what a model will smooth away if no one is there to put them back.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>Beyond the Book: Mapping Experiences, Third Edition</title>
 		<link>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/</link>
 				<comments>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/#respond</comments>
@@ -348,7 +500,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e72e839&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e72e839" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="(max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb88e87&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb88e87" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="(max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -421,7 +573,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e72f437&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e72f437" class="aligncenter size-full is-resized wp-lightbox-container"><img decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="(max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb89a62&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb89a62" class="aligncenter size-full is-resized wp-lightbox-container"><img decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="(max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -442,7 +594,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e72fb87&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e72fb87" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8a183&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8a183" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -489,7 +641,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e73047b&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e73047b" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8a9ff&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8a9ff" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -556,7 +708,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e730f01&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e730f01" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8b43c&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8b43c" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -648,7 +800,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e731a9e&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e731a9e" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8be48&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8be48" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -669,7 +821,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e73220d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e73220d" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8c646&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8c646" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -712,7 +864,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e732a8a&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e732a8a" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8cf20&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8cf20" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -857,7 +1009,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e733995&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e733995" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8decc&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8decc" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -909,7 +1061,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e7342b4&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e7342b4" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8e80e&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8e80e" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -960,7 +1112,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e734d65&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e734d65" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8f1b0&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8f1b0" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -999,7 +1151,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e735580&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e735580" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8f9f5&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8f9f5" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1500,7 +1652,11 @@
 
 
 <ul class="wp-block-list">
-<li>There are many rumors about Anthropic breaking cryptography. Anthropic has <a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses" target="_blank" rel="noopener">confirmed</a> that they have found some weaknesses in AWK (post-quantum signatures) and AES (an established symmetric cipher). Or maybe not. The weakness appears to assume the existence of a quantum computer <a href="https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption" target="_blank" rel="noopener">much larger than anything that can be built in our universe</a>.</li>
+<li>The NSA is <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" target="_blank" rel="noopener">urging</a> organizations to transition to post-quantum cryptography as quickly as possible. <a href="https://words.filippo.io/nsa-advisory/" target="_blank" rel="noopener">Careful</a> <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener">readers</a> have noted that there are hints that some forms of elliptic curve cryptography have been broken. Specifically, they are recommending elliptic curves P-384 and P-521, and avoiding other curves, including widely-used P-256.</li>
+
+
+
+<li>There are many rumors about Anthropic breaking cryptography. Anthropic has <a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses" target="_blank" rel="noopener">confirmed</a> that they have found some weaknesses in AWK (post-quantum signatures) and AES (an established symmetric cipher).&nbsp;Or maybe not. The weakness appears to assume the existence of a quantum computer <a href="https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption" target="_blank" rel="noopener">much larger than anything that can be built in our universe</a>.</li>
 
 
 
@@ -1958,7 +2114,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e747ba9&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e747ba9" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba0e7c&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba0e7c" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2245,7 +2401,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e74bc17&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e74bc17" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba4c64&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba4c64" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2282,7 +2438,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e74c588&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e74c588" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba5569&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba5569" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2420,7 +2576,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e74f89a&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e74f89a" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba845b&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba845b" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3343,7 +3499,7 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1051e75e209&quot;}" data-wp-interactive="core/image" data-wp-key="6b1051e75e209" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bbb77c4&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bbb77c4" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3450,7 +3606,6 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 		<item>
 		<title>Who Builds the Next Model?</title>
 		<link>https://www.oreilly.com/radar/who-builds-the-next-model/</link>
-				<comments>https://www.oreilly.com/radar/who-builds-the-next-model/#respond</comments>
 				<pubDate>Thu, 19 Nov 2026 11:45:40 +0000</pubDate>
 					<dc:creator><![CDATA[Kiruthika Subramani]]></dc:creator>
 						<category><![CDATA[AI & ML]]></category>
@@ -3664,285 +3819,6 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 
 <p class="wp-block-paragraph">Sixty years later, AI is starting to build AI, and the next model will be written by the last one. I see this in real work, not just in papers. Building AI gets easier every month. Deciding what “better” means gets harder and matters more. Getting it right is how we leave a better world for our kids and their kids. Machines can now improve themselves. Only we can decide what improvement means.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/who-builds-the-next-model/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>Modeling Software’s Business Impact</title>
-		<link>https://www.oreilly.com/radar/modeling-softwares-business-impact/</link>
-				<pubDate>Wed, 18 Nov 2026 11:54:10 +0000</pubDate>
-					<dc:creator><![CDATA[James Shore]]></dc:creator>
-						<category><![CDATA[AI & ML]]></category>
-		<category><![CDATA[Business]]></category>
-		<category><![CDATA[Software Development]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20247</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Modeling-softwares-business-impact-image-created-with-ChatGPT.png" 
-				medium="image" 
-				type="image/png" 
-				width="1752" 
-				height="897" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Modeling-softwares-business-impact-image-created-with-ChatGPT-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-		
-				<description><![CDATA[The following article was originally published on James Shore’s Successful Software blog and is being republished here with the author’s permission. Are your teams working on the right thing? It doesn’t matter how fast they are if they’re running in the wrong direction. This is part 4 of my series on assessing AI’s impact on [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>The following article was originally published on James Shore’s</em> <a href="https://www.jamesshore.com/v2/blog/2026/modeling-softwares-business-impact?source=part3" target="_blank" rel="noopener">Successful Software</a> <em>blog and is being republished here with the author’s permission.</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">Are your teams working on the right thing? It doesn’t matter how fast they are if they’re running in the wrong direction.</p>
-
-
-
-<p class="wp-block-paragraph">This is part 4 of my series on assessing AI’s impact on software development. Unlike the other essays in this series, this one isn’t really about AI at all. It’s about <em>building the right thing.</em> Or, more accurately, understanding the value of what you build. Because, ultimately, your ROI isn’t about how you build your software, but what you deliver, and what changes as a result.</p>
-
-
-
-<p class="wp-block-paragraph">In <a href="https://www.jamesshore.com/v2/blog/2026/are-you-getting-your-moneys-worth-from-ai?source=part4" target="_blank" rel="noopener">part 1</a>, we looked at why assessing impact is important, and what not to do. In <a href="https://www.jamesshore.com/v2/blog/2026/measuring-ais-impact-on-delivery-speed?source=part4" target="_blank" rel="noopener">part 2</a>, we looked at how to measure AI’s impact on delivery speed. In <a href="https://www.jamesshore.com/v2/blog/2026/measuring-ais-unintended-consequences?source=part4" target="_blank" rel="noopener">part 3</a>, we considered how to measure the unintended consequences of using AI. Now, in this part, we’re examining how to model and forecast business outcomes. Finally, the <a href="https://www.jamesshore.com/v2/blog/2026/assessing-ai-impact-notes-for-your-cfo?source=part4" target="_blank" rel="noopener">epilogue</a> puts it all together with notes you can share with your CFO.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Measuring the wrong thing</strong></h2>
-
-
-
-<p class="wp-block-paragraph">You’d think that modeling the value of what teams produce would be a no-brainer, but it’s surprisingly rare.</p>
-
-
-
-<p class="wp-block-paragraph">It’s not particularly difficult. It’s just&#8230;organizationally complex. And there are some unavoidable compromises. Most of all, modeling value just isn’t something people think about with software development. They’ll spend months trying to fine-tune cost estimates and predictions and put hardly any thought at all into making the software more <em>valuable</em>.</p>
-
-
-
-<p class="wp-block-paragraph">But there’s no guaranteed relationship between software cost and value. You can spend $20 million developing software that’s worthless, and $2 million developing software that transforms a business. Cost improvements are typically marginal, and difficult. Value improvements are <em>game-changing.</em></p>
-
-
-
-<p class="wp-block-paragraph">Focusing on value is particularly important in the AI era. If writing code is no longer a bottleneck, then what is? Early signs point to the bottleneck moving to our <em>customers</em>.</p>
-
-
-
-<p class="wp-block-paragraph">Lee Eason, an engineering leader I spoke to recently, hypothesizes that customers have a limited ability to absorb new features. When software development was expensive, we used that cost to force prioritization. Pet projects ended up on the back burner, and the most valuable work rose to the top. (Well, sometimes. I wish it was that clean.)</p>
-
-
-
-<p class="wp-block-paragraph">Now, we can produce a lot more work, but that doesn’t mean customers can <em>absorb</em> it. They’ve got their own work to do. Eventually, they’ll stop paying attention. We need to treat customer attention as the scarce resource it is and only ship the things that are truly valuable.</p>
-
-
-
-<p class="wp-block-paragraph">Unlike the engineering bottleneck, this one’s invisible. In the old days, if we didn’t prioritize, we didn’t ship our most impactful work. In the AI era, our most impactful work could just be ignored.</p>
-
-
-
-<p class="wp-block-paragraph">I’m not going to talk about how to improve value in this series, but I am going to talk about how to <em>plan</em> and <em>prioritize</em> it. Because nothing else matters if customers don’t care about your software.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>The attribution problem</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Part of the reason people measure costs is that it’s easy. Measuring value is easy, too, at the big picture level. It’s the literal bottom line. The challenge is attributing where changes to the bottom line came from.</p>
-
-
-
-<p class="wp-block-paragraph">Let’s say you release a new feature and see purchases improve 10%. That’s fantastic! Chalk it up to the new release!</p>
-
-
-
-<p class="wp-block-paragraph">But your VP of sales also launched a quota-retirement promotion that put the sales team into a feeding frenzy. And marketing got an important tech influencer to drive tens of thousands of people to your home page. The partnerships team stepped up too, convincing your partners to highlight their integration with your new feature in their own products.</p>
-
-
-
-<p class="wp-block-paragraph">Who gets the credit for the success? Obviously, everybody contributed. But how much? Was your new feature relevant at all, or was the success due to the sales, marketing, and partner push?</p>
-
-
-
-<p class="wp-block-paragraph">A related problem is how delayed these numbers are. You won’t get revenue numbers until months after a new feature is launched, especially in B2B sales, which have a long sales cycle.</p>
-
-
-
-<p class="wp-block-paragraph">Address these problems by <em>modeling</em> value rather than measuring it directly. Each part of the model gets proxy measurements that help you assess and improve the model over time. The proxies give you faster feedback and allow you to reduce the impact of other departments’ activities.</p>
-
-
-
-<p class="wp-block-paragraph">I like Dave McClure’s “Pirate Metrics” for this purpose:<sup data-fn="60afac79-66ad-4bc2-94c9-159da0cd1b49" class="fn"><a href="#60afac79-66ad-4bc2-94c9-159da0cd1b49" id="60afac79-66ad-4bc2-94c9-159da0cd1b49-link">1</a></sup> Acquisition, Activation, Retention, Referral, and Revenue. (AARRR for short. You can see why they’re “pirate” metrics.) For example, you could measure what percentage of users are trying your new feature (activation), and then what percentage are continuing to use it over time (retention).</p>
-
-
-
-<p class="wp-block-paragraph">You don’t have to limit yourself to pirate metrics. For example, if a usability initiative is expected to reduce customer churn, you could measure how your support calls change or whether usability is cited less often as a reason for cancellation.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>The organizational challenge</strong></h2>
-
-
-
-<p class="wp-block-paragraph">To make the model, you’ll need to get the rest of your organization involved. The specifics will depend on how your company is organized, but broadly: Sales will help you understand your initiative’s impact on new sales. Customer success will help you understand the impact on upsell and retention. Marketing, lead generation. Partners, potentially, all of the above.</p>
-
-
-
-<p class="wp-block-paragraph">When I was VP of engineering, it took me a couple of years to establish this program. Most of that time was spent convincing people to get on board, so it doesn’t have to take you that long.</p>
-
-
-
-<p class="wp-block-paragraph">I worked closely with the VP of product on the problem. We started by introducing it to our chief product officer, who brought it to the CEO. The CEO liked rigorous approaches, so he was on board. That was enough cover for us to make creating a financial model part of our official process for prioritizing major initiatives. We called them “product bets.”</p>
-
-
-
-<p class="wp-block-paragraph">At first, the models&#8230;weren’t great. People gave us dramatic forecasts without really thinking them through. But then a new CFO joined the company, and I introduced him to our product bet approach. He was supportive (it turns out that CFOs like rigor too, surprise, surprise) and he helped us improve and critique the models. That gave us a better understanding of what to ask of our various business partners, and the support of the CFO made it easier to ask for the information we needed.</p>
-
-
-
-<p class="wp-block-paragraph">People were uncomfortable making forecasts. They didn’t want to be seen as making commitments that they couldn’t meet. The support of our CEO and CFO helped here, but mostly it came down to the personal relationships we had built with our peers. We explained what we needed and cajoled them into giving it to us.</p>
-
-
-
-<p class="wp-block-paragraph">I’m no longer in that role, but I expect the process will become faster and easier over time. The challenge is in establishing a new process. The actual modeling isn’t that difficult—a bit uncomfortable, perhaps, because you never <em>really</em> know what the right answers are. Eventually, it will be part of “the way we do things here,” and then a habit. Patterns and templates will form. High-level involvement turns into delegation turns into routine.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Creating the model</strong></h2>
-
-
-
-<p class="wp-block-paragraph">The model is a spreadsheet that forecasts net present value (NPV) over some period of time. We used five years. If you’re not familiar with NPV, your finance department can help, but the short version is that you predict how much you’ll make, or spend, in each of the following years, and then discount that amount according to how far in the future it is. Sum all the years together and you get the net present value.</p>
-
-
-
-<p class="wp-block-paragraph">Your model won’t be a perfect reflection of reality. Don’t try. Focus on these questions: What financial benefit are we expecting from this initiative, and why? It’s more important to establish the broad strokes than to capture every nuance or get every detail perfectly correct. Be prepared to make some educated guesses and some not-so-educated guesses. There are too many unknowns not to. You might want to make multiple versions: optimistic, pessimistic, and “best guess.”</p>
-
-
-
-<p class="wp-block-paragraph">For a typical sales-oriented business, your model will include five categories: new sales, upsell, retention, cost savings, and expenditures. For each of these, start with the business justification for the initiative. What is it supposed to accomplish, and why? The answers go in the model.</p>
-
-
-
-<p class="wp-block-paragraph">For <strong>new sales</strong>, you might include the number of customers the new initiative will gain you, the number that its <em>lack</em> will lose you, and how much each customer is worth.</p>
-
-
-
-<p class="wp-block-paragraph">For <strong>upsell</strong>, consider how many people will upgrade and how much revenue each upgrade will bring.</p>
-
-
-
-<p class="wp-block-paragraph">For <strong>retention</strong>, consider the value per customer, your churn rate, and the percent of at-risk customers that the initiative will save.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Cost savings</strong> is most applicable for internally focused initiatives, but even customer-facing initiatives can have an effect by reducing support costs or other manual work. Still, be cautious about this one. Cost-saving initiatives are a common request; people can always think of things that make their lives easier. But you can usually get a lot more value out of sales and retention than you can out of optimizing costs. The low-hanging fruit has already been plucked.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Ongoing expenditures</strong> are the costs you’ll incur as a result of the initiative after it’s been released. For example, if you’ve built an AI-powered service, you’ll have ongoing token costs. They can be modeled by estimating the number of sessions and an average cost per session.</p>
-
-
-
-<p class="wp-block-paragraph">And finally, <strong>development costs</strong> represent the money you’ll spend to develop the initiative. It’s dominated by the cost of labor and AI token costs.</p>
-
-
-
-<p class="wp-block-paragraph">My preferred approach to development costs is to use a milestone and ceiling approach. Based on the net present value of the rest of the model, you have a rough idea of the maximum you can spend and still have a good investment.<sup data-fn="613bcd43-6181-44c0-b63d-29337dfd8206" class="fn"><a href="#613bcd43-6181-44c0-b63d-29337dfd8206" id="613bcd43-6181-44c0-b63d-29337dfd8206-link">2</a></sup> Choose a spending cap, break it into spending milestones, and use an iterative “Build-Measure-Learn” approach to learn what to build as you go, checking in with an executive steering committee at each milestone and making a “continue/cut losses” decision based on what you’ve learned.</p>
-
-
-
-<p class="wp-block-paragraph">(You can also do a more traditional predict-and-estimate approach, but I think an iterative approach allows you to steer to more value.)</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Making it useful</strong></h2>
-
-
-
-<p class="wp-block-paragraph">“All models are wrong, but some are useful,” George Box famously said.</p>
-
-
-
-<p class="wp-block-paragraph">Your financial model will definitely be wrong. There are too many guesses involved. The question is how do we make it <em>useful,</em> despite its flaws?</p>
-
-
-
-<p class="wp-block-paragraph">If you make the model a requirement for prioritization, not for bugs and little changes, but for substantial initiatives, then it can be a useful way of improving your understanding of the strategy underlying the initiative. All too often, stakeholders present a solution without verbalizing the problem they’re trying to solve. The model will force some of those hidden assumptions to the surface, where they can be dissected and discussed.</p>
-
-
-
-<p class="wp-block-paragraph">Once they’re on the surface, I’m a fan of a somewhat adversarial approach to prioritization. Not so adversarial that it becomes dysfunctional, but I think it’s useful to ask proponents of various initiatives to critique each other’s models. Without this critique, it’s too easy to get inflated estimates without much thought put into them.</p>
-
-
-
-<p class="wp-block-paragraph">I found it very useful to involve finance, and initially my CFO. They have an interest in clear-eyed assessment of opportunities and costs. They can help get the ball rolling on a critique and demonstrate how a model can be criticized and improved without damaging relationships.</p>
-
-
-
-<p class="wp-block-paragraph">On the other end, after an initiative has been delivered and the work is done, you can use the model to demonstrate product development’s accountability and value. People get stuck on delivery dates as an accountability mechanism. The model won’t prevent that entirely, but it sure is useful to be able to point to a model of the <em>value</em> you delivered instead.</p>
-
-
-
-<p class="wp-block-paragraph">This is also an opportunity, finally, to judge how AI is affecting productivity. Use your <a href="https://www.jamesshore.com/v2/blog/2026/measuring-ais-impact-on-delivery-speed?source=part4" target="_blank" rel="noopener">measured speed increases</a> to model how much initiative would have cost without AI, and forecast maintenance costs using your <a href="https://www.jamesshore.com/v2/blog/2026/measuring-ais-unintended-consequences?source=part4" target="_blank" rel="noopener">models of unintended consequences</a>. The results will give you a basis for judging AI’s productivity benefits. Just remember that the models are based on guesses and assumptions, not objective reality.</p>
-
-
-
-<p class="wp-block-paragraph">And, of course, as you’re developing the software and iterating through releases, keep an eye on your proxy metrics. Talk to your business partners about actual sales results and cost savings. Use the results to revise your forecasts and move the model closer to reality.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Prioritization is strategy</strong></h2>
-
-
-
-<p class="wp-block-paragraph">I’ve worked with a lot of companies, and prioritization is almost never done well. But software priorities are the realization of a company’s strategy. <em>Nearly everything</em> a company does is supported by software in some way. Software priorities—whether purchased or built—quite literally determine what the company will be capable of next month, next quarter, next year.</p>
-
-
-
-<p class="wp-block-paragraph">So when people ignore value to focus on cost estimates and predictions, when they say “everything is top priority,” when they don’t engage with the question of <em>why</em> something deserves development, they’re unintentionally sabotaging their company’s strategy.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why this is the most important essay in the series. Delivery speed and unintended consequences are important to find the best approach to using AI. Modeling value is important for understanding <em>what to do with it.</em></p>
-
-
-
-<p class="wp-block-paragraph">It’s not perfect, of course. Financial models are no substitute for good judgment around product and organizational strategy, and you shouldn’t blindly choose initiatives just because they have a high net present value. The models are there to inform your portfolio prioritization decisions, not substitute for them.</p>
-
-
-
-<p class="wp-block-paragraph">Like all the metrics I’ve presented in this series, modeling is subject to gaming. In this case, the temptation to hide bad news will be high. If a proxy measurement comes in poorly, or anecdotal sales evidence is negative, folks might be tempted not to update the model to match. Keep an eye out for people hiding bad news. As always, you’ll be better off using this as <em>a tool for decision-making</em> rather than a way of assessing people’s performance.</p>
-
-
-
-<p class="wp-block-paragraph">This approach is also fairly heavyweight. It’s not suitable for small features and bug fixes. It’s a complement to the other metrics I’ve mentioned, not a replacement for them. You can get a sense of <a href="https://www.jamesshore.com/v2/blog/2026/measuring-ais-impact-on-delivery-speed?source=part4" target="_blank" rel="noopener">speed</a> and <a href="https://www.jamesshore.com/v2/blog/2026/measuring-ais-unintended-consequences?source=part4" target="_blank" rel="noopener">unintended consequences</a> relatively quickly. Modeling and assessing value will take longer. But that time will pay off with a better understanding of the value you’re bringing as a whole, and with luck, patience, and hard work, a better ability to execute on your company’s strategy and more success overall.</p>
-
-
-
-<p class="wp-block-paragraph">This brings us to the end of my series on getting the most out of your AI investment, and out of your software investment in general. Next, we’ll bring it all together in an <a href="https://www.jamesshore.com/v2/blog/2026/assessing-ai-impact-notes-for-your-cfo?source=part4" target="_blank" rel="noopener">epilogue</a>, which you can also share with your CFO and other members of your leadership team.</p>
-
-
-
-<p class="wp-block-paragraph"><em>All my content is made with my 100% human meat brain, except where explicitly stated otherwise. If you liked this entry, check out</em> <em><a href="https://www.jamesshore.com/v2/best" target="_blank" rel="noopener">my best writing and presentations</a>, and consider</em> <em><a href="https://www.jamesshore.com/v2/site/subscribe" target="_blank" rel="noopener">subscribing to updates</a></em> <em>by email or RSS. To contact me about consulting, email me at</em> <em>jshore@jamesshore.com.</em></p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<h3 class="wp-block-heading">Footnotes</h3>
-
-
-<ol class="wp-block-footnotes"><li id="60afac79-66ad-4bc2-94c9-159da0cd1b49">Many thanks to Jeff Patton for introducing me to Pirate Metrics. <a href="#60afac79-66ad-4bc2-94c9-159da0cd1b49-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="613bcd43-6181-44c0-b63d-29337dfd8206">If you choose a discount rate that represents the minimum rate of return you want to see, the net present value represents the most you can spend. <a href="#613bcd43-6181-44c0-b63d-29337dfd8206-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>]]></content:encoded>
 										</item>
 	</channel>
 </rss>
@@ -3950,9 +3826,9 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 114/115 objects using Memcached
+Object Caching 114/114 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-02 17:14:15 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-03 17:02:51 by W3 Total Cache
 -->
