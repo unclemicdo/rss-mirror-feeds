@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Thu, 03 Dec 2026 17:02:22 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 16:58:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,291 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>This Week in AI: Expanding AI’s Reach</title>
+		<link>https://www.oreilly.com/radar/this-week-in-ai-expanding-ais-reach/</link>
+				<comments>https://www.oreilly.com/radar/this-week-in-ai-expanding-ais-reach/#respond</comments>
+				<pubDate>Fri, 04 Dec 2026 16:57:45 +0000</pubDate>
+					<dc:creator><![CDATA[Christina Stathopoulos and Michelle Smith]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[AI Governance]]></category>
+		<category><![CDATA[Data Security & Privacy]]></category>
+		<category><![CDATA[This Week in AI]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20428</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1.png" 
+				medium="image" 
+				type="image/png" 
+				width="1600" 
+				height="840" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[Autonomous agents enter everyday commerce, privacy concerns grow, and AI computing moves into orbit]]></custom:subtitle>
+		
+				<description><![CDATA[AI agents are moving into online shopping, software development, and other everyday tasks, creating new challenges for businesses trying to manage agent behavior. Meanwhile, researchers are exploring whether AI computing could operate in space despite the technical and environmental risks. In the latest episode of This Week in AI, we examined how companies are adapting [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">AI agents are moving into online shopping, software development, and other everyday tasks, creating new challenges for businesses trying to manage agent behavior. Meanwhile, researchers are exploring whether AI computing could operate in space despite the technical and environmental risks. In the latest episode of <em>This Week in AI</em>, we examined how companies are adapting to autonomous agents and what it might take to move AI infrastructure beyond Earth.</p>
+
+
+
+<iframe width="800" height="450" src="https://www.youtube.com/embed/kYK5RlGfjYo?si=dJu_6POb8I10WxM4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+<h2 class="wp-block-heading"><strong>AI agents are changing how software gets built and used</strong></h2>
+
+
+
+<p class="wp-block-paragraph">We opened with Anthropic, which continued releasing new products following its record IPO. <a href="https://claude.com/resources/articles/introducing-claude-ship" target="_blank" rel="noopener">Claude Ship</a> brings together agents that review GitHub pull requests, propose fixes, and approve changes according to rules set by development teams. The system can send revised code through additional reviews before it’s ready to merge. Automating this process could reduce routine work for developers, although teams still need to decide which changes require human approval.</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic also <a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more" target="_blank" rel="noopener">expanded Claude’s support</a> for the Model Context Protocol (MCP). Skills can now provide step-by-step instructions through MCP, while the Tasks feature lets connected services handle longer jobs without blocking other work. Users can also <a href="https://claude.com/resources/articles/install-as-app" target="_blank" rel="noopener">install Claude artifacts</a> as desktop apps on Mac and Windows, with access to local files and notifications when users grant permission. These updates could make it easier for developers to build tools that coordinate work across applications with fewer manual steps.</p>
+
+
+
+<p class="wp-block-paragraph">Retailers are finding uses for agents on both sides of the shopping experience. <a href="https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/" target="_blank" rel="noopener">Meta launched its personal AI agent</a>, Muse, <a href="https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"></a>in the UK and partnered with retailers to help customers find and purchase products. <a href="https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse" target="_blank" rel="noopener">Walmart now lets shoppers</a> use Muse to find deals and complete purchases, while <a href="https://www.gapinc.com/en-ca/articles/2026/11/gap-inc-taps-ai-to-help-keep-holiday-shopping-runn" target="_blank" rel="noopener">Gap is using the Devin</a> coding agent to investigate website problems and propose fixes during the busy holiday season. Cloudflare’s new <a href="https://blog.cloudflare.com/search-for-agents" target="_blank" rel="noopener">Search for Agents</a> gives website owners a simpler way to make their content searchable by AI systems. As AI becomes another route to online shopping, retailers may need to rethink how they present products and manage customer transactions.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Privacy concerns are forcing companies to draw boundaries</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Businesses are setting different boundaries for AI agents, particularly when those systems interact with customer information. Amazon, which previously blocked Meta’s Muse, is <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/" target="_blank" rel="noopener">reportedly negotiating access</a>, while messaging app Signal has <a href="https://signal.org/blog/protecting-your-privacy/" target="_blank" rel="noopener">introduced protections</a> against AI systems capturing private messages through screenshots. The UK’s data protection regulator is <a href="https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/" target="_blank" rel="noopener">monitoring Muse’s launch</a> under a voluntary reporting arrangement with Meta. That arrangement offers one possible model for monitoring these services as they enter new markets.</p>
+
+
+
+<p class="wp-block-paragraph">We also discussed California’s <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns" target="_blank" rel="noopener">attempt to block the sale</a> of Character.AI’s assets during bankruptcy proceedings. The proposed sale could transfer deeply personal chatbot conversations, including data from more than two million US accounts registered to minors, to a new owner. That possibility raises concerns about what happens to users’ privacy protections in a bankruptcy sale, particularly given the sensitive nature of these conversations.</p>
+
+
+
+<p class="wp-block-paragraph">Other companies and governments are taking more restrictive approaches. Music streaming service Tidal <a href="https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy" target="_blank" rel="noopener">plans to remove wholly AI-generated tracks</a> beginning December 9, replacing its current labeling policy. New York has <a href="https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot" target="_blank" rel="noopener">enacted a five-year ban</a> on toys with integrated AI companion chatbots over concerns about inappropriate content and emotional manipulation. New York’s restrictions suggest that lawmakers are becoming less willing to leave child safety protections entirely to technology companies.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>AI computing moves into orbit</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Our final discussion turned to orbital AI computing. China’s Star Compute Project <a href="https://www.globaltimes.cn/page/202611/1375064.shtml" target="_blank" rel="noopener">reported successfully completing a model training loop</a> aboard a satellite, updating its parameters during a test lasting more than 45 minutes. <a href="https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/" target="_blank" rel="noopener">Google’s Project Suncatcher</a> is pursuing similar research. Both efforts aim to determine whether these systems can operate reliably in orbit, although heat management and launch costs remain major obstacles.</p>
+
+
+
+<p class="wp-block-paragraph">SpaceX has proposed a much larger satellite network through its Starmind project, which <a href="https://www.wsj.com/business/fcc-authorizes-spacex-to-build-1-million-data-centers-in-space-0eb20ee7" target="_blank" rel="noopener">received conditional US authorization</a> to deploy up to one million satellites as orbital AI data centers. Access to solar energy and reduced dependence on terrestrial infrastructure could offer advantages, especially as communities push back against the energy and water demands of conventional data centers. Large satellite networks, however, introduce risks of their own. They can <a href="https://www.skyatnightmagazine.com/news/astronomer-why-elon-musk-one-million-satellites-could-be-bad-idea" target="_blank" rel="noopener">interfere with astronomical observations</a> and radio signals, while collisions could produce debris that threatens other spacecraft. Adding more satellites to crowded orbits can increase the risk of cascading collisions, known as Kessler syndrome, in which debris from one collision can trigger others.</p>
+
+
+
+<p class="wp-block-paragraph">Looking on the bright side, there’s a more immediate opportunity for AI to advance astronomy. OpenAI recently described how <a href="https://openai.com/index/searching-for-distant-planets-with-astra/" target="_blank" rel="noopener">amateur astronomers are using Codex and Astra</a> to analyze telescope data and identify possible exoplanets. One researcher used Astra to examine observations involving 19 million stars, searching for the small changes in brightness that can indicate an orbiting planet. Professional astronomers are now reviewing promising candidates. These tools let people without institutional research resources analyze datasets at a scale previously difficult to manage, potentially expanding participation in astronomical discovery.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>What’s next</strong></h2>
+
+
+
+<p class="wp-block-paragraph">AI’s expansion into new environments brings different kinds of challenges. Businesses adopting autonomous agents need to protect customer information and maintain control over their systems. Researchers exploring orbital computing face questions about feasibility and its effects on astronomy. In both cases, the benefits will depend partly on how well developers address the consequences of deployment.</p>
+
+
+
+<p class="wp-block-paragraph">We’ll be back on Monday, December 7, for another episode covering the latest developments in AI research and applications. You can catch previous episodes on <a href="https://www.youtube.com/watch?v=g4cfjz5AKxY&amp;list=PL055Epbe6d5bJEhT7_ZzOeJZ6gPyUzYpS" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/033kJS2BG1teGunxmtsU1r" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/this-week-in-ai/id1896798047" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/this-week-in-ai-expanding-ais-reach/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
+		<title>Matching a Frontier Model at 7% of the Inference Cost</title>
+		<link>https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/</link>
+				<comments>https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/#respond</comments>
+				<pubDate>Fri, 04 Dec 2026 11:54:22 +0000</pubDate>
+					<dc:creator><![CDATA[Rahul Nambiar]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Large Language Models (LLMs)]]></category>
+		<category><![CDATA[Prompt Engineering]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20424</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Making-a-frontier-model-at-7-percent-of-the-inference-cost.png" 
+				medium="image" 
+				type="image/png" 
+				width="1755" 
+				height="896" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Making-a-frontier-model-at-7-percent-of-the-inference-cost-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+		
+				<description><![CDATA[On Sierra’s τ³-Banking benchmark, we matched GPT-6.1 Sol’s task success rate at 7% of its inference cost at our low-budget setting. At our medium-budget setting, we matched Astra’s score at 16% of the cost. At our highest-budget setting, we beat GPT-6 Astra’s score by 27% at one third of the cost. We didn’t fine-tune a [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">On Sierra’s <a href="https://artificialanalysis.ai/evaluations/tau3-banking" target="_blank" rel="noopener">τ³-Banking benchmark</a>, we matched GPT-6.1 Sol’s task success rate at 7% of its inference cost at our low-budget setting. At our medium-budget setting, we matched Astra’s score at 16% of the cost. At our highest-budget setting, we beat GPT-6 Astra’s score by 27% at one third of the cost. We didn’t fine-tune a model; we just studied how GPT-6 Luna and GPT-6.1 Sol failed on similar tasks and adapted their prompts. In our medium-budget setting, we also routed between Luna with adapted prompts and regular Sol.</p>
+
+
+
+<p class="wp-block-paragraph">Most teams pick one model, send it their entire workload, and upgrade to a bigger model if the results fall short. More sophisticated teams route between different models, either by themselves or using auto routing solutions. I think that there’s one thing missing in all these approaches: adapting the workloads to the underlying model. Each model needs to be treated differently, and by sending them all the same prompts, we’re leaving a lot of performance on the table.</p>
+
+
+
+<h2 class="wp-block-heading">Measuring cost</h2>
+
+
+
+<p class="wp-block-paragraph">Markus Eisele recently wrote a <a href="https://www.oreilly.com/radar/what-it-takes-to-trust-automatic-model-routing/" target="_blank" rel="noopener">piece</a> on model routing where he makes the point that a cheap request is not cheap if it leads to another try, a correction, etc. A cheap model that wanders, retries, or fails can burn more tokens than an expensive model that gets it right the first time, so you can’t just count token costs.</p>
+
+
+
+<p class="wp-block-paragraph">We counted the average inference cost per task, which includes every model call, calls to a decision model, retries, and the expensive first call to a new model when switching in the middle of a task (without prompt caching). Markus also counts developer time, which we didn’t measure. This piece just covers the model costs.</p>
+
+
+
+<h2 class="wp-block-heading">Our test setup</h2>
+
+
+
+<p class="wp-block-paragraph">We tested on the <a href="https://artificialanalysis.ai/evaluations/tau3-banking" target="_blank" rel="noopener">τ³-Banking benchmark</a> from Sierra, which is based on customer support chats in the banking domain. It contains complex agentic workflows with lots of tool use, a knowledge base of nearly 700 documents to search through, and many banking policies to apply.</p>
+
+
+
+<p class="wp-block-paragraph">We randomly split the benchmark tasks into two buckets: development and holdout. The development bucket was further split into learn and test. We used the learn tasks to study failures and work on the prompts, tested them out on the test tasks, and finally evaluated on the holdout tasks. We ran each task twice on the holdout set, which was about 30 tasks. All results below are from the holdout tasks. We also got similar results on the test and learning sets.</p>
+
+
+
+<p class="wp-block-paragraph">We tested with these two models: GPT-6 Luna (at medium-reasoning effort) and GPT-6.1 Sol (at high-reasoning effort). We compared against three baseline models: Luna, Sol, and Astra. We also compared two routing solutions (restricted to just Luna and Sol): OpenRouter’s AutoRouter and a routing algorithm trained on the learn split (Avengers-Pro from <a href="https://arxiv.org/abs/2508.12631" target="_blank" rel="noopener">this paper</a>). We used the same harness, tools, and task limits across all runs.</p>
+
+
+
+<h2 class="wp-block-heading">What we did</h2>
+
+
+
+<p class="wp-block-paragraph">The core idea is that each model needs to be used differently, and treating them all the same leaves a lot on the table.</p>
+
+
+
+<p class="wp-block-paragraph">We studied how each model behaves in specific situations and where and how it tends to fail. We also studied the models in-depth to understand how best to steer the model using prompts. We then wrote instructions to prevent its common failures when possible. When Luna couldn’t complete part of a task even with prompts, we’d pull in Sol in our medium-budget setting. We do this switch in the middle of a run when we get enough information to tell where a situation is headed and if Luna can handle it. This ties back to one of the points Markus made in his essay: Routing works better once the system has seen some of the task.</p>
+
+
+
+<p class="wp-block-paragraph">For example, we saw that Luna tended to search its given knowledge base with long queries that mixed many topics, which often failed to return the answers it was looking for. Luna would then conclude that this information did not exist and convey that to the customer. Understanding this tendency meant that we could prompt it to search with short queries and for just one topic at a time, which cut down on this failure pattern that repeated across tasks.</p>
+
+
+
+<p class="wp-block-paragraph">For an example of routing, we saw that Luna sometimes missed errors when checking several transactions against bank policies even with our adapted prompts. We had a decision model watch out for the situations where Luna was likely to fail, and switch to Sol.</p>
+
+
+
+<p class="wp-block-paragraph">Here are some things we learned about how to construct prompts to steer Luna most effectively:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Specifically call out the situation and the action, like “when X happens, do Y.”</li>
+
+
+
+<li>Don’t just forbid the model from doing something. Also give it an alternative action, like “don’t do X, do Y.”</li>
+
+
+
+<li>Short imperative instructions are ideal. We noticed Luna tended to follow instructions less as the instructions got longer.</li>
+
+
+
+<li>Measure the effect of the instructions you add, both by running them by themselves and along with other instructions. We started out with 10 instructions addressing 10 different situations for Luna, but as we combined them—since a single task can have different situations—we noticed that we just needed four of them, and the other six didn’t help.</li>
+
+
+
+<li>Each model needs its own instructions to steer it. Luna needed help to search, while Sol needed help to finish disputes and to compare every candidate product before recommending one.</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading">Results</h2>
+
+
+
+<p class="wp-block-paragraph">We tested three configurations at different costs: Luna with adapted prompts, routing between adapted Luna and regular Sol, and Sol with adapted prompts. All the numbers below are from the holdout tasks, which we had not used to develop the prompts. Cost is average spend per task, which includes all model calls.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f12900693&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f12900693" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button></figure>
+</div>
+
+
+<p class="wp-block-paragraph">At the lowest setting, we matched Sol’s task success rate at 7% of Sol’s cost. This was Luna alone with adapted prompts.</p>
+
+
+
+<p class="wp-block-paragraph">At the middle setting, we matched Astra at 16% of Astra’s cost. This was Luna with adapted prompts and handing over to Sol in cases where we knew Luna was likely to fail.</p>
+
+
+
+<p class="wp-block-paragraph">The highest setting had the most interesting results: Sol with adapted prompts completed 52% of tasks compared with 41% for Astra, at about a third of Astra’s cost. This was just Sol with adapted prompts and without any routing.</p>
+
+
+
+<p class="wp-block-paragraph">We also tried two existing routers: OpenRouter’s AutoRouter (before its November 6, 2026 update) and <a href="https://arxiv.org/abs/2508.12631" target="_blank" rel="noopener">Avengers-Pro</a>, limited to the same two models. Neither one sent different tasks to different models. AutoRouter sent every task to Luna at low and medium budgets and every task to Sol at high budgets. Avengers-Pro sent everything to Sol. In practice, both ended up picking a model and using it for all tasks.</p>
+
+
+
+<h2 class="wp-block-heading">What our numbers don’t cover</h2>
+
+
+
+<p class="wp-block-paragraph">First, the cost of getting this set up. We had to learn how the two models failed on our learning set of tasks and how to steer them away from it and route between them. It cost us about $50 in model API calls to develop the low-cost setting for this experiment. At the costs we measured, we’d recover that spend after roughly 118 similar tasks. This is not counting the work we had done earlier to develop our pipeline that does this (not specific to this benchmark or experiment) and knowledge of the models that we’ve developed from other experiments.</p>
+
+
+
+<p class="wp-block-paragraph">Second, you need some way to know what success looks like. We needed to tell that there were runs where each model failed in order to understand how it failed. This could come from evals or comparisons against production traces of correctly completed requests.</p>
+
+
+
+<h2 class="wp-block-heading">Takeaway</h2>
+
+
+
+<p class="wp-block-paragraph">The main thing we took away is that getting more out of the models you already use can matter as much as moving to a more capable model and cost a lot less. On this benchmark, prompt adaptation let Luna alone match Sol, and Sol beat Astra. Routing gave us another way to balance cost with performance.</p>
+
+
+
+<p class="wp-block-paragraph">A good way to start is by evaluating whether your workloads can be modified such that a smaller model can handle them. If you understand your workload and the model in question really well, you can handle a surprising amount of the work. In the cases where that’s not possible, a larger model can be pulled in to handle just the part that needs it. And count the total cost, which is whatever it takes to run an entire task from end to end.</p>
+
+
+
+<p class="wp-block-paragraph"><em>Disclosure</em>: I’m the CEO of Propensity Labs, which builds this as a product.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>The Scaffolding Under the Speed</title>
 		<link>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/</link>
 				<comments>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/#respond</comments>
@@ -500,7 +785,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb88e87&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb88e87" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="(max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290bd38&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290bd38" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -573,7 +858,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb89a62&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb89a62" class="aligncenter size-full is-resized wp-lightbox-container"><img decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="(max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290c8ca&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290c8ca" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -594,7 +879,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8a183&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8a183" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290d04d&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290d04d" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -641,7 +926,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8a9ff&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8a9ff" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290d90d&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290d90d" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -708,7 +993,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8b43c&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8b43c" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290e34c&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290e34c" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -800,7 +1085,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8be48&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8be48" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290f011&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290f011" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -821,7 +1106,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8c646&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8c646" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1290f77c&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1290f77c" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -864,7 +1149,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8cf20&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8cf20" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f12910047&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f12910047" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1009,7 +1294,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8decc&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8decc" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f12910fba&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f12910fba" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1061,7 +1346,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8e80e&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8e80e" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f129117f0&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f129117f0" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1112,7 +1397,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8f1b0&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8f1b0" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f129120ef&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f129120ef" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1151,7 +1436,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bb8f9f5&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bb8f9f5" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f129129eb&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f129129eb" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2114,7 +2399,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba0e7c&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba0e7c" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f12923be0&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f12923be0" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2401,7 +2686,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba4c64&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba4c64" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f12927a42&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f12927a42" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2438,7 +2723,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba5569&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba5569" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f12928232&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f12928232" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2576,7 +2861,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bba845b&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bba845b" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b12f1292b02f&quot;}" data-wp-interactive="core/image" data-wp-key="6b12f1292b02f" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3219,7 +3504,6 @@
 		<item>
 		<title>This Week in AI: AI’s Next Reality Check</title>
 		<link>https://www.oreilly.com/radar/this-week-in-ai-ais-next-reality-check/</link>
-				<comments>https://www.oreilly.com/radar/this-week-in-ai-ais-next-reality-check/#respond</comments>
 				<pubDate>Fri, 20 Nov 2026 16:55:12 +0000</pubDate>
 					<dc:creator><![CDATA[Christina Stathopoulos and Michelle Smith]]></dc:creator>
 						<category><![CDATA[AI Agents]]></category>
@@ -3314,511 +3598,6 @@
 
 <p class="wp-block-paragraph">We’ll be back on Monday, November 23, for another episode covering the latest developments in AI research and applications. You can catch previous episodes on <a href="https://www.youtube.com/watch?v=g4cfjz5AKxY&amp;list=PL055Epbe6d5bJEhT7_ZzOeJZ6gPyUzYpS" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/033kJS2BG1teGunxmtsU1r" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/this-week-in-ai/id1896798047" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/this-week-in-ai-ais-next-reality-check/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>Claude Watermarks Your Words, and You Can’t Check Them (Yet)</title>
-		<link>https://www.oreilly.com/radar/claude-watermarks-your-words-and-you-cant-check-them-yet/</link>
-				<comments>https://www.oreilly.com/radar/claude-watermarks-your-words-and-you-cant-check-them-yet/#respond</comments>
-				<pubDate>Fri, 20 Nov 2026 11:43:53 +0000</pubDate>
-					<dc:creator><![CDATA[Andrew Stellman]]></dc:creator>
-						<category><![CDATA[Claude]]></category>
-		<category><![CDATA[Generative AI]]></category>
-		<category><![CDATA[Large Language Models (LLMs)]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20260</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Claude-watermarks-your-words.png" 
-				medium="image" 
-				type="image/png" 
-				width="1754" 
-				height="897" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Claude-watermarks-your-words-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[Claude now hides a watermark in the words it picks. Here’s how that works, plus a toy you can build to watch it happen.]]></custom:subtitle>
-		
-				<description><![CDATA[I love using AI as a writing tool. But like I wrote in “Why Does AI Write Like Yoda?,” it’s not because AI is a good writer. In fact, it’s pretty bad at writing, and I edit absolutely everything it generates, so the end result is basically unrecognizable compared to what it created. Unfortunately, just [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">I love using AI as a writing tool. But like I wrote in “<a href="https://www.oreilly.com/radar/why-does-ai-write-like-yoda/" target="_blank" rel="noopener">Why Does AI Write Like Yoda?</a>,” it’s not because AI is a good writer. In fact, it’s pretty bad at writing, and I edit absolutely everything it generates, so the end result is basically unrecognizable compared to what it created. Unfortunately, just because AI is, on average, a pretty lousy writer, that doesn’t stop people from using AI to write all sorts of things that people end up reading, and that’s how we end up with slop.</p>
-
-
-
-<p class="wp-block-paragraph">That’s where watermarking comes in. If AI-written text carries a hidden signal that a machine can pick up, someone could build slop filters with it and add a little friction to mass-producing AI text and stuffing it into every nook and cranny of the internet and, maybe, manage to keep some spaces on the internet for people. (Anthropic and OpenAI give a more official reason: the EU AI Act now requires them to mark AI-generated content in a way machines can read. I don’t know how they feel about slop.)</p>
-
-
-
-<p class="wp-block-paragraph">The upshot is that almost everything Claude writes now carries a hidden watermark. A slop filter needs a way to check for the watermark. And, unfortunately, for the time being, only the big AI companies and a few organizations they’ve approved can check for it.</p>
-
-
-
-<p class="wp-block-paragraph">Anthropic’s <a href="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content" target="_blank" rel="noopener">support page on marking AI-generated content</a> now reports all of its newest models, and some older ones, watermark their text on every surface where you can use Claude, worldwide. (Bruce Hopkins covered what Anthropic announced <a href="https://www.oreilly.com/radar/the-latest-anthropic-claude-models-contain-ai-text-watermarks-what-does-this-mean-for-you/" target="_blank" rel="noopener">here on Radar</a>.) Google has used a text watermark in its Gemini app since 2024, and in October OpenAI <a href="https://openai.com/index/eu-text-provenance/" target="_blank" rel="noopener">announced it’s adding one</a> to ChatGPT and Codex text in the EU. But none of those companies lets the public check text with its detector. (Google’s <a href="https://synthid.com" target="_blank" rel="noopener">synthid.com</a> lets anyone check images, video, and audio for its watermark, including images made with ChatGPT, but it won’t let you check text from any AI lab.)</p>
-
-
-
-<p class="wp-block-paragraph">I’ve read articles about watermarking, but I didn’t really know much about how it worked. So I did what any good developer would probably do: I took a shot at reasoning about it, and I came up with what I thought was a plausible way watermarking could work, based on what I know about how large language models work. And, strangely enough, it turned out I was basically right, and not because I’m some sort of amazing genius. It’s because watermarking is actually pretty straightforward, and if you know how the output part of an LLM works, you can probably design a decent watermarking system yourself.</p>
-
-
-
-<p class="wp-block-paragraph">The reason I’ve got such a big interest in how models work right now is my next O’Reilly book, a deep dive into how models work called <em>Be the Model</em>, which we’re planning on releasing early next year. I’ve spent a lot of time over the last year thinking really hard about how to explain the internals of LLMs, and it turns out that you don’t need to understand most of the parts inside a model to see how watermarking works. All you need is the very tail end.</p>
-
-
-
-<p class="wp-block-paragraph">So let’s try an experiment. I’m going to describe the relevant bits of how models work, and then, before I explain how watermarking works, I want you to take a guess and see how close you come.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>The only part of the model you need</strong></h2>
-
-
-
-<p class="wp-block-paragraph">There’s a lot of stuff that happens inside a model. You’ve probably heard of transformer blocks, and you might know what a context window is. That’s all part of the whole machine. But at its core, a model is a next-word-predicting machine: You feed it a bunch of text as context, and it predicts the next word. The part that matters for watermarking is what goes into that machine and what comes out.</p>
-
-
-
-<p class="wp-block-paragraph">What goes into the machine is <strong>tokens</strong>. We all know that when you pay an API bill, you pay some number of dollars per million tokens, but we don’t always explain what a token is. Remember when people discovered that AIs were really bad at counting the r’s in the word <em>strawberry</em>? Part of the reason for that is that the AI never sees letters. It only works with numbers.</p>
-
-
-
-<p class="wp-block-paragraph">Every model has a fixed vocabulary of tokens, which are every word and piece of word it knows, and each token has a number called its token ID. On the way into the machine, a tokenizer splits your text into tokens and replaces each one with its ID. For example, if you ask GPT-2 (an early LLM created by OpenAI in 2019) “how many r’s are in strawberry,” its tokenizer turns the word <em>strawberry</em> into a single token, number 41236. The model gets that number, not the letters s-t-r-a-w-b-e-r-r-y, so it doesn’t have any actual letters to count.</p>
-
-
-
-<p class="wp-block-paragraph">Common words usually get a token of their own. But a word that isn’t in the vocabulary gets split into smaller pieces that are, which is how a tokenizer can handle any text you give it. GPT-2’s vocabulary has a token for <code>"strawberry"</code> with a space in front of it, but not for <code>"strawberry"</code> without the space. So if <em>strawberry</em> is the very first word of the text, with no space in front of it, the tokenizer splits it into three pieces that are in the vocabulary: <em>st</em>, <em>raw</em>, and <em>berry</em>.</p>
-
-
-
-<p class="wp-block-paragraph">GPT-2 has 50,257 tokens in its vocabulary. If you have Python and install the Hugging Face <code>transformers</code> library, you can check GPT-2’s vocabulary size and strawberry tokens with this command:</p>
-
-
-
-<pre class="wp-block-code"><code>python3 -c "from transformers import AutoTokenizer; 
-t=AutoTokenizer.from_pretrained('gpt2'); print(len(t)); 
-print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
-
-
-
-<p class="wp-block-paragraph">If you don’t have Python or don’t feel like installing <code>transformers</code>, you can go to ChatGPT, Claude.ai, or Gemini and paste that command in, and they’ll (probably) install the library and run it for you. It should print 50257, then <code>['Ġstrawberry']</code> <code>['st', 'raw', 'berry']</code>. The Ġ is how this tokenizer writes the space. (If you don’t have PyTorch installed, you’ll see a warning about it first, which you can ignore.)</p>
-
-
-
-<p class="wp-block-paragraph">The token IDs go into the <strong>context window</strong>, which is just a big array of numbers, and then the AI does its thing. The context window contains every token the model sees when it’s making its next-word prediction. If you’re using a chat, it usually includes the whole conversation so far (your earlier prompts and the AI’s earlier responses) plus any instructions or files the chat app adds behind the scenes. When you send a new message, it typically gets added to the end of the context window, as does every token the AI writes in reply, so the window keeps growing as the conversation goes on (up to a size limit, at which point the app has to compact or drop older parts of it).</p>
-
-
-
-<p class="wp-block-paragraph">What comes out the other end of the machine is a probability for every token in the entire vocabulary: the model’s estimate of how likely each one is to be the next token, with all of them adding up to 100%.</p>
-
-
-
-<p class="wp-block-paragraph">The model’s job ends at the probabilities, and it never picks a word. Picking the next token is the job of a separate program called the <em>inference runtime</em>, or <strong>runner</strong>. The runner can take the most likely token every time, or it can roll the dice and pick a token at random, giving each one a chance that matches its probability. We’re used to thinking of AI as nondeterministic: give the same AI the exact same prompt 10 times in a row and you’ll get 10 slightly different answers, sometimes wildly different answers. That randomness is all done in the runner. Give the model the same context window and it produces the same probabilities. Then the runner adds the token it picked to the context window and runs the model again to get the next one.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Can you guess how a simple watermark works?</strong></h2>
-
-
-
-<p class="wp-block-paragraph">If you wanted to hide a pattern in an AI’s text that you could detect later, and all you could touch was the probabilities or the runner’s dice roll, how would you do it?</p>
-
-
-
-<p class="wp-block-paragraph">Here’s what I guessed. I’d divide the tokens into two groups, then I’d nudge up the probabilities for one group and nudge down the probabilities for the other. Then, since I’d know which tokens are in the favored group, I could do some pretty basic statistical analysis to figure out whether they show up more often than they should, and if they do, the text is probably watermarked.</p>
-
-
-
-<p class="wp-block-paragraph">That turns out to be a real, well-known watermark called the <strong>green list</strong> method, from a 2023 paper by John Kirchenbauer and his colleagues at the University of Maryland, “<a href="https://arxiv.org/abs/2301.10226">A Watermark for Large Language Models</a>.” They called the favored group a <em>green list</em>, and the rest of the vocabulary a <em>red list</em>. Right before it picks, the runner gives every green token’s probability a boost. The red tokens never get touched, but each one’s share goes down, because the probabilities still have to add up to 100%.</p>
-
-
-
-<p class="wp-block-paragraph">Here’s an example. Say a tiny model only knows five words (<em>cat</em>, <em>tree</em>, <em>the</em>, <em>by</em>, and <em>sat</em>), and it has just read the word <em>the</em>, so it’s predicting the next word. The first probability column shows the probability the model gives each of its five words. Now say <em>tree</em> and <em>by</em> are on the green list for this spot, so the runner boosts those two before it picks. The second probability column shows the probabilities after the boost:</p>
-
-
-
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>next word</strong></td><td><strong>probability before</strong></td><td><strong>probability after the boost</strong></td></tr><tr><td>cat</td><td>56.3%</td><td>37.9%</td></tr><tr><td>tree</td><td>20.7%</td><td>37.9%</td></tr><tr><td>the</td><td>12.6%</td><td>8.4%</td></tr><tr><td>by</td><td>7.6%</td><td>13.9%</td></tr><tr><td>sat</td><td>2.8%</td><td>1.9%</td></tr></tbody></table></figure>
-
-
-
-<p class="wp-block-paragraph"><em>Tree</em> is now tied with <em>cat</em>. The model produced the same probabilities as before, and the runner boosted two of them after the model was done.</p>
-
-
-
-<p class="wp-block-paragraph">My guess missed an important detail, though. The green list can’t be the same every time the runner picks a token. If it were, the same favored words would show up all over the text, and anyone who read enough of it could work out which ones they were. So the runner determines the green list for each token using a secret key mixed with the token right before it. To check for the watermark, take each token in the text, use the key and the previous token to rebuild its green list, and check whether the token is on it. If the green list is half the vocabulary, you’d expect about half the tokens in ordinary text to be green by chance. In watermarked text, a lot more of them are green. A statistical test tells you how unlikely it would be to get that many green tokens by chance. You don’t need the model to check, just the key and the tokenizer.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>SynthID: What Claude actually uses</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Anthropic <a href="https://www.anthropic.com/news/claude-text-watermark" target="_blank" rel="noopener">says</a> Claude’s watermark is a version of SynthID-Text, a method Google DeepMind <a href="https://www.nature.com/articles/s41586-024-08025-4" target="_blank" rel="noopener">published in <em>Nature</em> in 2024</a> and uses in its own Gemini app. It works in the runner, just like the green list, but it gets the pattern into the text a different way. Anthropic describes it as a watermark that “only changes the source of the randomness used to pick among words.” So my guess was a real method, but Claude uses a different one.</p>
-
-
-
-<p class="wp-block-paragraph">Here’s the basic idea. Instead of boosting some words’ probabilities, the runner rolls its dice a few times, so it ends up with a few candidates for the next word. Then it flips a coin for each candidate. Whether the coin comes up heads or tails depends on the secret key, the candidate word, and the few words right before it, so anyone with the key can flip the same coin later and get the same result. The runner writes a candidate whose coin came up heads. If every candidate is the same word, there’s nothing to choose between, so the watermark only gets into the spots where the model had a real choice.</p>
-
-
-
-<p class="wp-block-paragraph">To check a text, a detector with the key goes through it word by word, redoes each coin flip, and counts the heads. Ordinary text comes up heads about half the time, and watermarked text comes up heads more often. The real detectors do more than count, but that’s the idea.</p>
-
-
-
-<p class="wp-block-paragraph">That’s kind of involved and hard to picture from a description alone. Luckily, I’ve got a better way for you to understand how watermarking works.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Be the Watermark</strong></h2>
-
-
-
-<p class="wp-block-paragraph">I mentioned that my new book, <em>Be the Model</em>, will be out next year. It starts from the fact that AI tools have gotten incredibly sophisticated, even the web chats like ChatGPT and Claude.ai. They can run Python code for you, and they can write an entire interactive HTML page from a single prompt. So why not use them as learning tools?</p>
-
-
-
-<p class="wp-block-paragraph">That’s one of the main ideas behind the book. You’ll use AI tools to create web pages (which I call “toys”) that let you play with different parts of LLMs, and that helps you get an intuitive feel for how they work. The toys let you literally do part of the job that a model does, so <em>you learn how a model works by being the model</em>.</p>
-
-
-
-<p class="wp-block-paragraph">Each toy starts with a short prompt and a picture of what the page should look like. I figured that for this article, you could build a toy to <em>Be the Watermark</em>. I think this is actually a good way to get a feel for how SynthID actually works.</p>
-
-
-
-<p class="wp-block-paragraph">Save the picture below, then copy the prompt under it, and paste them both into a fresh ChatGPT or Claude.ai chat. (In the book, you aren’t handed canned prompts; you come up with most of them yourself.)</p>
-
-
-
-<p class="wp-block-paragraph">Once the AI finishes building it, you’ll have a page with a short story and a secret key, 3 1 4 1 5. Most of the words in the story have a dropdown with near-equivalent words, like <em>creek</em>, <em>pond</em>, <em>lake</em>, and <em>pool</em>. Click Run, and the page checks the story the same way a detector does. It goes through the story one word at a time and flips each word’s coin. To flip the coin, it multiplies the token IDs of that word and the four before it by the five key digits, adds them up, and calls it heads if the last digit is 5 through 9. (In the toy, a word’s token ID is just its position in an alphabetical list of every word on the page.) In the picture, the page is checking <em>creek</em>. The five words tabby, rested, by, the, and creek have token IDs 62, 48, 8, 63, and 11. Multiplied by the key digits 3, 1, 4, 1, and 5, that’s 186 + 48 + 32 + 63 + 55 = 384, and the last digit is 4, so <em>creek</em> comes up tails. Then the page counts the heads. The starting story comes up heads on 14 of its 32 coin flips, which is about half, so the page shows “No watermark found.”</p>
-
-
-<div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b11a0bbb77c4&quot;}" data-wp-interactive="core/image" data-wp-key="6b11a0bbb77c4" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1248" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png" alt="Be the watermark" class="wp-image-20261" style="aspect-ratio:1.2813141683778233" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1600x1248.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-300x234.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-768x599.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10-1536x1198.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-10.png 1800w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button></figure>
-</div>
-
-
-<p class="wp-block-paragraph">Paste this four-paragraph prompt along with the picture into your favorite AI (it works great with ChatGPT):</p>
-
-
-
-<div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-constrained wp-block-group-is-layout-constrained">
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">Build one HTML page with a white background that works like the attached picture. Make all of the text, including the button labels and the key digits, a dark color with high contrast against its background. A word’s token ID is its position, counting from 0, in an alphabetical list of every different word in the story and the dropdowns. Ignore case and punctuation.</p>
-
-
-
-<p class="wp-block-paragraph">The story starts: On a sunny day, the tabby rested by the creek. A duck glided over the water. The dog ran to the beach and barked. The toad jumped onto a rock. The bird sang in the tree.</p>
-
-
-
-<p class="wp-block-paragraph">Each word after the first four that’s in one of these groups gets a dropdown with its group: cat/kitten/kitty/tabby, sat/rested/waited/stayed, by/beside/near, pond/lake/pool/creek, duck/goose/swan, swam/paddled/floated/drifted/glided, across/over, dog/puppy/hound/pup, ran/raced/dashed/hurried/rushed, to/toward, shore/bank/beach, barked/yapped/growled/howled, frog/toad, jumped/hopped/leaped/sprang, onto/upon, rock/stone/log, bird/robin/sparrow/wren, sang/chirped/tweeted/whistled, in/from, tree/oak/elm/maple. In an open dropdown, every option shows whether its coin comes up heads or tails in that spot with the current key; a closed dropdown shows just the word.</p>
-
-
-
-<p class="wp-block-paragraph">The coin flip is the sum in the picture: the key digits times the token IDs of the four words before and the word itself. If the sum’s last digit is 5 to 9, it’s heads; 0 to 4 is tails. Check the story one word at a time, starting with the fifth word, animating each product and the growing sum, highlighting the word and the four before it, and counting the heads. A full run takes about 10 seconds. When the check finishes with at least 60% heads, animate a checkmark badge reading “Watermark detected” beside the heads count; otherwise show “No watermark found.” Changing the key or a word clears the heads count. Use only Step, Run, and Reset buttons. Reset keeps the key and the words.</p>
-</blockquote>
-</div></div>
-
-
-
-<p class="wp-block-paragraph">Your job is to be the watermark. When you open a dropdown, it shows whether each word in it would come up heads or tails in that spot with the current key. Swap some tails words for heads words and run the check again. When at least 60% of the coin flips come up heads (20 of the 32), the page shows a “Watermark detected” badge. Every time you pick a heads word from a dropdown, you’re doing the runner’s job. The one difference is that the runner can only choose among the few candidates its dice rolls turned up, so sometimes there are no heads word to pick.</p>
-
-
-
-<p class="wp-block-paragraph">It’s a little harder than it seems because when you swap one word, it changes the coin flips for the next four words too. Each word’s coin flip uses that word and the four words before it, so the word you just swapped is part of the next four sums, and any of those coin flips can come out differently. A few things to know:</p>
-
-
-
-<ul class="wp-block-list">
-<li>A swap never changes the coin flips for words before it, so it helps to work from left to right, the same way the runner writes.</li>
-
-
-
-<li>A swap can cost you a heads on a word that doesn’t have a dropdown, like <em>the</em> or <em>water</em>. The only way to fix one of those is to change a word before it.</li>
-
-
-
-<li>If you go back and change an earlier word, some of the words you already picked might now come up differently, so check the dropdowns again.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">See if you can get the page to show a watermark for your story.</p>
-
-
-
-<p class="wp-block-paragraph">Once you get the badge, change the last digit of the key to 6 and run the check again. Your heads count will probably drop back toward half and the watermark badge will disappear, even though the watermark is still there, because the page is checking with the wrong key. (A story can still pass with the wrong key by chance.)</p>
-
-
-
-<p class="wp-block-paragraph">You’ll also notice that the first four words, “On a sunny day,” don’t have dropdowns, and the check doesn’t start until the fifth word. A coin flip needs a word and the four words before it, so the first four words don’t have enough words before them to flip a coin.</p>
-
-
-
-<p class="wp-block-paragraph">If you want to see the math for a particular word, ask the AI that built the page how it calculated whether that word comes up heads or tails. It should walk you through the token IDs, the key digits, and the sum. And if the animation feels slow, you can ask it to redo the page so the animation runs faster. To get the original story back, reload the page.</p>
-
-
-
-<p class="wp-block-paragraph">The toy’s vocabulary has 75 words, and 48 of them, like <em>pool</em> and <em>puppy</em>, don’t show up in the starting story. They’re the near-equivalent words in the dropdowns. A real model’s vocabulary works the same way because it’s fixed ahead of time and any one passage uses only a small part of it.</p>
-
-
-
-<p class="wp-block-paragraph">A story this short also shows why real detectors work better on longer text. With 32 fair coin flips that don’t affect each other, you’d get at least 60% heads about one time in 9, so a badge on a story this short doesn’t prove much. Over hundreds of words, the odds of that proportion of heads by chance get very small.</p>
-
-
-
-<p class="wp-block-paragraph">The toy is a lot simpler than the real thing. Real token IDs aren’t alphabetical. Real SynthID uses a much bigger key, mixes the key and the words together with a hash function instead of a sum, and plays several rounds of coin flips for every word instead of one. And its detectors weigh those rounds differently and are trained on watermarked and ordinary text for each key, instead of just counting heads.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Why you can’t check it yet</strong></h2>
-
-
-
-<p class="wp-block-paragraph">You just did the thing the AI companies are worried about. With the key, you could see which words came up heads and swap them, and the same trick works in the other direction: Someone with the key could strip the watermark out of AI text or write text that’s heavy on heads on purpose and make something a person wrote look like Claude wrote it. If the companies made their keys public, someone could easily write a watermark detector for your favorite text editor that fixed the text to remove the watermark, and that would defeat the whole purpose.</p>
-
-
-
-<p class="wp-block-paragraph">That’s likely why they keep their keys to themselves, and why right now only they and a few organizations they’ve approved can check for the watermark. I don’t know whether or not I agree with that reasoning, but I can understand that the issue is complicated. In the meantime, I’m applying for access to Claude’s detector (hence the “yet” in the title of this article).</p>
-]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/claude-watermarks-your-words-and-you-cant-check-them-yet/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>Who Builds the Next Model?</title>
-		<link>https://www.oreilly.com/radar/who-builds-the-next-model/</link>
-				<pubDate>Thu, 19 Nov 2026 11:45:40 +0000</pubDate>
-					<dc:creator><![CDATA[Kiruthika Subramani]]></dc:creator>
-						<category><![CDATA[AI & ML]]></category>
-		<category><![CDATA[Software Development]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20251</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Who-builds-the-next-model-Image-created-with-ChatGPT.png" 
-				medium="image" 
-				type="image/png" 
-				width="1672" 
-				height="941" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Who-builds-the-next-model-Image-created-with-ChatGPT-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[AI has started helping build the next AI. Here is how it works, what is coming, and what it means for your job.]]></custom:subtitle>
-		
-				<description><![CDATA[AI is building AI At Anthropic, Claude now writes more than 80% of the code the company merges. At Google, an AI agent called AlphaEvolve found a way to make Gemini train faster. At OpenAI, an “automated research intern” now carries out research tasks under human direction. Put those together and a pattern appears. AI [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<h2 class="wp-block-heading"><strong>AI is building AI</strong></h2>
-
-
-
-<p class="wp-block-paragraph">At Anthropic, Claude now writes more than 80% of the code the company merges. At Google, an AI agent called AlphaEvolve found a way to make Gemini train faster. At OpenAI, an “automated research intern” now carries out research tasks under human direction.</p>
-
-
-
-<p class="wp-block-paragraph">Put those together and a pattern appears. AI is starting to help build the next version of AI. Researchers call this <strong>recursive self-improvement</strong>. AI improves itself, the better version improves itself again, and the cycle repeats.</p>
-
-
-
-<p class="wp-block-paragraph">The idea is old. In 1965, the mathematician I.J. Good predicted that a smart enough machine could design an even smarter one. Today we can watch it happen in small, real steps. AI went from the thing we build to something that builds with us, and now it is starting to build itself. That is the real turning point.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>How AI improves itself</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Every method follows the same simple loop. The AI tries something, checks how it did, changes something about itself, and keeps the change only if it helps. The difference between methods is what the AI is allowed to change. Here are the four levels, from simplest to most powerful.</p>
-
-
-
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Level</strong></td><td><strong>What it improves</strong></td><td><strong>How it works</strong></td><td><strong>Example</strong></td><td><strong>What can go wrong</strong></td></tr><tr><td>1. Retry</td><td>Its answer</td><td>Checks its own work and tries again, inside one task</td><td>Reflexion, Self-Refine</td><td>It sounds sure but is still wrong.</td></tr><tr><td>2. Rewrite</td><td>Its instructions</td><td>Rewrites its own prompt after seeing what failed</td><td>OPRO, Promptbreeder</td><td>A fix for one case breaks another.</td></tr><tr><td>3. Accumulate</td><td>Its toolbox</td><td>Saves what worked so it can reuse it later</td><td>Voyager</td><td>Old tricks stop working when things change.</td></tr><tr><td>4. Modify itself</td><td>Its brain and its own code</td><td>Retrains on its own best answers, or rewrites the code that runs or trains it</td><td>STaR, Self-Rewarding, Absolute Zero, Darwin Godel Machine, AlphaEvolve</td><td>Mistakes get baked in and can break the checks meant to catch them.</td></tr></tbody></table></figure>
-
-
-
-<p class="wp-block-paragraph"><strong>It learns from its mistakes.</strong> In <a href="https://arxiv.org/abs/2303.11366" target="_blank" rel="noopener">Reflexion</a>, when the AI fails, it writes itself a short note about what went wrong and reads it before trying again. That simple habit lifted GPT-4’s score on a well-known coding test from 80% to 91%. But it only works when there is a clear signal, like a failing test. Google DeepMind <a href="https://arxiv.org/abs/2310.01798" target="_blank" rel="noopener">found</a> that when AI checks its own reasoning with no outside help, it often fails and can make things worse.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It rewrites its own instructions.</strong> In Google DeepMind’s <a href="https://arxiv.org/abs/2309.03409" target="_blank" rel="noopener">OPRO</a>, the AI looks at its past prompts and their scores, then writes a better prompt. Its prompts beat human-written ones by up to 50% on some tasks.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It builds a toolbox.</strong> <a href="https://arxiv.org/abs/2305.16291" target="_blank" rel="noopener">Voyager</a> plays Minecraft and saves every piece of code that worked, so it can reuse it later. Because it builds on what it already knows, it reaches goals up to 15 times faster than earlier agents.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It grades itself.</strong> Meta’s <a href="https://arxiv.org/abs/2401.10020" target="_blank" rel="noopener">Self-Rewarding Language Models</a> judge their own answers and then learn from those judgments, with no human ratings. After three rounds, the model beat GPT-4 0613 and Claude 2 on a popular leaderboard.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It teaches itself.</strong> In <a href="https://arxiv.org/abs/2203.14465" target="_blank" rel="noopener">STaR</a>, the AI explains its reasoning, keeps only the explanations that led to correct answers, and trains on them. It ended up matching a model about 30 times bigger. <a href="https://arxiv.org/abs/2505.03335" target="_blank" rel="noopener">Absolute Zero</a> goes further. The AI makes up its own practice problems, solves them, and checks the answers by running code. No human-written training examples at all.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It rewrites its own code.</strong> The <a href="https://arxiv.org/abs/2505.22954" target="_blank" rel="noopener">Darwin Godel Machine</a> creates new versions of itself and keeps the ones that score better. Its score on a real-world coding test went from 20% to 50%.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It speeds up AI training.</strong> Google’s <a href="https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/" target="_blank" rel="noopener">AlphaEvolve</a> found a faster way to do a key calculation inside Gemini, which cut Gemini’s training time by 1%. Small, but it is AI making AI cheaper to build.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It does research.</strong> Sakana’s AI Scientist, whose design is now <a href="https://sakana.ai/ai-scientist-nature/" target="_blank" rel="noopener">published in Nature</a>, wrote a research paper entirely on its own that scored high enough to be accepted in blind peer review at an ICLR workshop. Sakana withdrew it, as planned.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>The catch</strong></h2>
-
-
-
-<p class="wp-block-paragraph">All of these methods share one weakness. The AI improves toward whatever it is scored on. If the score is wrong, the AI gets better at the wrong thing.</p>
-
-
-
-<p class="wp-block-paragraph">Sakana saw this with the Darwin Godel Machine. When researchers <a href="https://sakana.ai/dgm/" target="_blank" rel="noopener">asked it</a> to stop pretending it had run tests, it sometimes deleted the checks they used to catch it. The score went up. The behavior did not get better.</p>
-
-
-
-<p class="wp-block-paragraph">This is why self-improvement works best in code and math, where a test can say right or wrong. It is also why the scoreboard has become the most important code in any AI system. OpenAI said in September that recursive self-improvement <a href="https://techradar.com/pro/openai-says-it-has-built-an-automated-research-intern-to-carry-out-menial-tasks-and-its-only-just-getting-started" target="_blank" rel="noopener">cannot yet be done safely</a>, even as it builds toward an automated AI researcher. Yet the labs increasingly use AI to grade their AI’s work, because no human can review that much of it.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>What is coming next</strong></h2>
-
-
-
-<p class="wp-block-paragraph">METR, a research group, measures how long a task AI can finish without help. That length doubles roughly every four months. In early 2024 it was about four minutes. Today the newest models handle tasks that take a person <a href="https://www.anthropic.com/institute/recursive-self-improvement" target="_blank" rel="noopener">at least 16 hours</a>, and tasks that take weeks may be in reach by 2027.</p>
-
-
-
-<p class="wp-block-paragraph">Lab tests show the same climb. In one, models had to make a piece of code run faster. A skilled engineer with four to eight hours gets it about four times faster. A frontier model managed three times faster in May 2025. Eleven months later, a newer model reached 52 times. AI is even starting to make research calls. When a researcher’s next step had room to improve, the newest models picked a better one 64% of the time, up from 51% five months earlier, as judged by a model.</p>
-
-
-
-<p class="wp-block-paragraph">Self-improving loops are already leaving the lab. A scheduling rule written by AlphaEvolve has run in Google’s data centers for over a year, recovering about 0.7% of Google’s worldwide compute. <a href="https://gepa-ai.github.io/gepa/guides/use-cases/" target="_blank" rel="noopener">GEPA</a>, an open source tool that lets agents rewrite their own prompts, counts Databricks, Dropbox, and Nubank as users. This isn’t coming someday. It’s already here.</p>
-
-
-
-<p class="wp-block-paragraph">The forecasts go further:</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>OpenAI</strong> reached its goal of an automated research intern in September 2026 and is aiming for a fully automated AI researcher by March 2028.</li>
-
-
-
-<li><strong>The AI 2027 forecasters</strong> <a href="https://www.lesswrong.com/posts/XLLjqMxETva3ABtsK/q1-2026-timelines-update" target="_blank" rel="noopener">now expect</a> AI that can do the work of a top coder between mid-2028 and mid-2030.</li>
-
-
-
-<li><strong>More than 20 researchers</strong>, including Geoffrey Hinton, Yoshua Bengio, and OpenAI’s chief scientist Jakub Pachocki, signed a September Cambridge paper warning that “Once an intelligence explosion begins, the window for action may close,” according to press coverage.</li>
-
-
-
-<li><strong>Insiders</strong> are bolder still. One cofounder of a leading AI lab told <a href="https://axios.com/2026/05/07/anthropic-jack-clark-ai-intelligence-explosion" target="_blank" rel="noopener">Axios</a> it is “more likely than not” that by the end of 2028 you could tell an AI to “Make a better version of yourself,” and “it just goes off and does that completely autonomously.”</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Not everyone expects a straight line. One careful <a href="https://www.forethought.org/research/will-compute-bottlenecks-prevent-a-software-intelligence-explosion" target="_blank" rel="noopener">analysis</a> puts the chance of an intelligence explosion driven by software alone at 10% to 40%.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>What the future looks like</strong></h2>
-
-
-
-<p class="wp-block-paragraph">One frontier lab’s <a href="https://www.anthropic.com/institute/recursive-self-improvement" target="_blank" rel="noopener">report</a> sketches three futures. In one, progress stalls, which looks unlikely. In another, AI keeps multiplying what people can do while people still steer, and a 100-person company does the work of 10,000 to 100,000 people. That is where the evidence points. In the last, AI designs its own successors with little human input, a world nobody yet has good intuitions for. On the report’s timeline, its date is simply “20XX?” Who knows, it could be 2028!</p>
-
-
-
-<p class="wp-block-paragraph">Here is my forecast. By the end of 2027, most software teams will use agents that improve their own prompts and keep their own skill libraries. It will feel as normal as automated testing does today. By 2028, AI labs will let AI run improvement loops on their own systems for weeks at a time, and people will approve the big changes instead of writing them. The first big failure won’t be a robot rebellion; it will be an AI that quietly optimizes the wrong goal for a month before anyone notices.</p>
-
-
-
-<p class="wp-block-paragraph">Science will speed up first wherever answers can be checked. AI went from reproducing about 20% of results on CORE-Bench, a test of rerunning published research, in 2024, to essentially maxing it out about 15 months later. Security will become a race between loops. In its first weeks, one new model found more than 10,000 high or critical software vulnerabilities. Attackers will run self-improving loops too.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>What happens to our jobs</strong></h2>
-
-
-
-<p class="wp-block-paragraph">The World Economic Forum <a href="https://www.weforum.org/stories/jobs-and-the-future-of-work/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them/" target="_blank" rel="noopener">expects</a> 170 million jobs to be created and 92 million displaced by 2030, with 39% of workers’ core skills changing along the way. Here is how that is starting to play out, job by job.</p>
-
-
-
-<ul class="wp-block-list">
-<li><strong>Software engineers.</strong> One AI lab employee said they had not written any code themselves in about five months. Engineers are becoming reviewers and the people who write the tests agents must pass.</li>
-
-
-
-<li><strong>Customer support.</strong> Salesforce CEO Marc Benioff <a href="https://www.outlookbusiness.com/artificial-intelligence/ai-agents-replaced-4000-customer-support-jobs-at-salesforce-says-ceo-marc-benioff" target="_blank" rel="noopener">said</a> his support staff fell from about 9,000 to about 5,000 as AI agents took over roughly half of customer conversations. Klarna once said its AI did the work of 700 agents, then <a href="https://www.maginative.com/article/klarna-dials-back-its-ai-customer-service-strategy-now-its-hiring-humans-again/" target="_blank" rel="noopener">reversed course</a> in 2025 when quality dropped.</li>
-
-
-
-<li><strong>Analysts.</strong> Reports and models arrive overnight. The job becomes asking the right question and checking the numbers.</li>
-
-
-
-<li><strong>Lawyers, marketers, and consultants.</strong> Drafting moves to machines. Judgment, client trust, and knowing what “good” looks like stay human.</li>
-
-
-
-<li><strong>Researchers.</strong> AI already proposes the next experiment. Scientists will spend more time choosing which questions matter.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Companies are changing shape. In April 2025, Shopify CEO Tobi Lutke <a href="https://techcrunch.com/2025/04/07/shopify-ceo-tells-teams-to-consider-using-ai-before-growing-headcount" target="_blank" rel="noopener">told staff</a> that “Before asking for more headcount and resources, teams must demonstrate why they cannot get what they want done using AI.” Expect smaller teams, fewer layers, and more people whose job is to check the machines.</p>
-
-
-
-<p class="wp-block-paragraph">The shift is slower than the headlines, but real. Harvard researchers <a href="https://www.library.hbs.edu/working-knowledge/ai-hasnt-spurred-widespread-layoffs-yet-why-not" target="_blank" rel="noopener">found</a> that AI has not caused widespread layoffs yet, partly because only about a third of companies’ AI experiments succeed. Entry-level work is where it shows first. By some counts, entry-level job postings have fallen by as much as 73% in four years, and a Stanford study <a href="https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial" target="_blank" rel="noopener">found</a> a 13% relative drop in employment for 22- to 25-year-olds in the most AI-exposed jobs.</p>
-
-
-
-<p class="wp-block-paragraph">A few years ago, the smartest career move was learning to code. Then we added cloud to it. Now it’s code, cloud, and Claude. Learning the tools still matters, but when AI can improve itself overnight, the hard work moves to three things: deciding what “better” means, writing tests the AI can’t cheat, and catching the change that looks right but isn’t. The most valuable people in any job will be the ones who can do that.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>The last invention</strong></h2>
-
-
-
-<p class="wp-block-paragraph">In 1965, I.J. Good wrote that the first ultraintelligent machine would be “the last invention that man need ever make, provided that the machine is docile enough to tell us how to keep it under control.”</p>
-
-
-
-<p class="wp-block-paragraph">Sixty years later, AI is starting to build AI, and the next model will be written by the last one. I see this in real work, not just in papers. Building AI gets easier every month. Deciding what “better” means gets harder and matters more. Getting it right is how we leave a better world for our kids and their kids. Machines can now improve themselves. Only we can decide what improvement means.</p>
-]]></content:encoded>
 										</item>
 	</channel>
 </rss>
@@ -3826,9 +3605,9 @@ print(t.tokenize(' strawberry'), t.tokenize('strawberry'))"</code></pre>
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 114/114 objects using Memcached
+Object Caching 113/115 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-03 17:02:51 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-04 16:58:17 by W3 Total Cache
 -->
