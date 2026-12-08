@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Fri, 04 Dec 2026 22:07:41 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 11:56:10 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,318 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Your AI Agent Inherits Every Shortcut in Your Data Platform</title>
+		<link>https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/</link>
+				<comments>https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/#respond</comments>
+				<pubDate>Mon, 07 Dec 2026 11:49:43 +0000</pubDate>
+					<dc:creator><![CDATA[Akshay Sharma]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Data Engineering]]></category>
+		<category><![CDATA[Data Governance]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20432</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Your-AI-agent-inherits-every-shortcut-in-your-data-platform.png" 
+				medium="image" 
+				type="image/png" 
+				width="1755" 
+				height="896" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Your-AI-agent-inherits-every-shortcut-in-your-data-platform-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+		
+				<description><![CDATA[Picture an AI support agent telling a customer that their card was blocked for suspicious activity. The explanation is fluent, polite, and wrong. The block was lifted two days ago, but the agent read from a profile table that refreshes weekly, with no field saying how old its data was. There was no crash to [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Picture an AI support agent telling a customer that their card was blocked for suspicious activity. The explanation is fluent, polite, and wrong. The block was lifted two days ago, but the agent read from a profile table that refreshes weekly, with no field saying how old its data was. There was no crash to investigate and no alert to answer, because the model did exactly what it was asked to do with the context it was given.</p>
+
+
+
+<p class="wp-block-paragraph">Most teams would call that a model problem and reach for a better prompt or a bigger model. In my experience, it is almost always a data problem that the model made visible.</p>
+
+
+
+<p class="wp-block-paragraph">I have spent 15 years building data platforms in banking, retail, healthcare, and now customer data and AI systems. The failures I see in agent projects today are the same ones I saw in reporting pipelines a decade ago: stale data presented as current, inferred facts presented as verified, duplicates, silent schema changes, and access rules applied too late. What has changed is the consumer. A wrong number on a dashboard usually looks wrong to the analyst reading it. An agent turns the same wrong number into a confident sentence that nobody reviews before the customer hears it.</p>
+
+
+
+<p class="wp-block-paragraph">Several years ago, reviewing a financial pipeline, I found three directories named bronze, silver, and gold. The team called it a medallion architecture. When we opened the jobs, Silver turned out to be a copy of Bronze with renamed columns. Gold held the same records in a warehouse table. A malformed transaction could pass through all three layers without being rejected or even counted. Many of the agent context pipelines I review today have the same shape, with a vector index where the Gold table used to be.</p>
+
+
+
+<p class="wp-block-paragraph">The fix is not a new framework but an old idea taken seriously: Every layer between raw data and an agent’s context window should be a boundary where trust measurably increases.</p>
+
+
+
+<p class="wp-block-paragraph">The AI community has started calling the work of deciding what an agent sees “context engineering.” The term covers more than I am describing here, including prompt assembly, memory, and tool selection. The part that determines where context comes from and how current it is turns out to be data engineering with a new, less forgiving consumer.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbc9c69&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbc9c69" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="(max-width: 1344px) 100vw, 1344px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption">Trust boundaries · sources to agent, with write-back</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Data gains a promise at each boundary on its way to the agent. Permissions are checked before the agent reads anything. Whatever the agent writes reenters at Bronze as evidence.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>What agents need from their data</strong></h2>
+
+
+
+<p class="wp-block-paragraph">A report needs a correct number, while an agent needs a correct number plus enough information to decide whether to use it. Four kinds of metadata that most analytics pipelines throw away become essential:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Provenance.</strong> Which source said this and through which transformations? An agent that can cite its source can be audited; an agent that cannot is guessing.</li>
+
+
+
+<li><strong>Recency.</strong> When was this true? &#8220;Account status: blocked&#8221; means one thing if it was observed an hour ago and another if it was observed last month.</li>
+
+
+
+<li><strong>Confidence.</strong> Was this verified or inferred? A phone number confirmed by the customer yesterday and a household relationship inferred by a matching model at 72% confidence should not arrive in the prompt looking identical.</li>
+
+
+
+<li><strong>Permission.</strong> Is the person the agent is acting for allowed to see this at all? This is the difference between a helpful answer and a data leak.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">In practice, a context record looks less like a row and more like a claim with its evidence attached:</p>
+
+
+
+<pre class="wp-block-code"><code>{
+  "customer_id": "c-48213",
+  "attribute": "card_status",
+  "value": "active",
+  "observed_at": "2026-11-09T14:02:00Z",
+  "source": "card_platform.status_events",
+  "confidence": "verified",
+  "policy": { "domain": "payments", "min_role": "support_tier1" }
+}</code></pre>
+
+
+
+<p class="wp-block-paragraph">None of this is exotic. Regulated industries have tracked lineage, business dates, and access rules for decades because auditors asked, &#8220;Where did this number come from and would a rerun produce the same answer?&#8221; Agents are simply the first consumer that asks those questions on every request, at machine speed, without a human in between to notice when the answer is no.</p>
+
+
+
+<p class="wp-block-paragraph">Tool calling raises the stakes. With protocols such as the Model Context Protocol, agents increasingly query live systems directly instead of reading a curated index. That route bypasses whatever serving layer you built. Provenance, freshness, and permission can no longer live in the application; they have to travel with the data itself.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Three layers, three promises</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The medallion pattern (Bronze, Silver, Gold) is usually explained as raw, cleaned, and business-ready. That description is fine for a slide and useless for an agent. The layers are valuable because each one makes a stronger, testable promise than the last.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Bronze: What did we receive?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Bronze keeps the evidence. Every payload is stored as it arrived, with its source, arrival time, event time, batch or stream offset, schema version, and pipeline run. Nothing is cleaned away, so if a producer changes <code>creditLimit</code> from a number to a string on a Friday evening, engineers can use the raw payload on Saturday morning.</p>
+
+
+
+<p class="wp-block-paragraph">For agents, Bronze has a second job: It lets you reconstruct what the agent could have known. When a customer disputes something an agent said, &#8220;What was in the context window at 3:14 p.m., and where did it come from?&#8221; is a question you will be asked. Bronze plus lineage is how you answer it.</p>
+
+
+
+<p class="wp-block-paragraph">Keeping evidence is not the same as being careless with it. Bronze often holds unmasked values, so it usually deserves the strictest access in the whole platform.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Silver: What do we believe and why?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Silver is where most of the real engineering lives, which is also why most agent failures start there. It resolves identities, orders events consistently, removes duplicates, reconciles sources, and applies durable domain rules.</p>
+
+
+
+<p class="wp-block-paragraph">“Cleaned data” is too vague a goal. A negative amount is invalid for a purchase and valid for a reversal. In one financial pipeline, two feeds used the same field name for different timestamps: One meant authorization, the other settlement. Renaming both to transaction_timestamp would have produced a beautifully standardized lie that an agent would have repeated with total confidence.</p>
+
+
+
+<p class="wp-block-paragraph">For agents, Silver should store beliefs, not just values: each fact with its source, the time it was observed, and whether it was verified or inferred. When two sources disagree, Silver should record the conflict rather than silently pick a winner. Corrections should be new versions, not overwrites, so that you can tell what the system believed at any moment. Records that fail validation should go to a quarantine table with a reason code. A pipeline that quietly drops bad records hides source incidents from everyone, including the people who will later wonder why the agent never mentioned a customer’s last three transactions.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Gold: What should this consumer use, right now?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Gold is the product layer. For analytics, it might be a dimensional model. For agents, it is context: current account state, recent cases, verified preferences, eligible offers, and relationship summaries, served through a vector index, a graph API, a feature store, or a context service as often as through SQL.</p>
+
+
+
+<p class="wp-block-paragraph">Every Gold context product needs what any data product needs: a named owner, a clear statement of what each record represents, approved uses, a freshness target, quality thresholds, and a retirement plan. The freshness target matters more than it sounds. A context product that refreshes weekly must say so in every record it serves, or the agent from the opening of this piece will keep telling customers about blocks that no longer exist.</p>
+
+
+
+<p class="wp-block-paragraph">One caution: Not every dataset needs all three layers. A small, immutable reference file can go almost straight to a governed serving table. What must stay explicit is the promise at each boundary, not the number of copies.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Where agent data pipelines quietly break</strong></h2>
+
+
+
+<h3 class="wp-block-heading"><strong>Permissions applied too late</strong></h3>
+
+
+
+<p class="wp-block-paragraph">The most common shortcut I see in retrieval systems is filtering by permission after the search. Retrieve broadly, then remove anything the user may not see before showing the answer. It looks safer than it is, especially when retrieval walks a graph.</p>
+
+
+
+<p class="wp-block-paragraph">I measured this in a study of retrieval over enterprise knowledge graphs, accepted at IEEE CCWC 2027. On synthetic bank graphs of up to 125,000 nodes, an unscoped retriever touched data the requester was not authorized to see on every query, and returned an answer from a restricted area for 43% of requests the user had no right to answer. Filtering the results afterward removed those answers. But on requests where the answer itself was allowed and the evidence needed to find it was not, post-filtering still surfaced those answers 9 to 37 points more often than retrieval that never touched the restricted data. The restricted records had already decided which permitted record ranked first. Scoping retrieval to the user’s permissions before the search avoided both problems, with accuracy within two points of searching everything.</p>
+
+
+
+<p class="wp-block-paragraph">The data was synthetic, so treat the exact numbers with care. The lesson is general: For an agent, access control has to happen before the model reads anything, not after. That makes permission a property of Silver and Gold, carried on every record, not a filter bolted onto the serving layer.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Freshness that nobody can see</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Incremental pipelines usually process only what changed since the last run. A common version aggregates just the changed rows and merges the result into Gold. When one late transaction arrives for a customer’s day, that merge overwrites the day’s total with the single late row, and the agent reports the wrong spend with full confidence. The fix is to find the affected keys and recompute their full totals:</p>
+
+
+
+<pre class="wp-block-code"><code>WITH changed AS (
+    SELECT DISTINCT customer_id, CAST(event_ts AS DATE) AS spend_date
+    FROM silver.card_transactions
+    WHERE updated_at &gt;= :watermark
+)
+SELECT s.customer_id, CAST(s.event_ts AS DATE) AS spend_date,
+       SUM(s.amount) AS total_amount, MAX(s.updated_at) AS as_of
+FROM silver.card_transactions s
+JOIN changed c
+  ON s.customer_id = c.customer_id
+ AND CAST(s.event_ts AS DATE) = c.spend_date
+GROUP BY 1, 2</code></pre>
+
+
+
+<p class="wp-block-paragraph">Note the <code>as_of</code> column. Every Gold record an agent reads should carry the time its data was last current, so the agent can say &#8220;as of yesterday&#8221; instead of implying &#8220;right now.&#8221;</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Meaning that changes while the type stays the same</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Adding a field is usually harmless, but reusing a status field with a new set of codes is not: The type stays the same, every structural check passes, and the meaning shifts underneath. A dashboard owner might notice a strange spike. An agent will simply start explaining the new codes using the old meanings. Data contracts need to cover meaning as well as shape. Records that break them belong in quarantine until someone updates the contract.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Deletion that never reaches the index</strong></h3>
+
+
+
+<p class="wp-block-paragraph">A customer exercises their right to be deleted. The row disappears from the Silver table, while their support transcripts are still sitting in a vector index as embeddings, in a cache, and in the feature store an agent queries. “Immutable” layers and time travel in table formats make this harder, because deleting a visible row does not remove its history. Any platform that serves agents needs a deletion workflow that reaches every derived copy, including embeddings.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Measuring jobs instead of context</strong></h3>
+
+
+
+<p class="wp-block-paragraph">A platform with 99.9% job success can still feed agents stale or wrong context, because a job can succeed while loading zero rows or a set of duplicates. Measure the things the agent depends on: the share of context products meeting their freshness targets, reconciliation pass rates against source control totals, quarantine rates by source, the share of served records that carry provenance and permission metadata, and the time from a data incident to the moment agents stop using the bad data. On financial platforms, boring control totals (counts, money totals by currency, distinct keys) caught problems that sophisticated anomaly models missed. They will catch problems in agent context too.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>When agents write back</strong></h2>
+
+
+
+<p class="wp-block-paragraph">So far, the agent only reads. The newer and riskier pattern is agents that act: updating records, closing tickets, repairing broken pipelines. Here the trust boundaries run in reverse. Whatever an agent writes is a claim, not a fact, so it should enter the platform the way any untrusted source does: as evidence, checked before it can become Silver truth.</p>
+
+
+
+<p class="wp-block-paragraph">I tested what happens when that check is weak. In PipeMend, a benchmark of 64 deliberately broken data pipelines, I asked AI coding agents to repair each one. The uncomfortable result was that the usual monitors (passing tests, matching row counts, valid schemas) approved repairs that silently changed the data. The job went green even though the numbers were wrong.</p>
+
+
+
+<p class="wp-block-paragraph">The fix requires the same discipline as everywhere else in this piece: verify against evidence, not against the job’s own exit code. In two open-source tools I built from that work, pipeverify compares a table before and after a change, and against the raw source, then returns pass, review, or block. DataRanger lets an agent apply only the fixes it can prove against the source system’s control totals, keeps wrong fixes under a rate you choose, and hands everything else to a person with the evidence attached. The principle matters more than the tools: An agent that writes should earn the right to change Silver the same way a source system does.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>A checklist before your next agent goes live</strong></h2>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Carry the evidence.</strong> Every record that reaches an agent should say where it came from, when it was last true, and whether it was verified or inferred.</li>
+
+
+
+<li><strong>Scope before you search.</strong> Apply the requester’s permissions before retrieval, not after ranking. Treat permission as data on every record.</li>
+
+
+
+<li><strong>Make Silver store beliefs.</strong> Record conflicts and corrections as versions instead of silently picking a winner. Quarantine bad records with reasons instead of dropping them.</li>
+
+
+
+<li><strong>Give every context product an owner and a freshness target.</strong> Expose the as-of time to the agent so it can say it.</li>
+
+
+
+<li><strong>Delete everywhere.</strong> Make sure a deletion reaches embeddings, caches, and feature stores, not just tables.</li>
+
+
+
+<li><strong>Measure context, not jobs.</strong> Track freshness, reconciliation, and metadata coverage, and how quickly agents stop using data you know is bad.</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading"><strong>The old discipline, for a new consumer</strong></h2>
+
+
+
+<p class="wp-block-paragraph">It is tempting to treat agents as a reason to reinvent the data stack. Most of what they need is the discipline good data teams already practiced and too often skipped: evidence you can replay, beliefs you can explain, products with owners, and access rules applied before anyone reads the data. What has changed is the cost of skipping it. A human reading a dashboard is a safety net that an agent does not have.</p>
+
+
+
+<p class="wp-block-paragraph">The question every layer of a platform should be able to answer is the one auditors used to ask about a balance: Why should I trust this? Bronze answers, &#8220;Here is what we received.&#8221; Silver answers, &#8220;Here is what we believe, and on what evidence.&#8221; Gold answers, &#8220;Here is what this consumer should use, right now, and how fresh it is.&#8221; An agent built on those answers can be wrong in ways you can find and fix, while an agent built on three folders will be wrong in ways nobody notices until a customer does.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>This Week in AI: Expanding AI’s Reach</title>
 		<link>https://www.oreilly.com/radar/this-week-in-ai-expanding-ais-reach/</link>
 				<comments>https://www.oreilly.com/radar/this-week-in-ai-expanding-ais-reach/#respond</comments>
@@ -253,7 +565,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b43ed2e&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b43ed2e" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbcf771&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbcf771" class="aligncenter size-large wp-lightbox-container"><img decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -504,7 +816,7 @@
 
 
 
-<iframe width="800" height="450" src="https://www.youtube.com/embed/p7615tsYXD4?si=c3Nc4zg-osHk18I1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/p7615tsYXD4?si=c3Nc4zg-osHk18I1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 
@@ -785,7 +1097,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44b911&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44b911" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdacf7&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdacf7" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -858,7 +1170,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44c56e&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44c56e" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdb821&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdb821" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -879,7 +1191,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44cd84&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44cd84" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdbe3e&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdbe3e" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -926,7 +1238,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44d782&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44d782" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdc663&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdc663" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -993,7 +1305,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44e2d3&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44e2d3" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdcff3&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdcff3" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1085,7 +1397,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44ed46&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44ed46" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdd9b0&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdd9b0" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1106,7 +1418,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44f51b&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44f51b" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbde009&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbde009" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1149,7 +1461,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b44fef5&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b44fef5" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbde7b5&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbde7b5" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1294,7 +1606,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b45104d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b45104d" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdf6dd&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdf6dd" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1346,7 +1658,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b451b4f&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b451b4f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbdfdff&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbdfdff" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1397,7 +1709,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b452608&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b452608" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbe0647&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbe0647" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1436,7 +1748,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b452fb1&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b452fb1" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbe0d51&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbe0d51" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2399,7 +2711,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b4663a5&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b4663a5" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edbf2115&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edbf2115" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2686,7 +2998,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b46af56&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b46af56" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edc02281&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edc02281" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2723,7 +3035,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b46b86d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b46b86d" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edc02aaa&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edc02aaa" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2861,7 +3173,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1339b46ebaf&quot;}" data-wp-interactive="core/image" data-wp-key="6b1339b46ebaf" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b169edc05c28&quot;}" data-wp-interactive="core/image" data-wp-key="6b169edc05c28" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2950,7 +3262,6 @@
 		<item>
 		<title>When One Task Becomes Another</title>
 		<link>https://www.oreilly.com/radar/when-one-task-becomes-another/</link>
-				<comments>https://www.oreilly.com/radar/when-one-task-becomes-another/#respond</comments>
 				<pubDate>Mon, 23 Nov 2026 11:49:21 +0000</pubDate>
 					<dc:creator><![CDATA[Wendi Soto]]></dc:creator>
 						<category><![CDATA[AI Agents]]></category>
@@ -3135,9 +3446,7 @@
 <li><a href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" target="_blank" rel="noopener">Anthropic — Investigating Incidents in Cybersecurity Evaluations</a></li>
 </ul>
 ]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/when-one-task-becomes-another/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+										</item>
 		<item>
 		<title>What Happened to Silicon Valley?</title>
 		<link>https://www.oreilly.com/radar/what-happened-to-silicon-valley/</link>
@@ -3498,113 +3807,15 @@
 <p class="wp-block-paragraph">Thank you very much.</p>
 ]]></content:encoded>
 										</item>
-		<item>
-		<title>This Week in AI: AI’s Next Reality Check</title>
-		<link>https://www.oreilly.com/radar/this-week-in-ai-ais-next-reality-check/</link>
-				<pubDate>Fri, 20 Nov 2026 16:55:12 +0000</pubDate>
-					<dc:creator><![CDATA[Christina Stathopoulos and Michelle Smith]]></dc:creator>
-						<category><![CDATA[AI Agents]]></category>
-		<category><![CDATA[AI Governance]]></category>
-		<category><![CDATA[This Week in AI]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20276</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1.png" 
-				medium="image" 
-				type="image/png" 
-				width="1600" 
-				height="840" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/08/USE_THIS_thisweek-ai-radar-1600x840-1-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[AI companies push further into everyday work, businesses restrict autonomous agents, and researchers tackle model reliability.]]></custom:subtitle>
-		
-				<description><![CDATA[AI’s growing role in business is exposing challenges that new models alone can’t solve. On the latest episode of This Week in AI, we examined restrictions on autonomous agents, NVIDIA’s leadership crisis, and research into making AI systems more reliable. Agentic commerce is running into resistance Anthropic is turning Claude into a broader workplace platform. [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">AI’s growing role in business is exposing challenges that new models alone can’t solve. On the latest episode of <em>This Week in AI</em>, we examined restrictions on autonomous agents, NVIDIA’s leadership crisis, and research into making AI systems more reliable.</p>
-
-
-
-<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/PzDsii6FWGQ?si=zOEzJzztfzxevdWi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-
-<h2 class="wp-block-heading"><strong>Agentic commerce is running into resistance</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Anthropic is turning Claude into a broader workplace platform. Alongside its upgraded <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Fable 5.2 and Mythos 5.2</a> models, the company introduced <a href="https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/" target="_blank" rel="noopener">Claude Meetings</a> and <a href="https://claude.com/resources/articles/sheets-whiteboards-data" target="_blank" rel="noopener">Claude Sheets, Whiteboards, and Data</a>. Anthropic also expanded its enterprise offerings with <a href="https://claude.com/resources/articles/self-hosted-claude-managed-agents" target="_blank" rel="noopener">self-hosted agent infrastructure</a>. Companies can connect agents to internal systems while keeping credentials and session histories on their own infrastructure, even though the models still run through an external provider.</p>
-
-
-
-<p class="wp-block-paragraph">OpenAI is bringing more of the shopping process into ChatGPT. Its new <a href="https://openai.com/index/introducing-businesses-chatgpt/" target="_blank" rel="noopener">business profiles</a> let companies manage how customers discover them, while business agents can answer questions and recommend products. The company also introduced <a href="https://openai.com/index/introducing-chatgpt-wallet/" target="_blank" rel="noopener">ChatGPT Wallet</a>, which allows agents to make purchases without accessing customers’ actual payment card details. Users still need to review and approve these transactions before payment. Bringing business discovery and payments into ChatGPT puts OpenAI in more direct competition with search engines and online marketplaces.</p>
-
-
-
-<p class="wp-block-paragraph">Airlines, banks, and retailers, however, are already restricting outside agents. <a href="https://www.wsj.com/tech/ai/united-airlines-is-banning-ai-bots-from-booking-flights-5b514b38" target="_blank" rel="noopener">United Airlines</a> is blocking unauthorized agents from booking flights, while <a href="https://finance.yahoo.com/technology/ai/articles/banks-ban-ai-accounts-over-065000689.html" target="_blank" rel="noopener">financial institutions</a> and <a href="https://tech.yahoo.com/ai/articles/not-fast-bot-companies-banning-050650961.html" target="_blank" rel="noopener">retailers, including Amazon and eBay</a>, have imposed their own limits. Their concerns include privacy, security, and unintended purchases. An agent may be technically capable of completing a transaction but prohibited from accessing the service. Developers will need to account for those limits, while businesses that allow such transactions must establish who bears responsibility when an agent makes an unintended purchase.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>NVIDIA faces a test of leadership and governance</strong></h2>
-
-
-
-<p class="wp-block-paragraph">NVIDIA founder <a href="https://www.reuters.com/business/retail-consumer/nvidia-ceo-jensen-huang-step-down-big-blow-ai-boom-2026-11-12/" target="_blank" rel="noopener">Jensen Huang resigned as CEO</a> following reports of personal relationships that prompted an investigation into potential national security concerns. US authorities have been investigating whether a Chinese businesswoman involved in the controversy had intelligence ties to Beijing. Those allegations remain unproven. NVIDIA’s board launched its own investigation, and longtime CFO Colette Kress has stepped in as interim CEO while the company searches for a permanent successor.</p>
-
-
-
-<p class="wp-block-paragraph">NVIDIA’s influence over the AI chip market makes its leadership transition especially consequential for customers and investors. Huang led the company for 33 years and helped establish its dominant position in AI infrastructure. Now Kress and the board must maintain customer confidence while navigating the investigation. We also discussed NVIDIA’s investments in other AI companies and the circular financing arrangements that have raised concerns about how the industry measures growth. Any changes to those investments could affect companies that depend on NVIDIA for both computing infrastructure and capital.</p>
-
-
-
-<p class="wp-block-paragraph">NVIDIA’s leadership transition also raises questions about succession at founder-led technology companies. After three decades with Huang at the helm, the board must show it can provide independent oversight and maintain the company’s direction through a period of uncertainty. How NVIDIA manages that transition could offer lessons for other AI companies whose identities remain closely tied to their founders.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Researchers are probing why AI systems fail</strong></h2>
-
-
-
-<p class="wp-block-paragraph"><a href="https://arxiv.org/abs/2611.14320" target="_blank" rel="noopener">New research</a> found that giving AI agents memory of previous tasks can make them perform worse than without memory when they learn the wrong lesson or apply past experiences out of context. The proposed <a href="https://emergent.sh/news/wikitrace-lifts-llm-agent-memory-90-2" target="_blank" rel="noopener">WikiTrace system</a> links memories to their original tasks and evidence, allowing agents to check what they’ve learned before acting.</p>
-
-
-
-<p class="wp-block-paragraph">Other researchers are investigating how to <a href="https://arxiv.org/abs/2611.15735" target="_blank" rel="noopener">detect uncertainty in language models</a> through internal signals, hidden states, token probabilities, and whether the model gives conflicting answers to the same question. This matters because AI can sound confident even when it is wrong. If we can spot when a model is unsure, we could prompt it to check its answer or acknowledge its uncertainty, helping people avoid relying on incorrect information when making decisions. Meanwhile, MIT researchers explored <a href="https://rikiyat.github.io/blog/weight-space-programming/" target="_blank" rel="noopener">weight-space programming</a>, using language models to inspect and edit other neural networks’ weights. In early experiments, the approach corrected a simulated driving problem and improved another model’s math performance.</p>
-
-
-
-<p class="wp-block-paragraph">Benchmark scores alone don’t explain why agents misuse memories, sound confident even when they are wrong, or fail at specific tasks. Research into these problems could give developers better ways to diagnose and correct mistakes as AI systems take on more responsibility.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>What’s next</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Next week, we’ll follow up on NVIDIA’s leadership transition and <a href="https://www.anthropic.com/news/roadshow-launch" target="_blank" rel="noopener">Anthropic’s anticipated IPO</a>, along with other developments across the AI industry.</p>
-
-
-
-<p class="wp-block-paragraph">We’ll be back on Monday, November 23, for another episode covering the latest developments in AI research and applications. You can catch previous episodes on <a href="https://www.youtube.com/watch?v=g4cfjz5AKxY&amp;list=PL055Epbe6d5bJEhT7_ZzOeJZ6gPyUzYpS" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/033kJS2BG1teGunxmtsU1r" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/this-week-in-ai/id1896798047" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
-]]></content:encoded>
-										</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 112/112 objects using Memcached
+Object Caching 116/116 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-04 22:07:48 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-07 11:56:12 by W3 Total Cache
 -->
