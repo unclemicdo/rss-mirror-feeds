@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Tue, 08 Dec 2026 16:54:39 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 11:53:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,348 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>What Doctors Can Teach Engineers About Shipping a Product Without Perfect Knowledge of Its Behavior</title>
+		<link>https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/</link>
+				<comments>https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/#respond</comments>
+				<pubDate>Wed, 09 Dec 2026 11:44:13 +0000</pubDate>
+					<dc:creator><![CDATA[Shahid N. Shah and Andy Oram]]></dc:creator>
+						<category><![CDATA[QA / Testing]]></category>
+		<category><![CDATA[Site Reliability Engineer (SRE)]]></category>
+		<category><![CDATA[Software Development]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20447</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/What-doctors-can-teach-engineers.png" 
+				medium="image" 
+				type="image/png" 
+				width="1755" 
+				height="896" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/What-doctors-can-teach-engineers-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+		
+				<description><![CDATA[Software problems that bring down millions of cloud instances, or thousands of airplanes, remind us that computer failures today are rampant, hard to anticipate, and highly consequential. In the era of AI-generated code, software developers as well as clients need new ways to establish confidence in the reliability of the product. Engineers have spent years [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Software problems that bring down millions of cloud instances, or thousands of airplanes, remind us that computer failures today are rampant, hard to anticipate, and highly consequential. In the era of AI-generated code, software developers as well as clients need new ways to establish confidence in the reliability of the product.</p>
+
+
+
+<p class="wp-block-paragraph">Engineers have spent years telling clinicians to think more like engineers. We should try listening in the other direction. Doctors and nurses routinely have to act before they can explain everything they see. They have developed ways to make that uncertainty manageable, including ways to discover that their first explanation was wrong. Developers building products through the use of AI need those habits. We’ll use the field of medicine in this article as inspiration and metaphor to describe how healthcare professionals’ habits can be translated to the computer field.</p>
+
+
+
+<p class="wp-block-paragraph">Shahid recently spoke to a room of doctors, nurses, and senior hospital executives about this reversal of influence. At engineering events, including IEEE meetings and AI conferences, he has been hearing questions that sound increasingly clinical: How can we tell whether this is working? What other factors could explain the behavior we’re seeing? When should we stop exploring and act on one of our hypotheses?</p>
+
+
+
+<p class="wp-block-paragraph">Our <a href="https://www.oreilly.com/radar/when-ai-can-code-what-is-left-for-programmers-to-do/" target="_blank" rel="noopener">previous article</a> on Radar argued that developers should spend less time cleaning up AI-generated code and more time building the specifications, schemas, and checks that constrain it. That still leaves a question after the software passes its checks: What evidence would justify letting people depend on it? Medicine offers some useful answers.</p>
+
+
+
+<p class="wp-block-paragraph">Consider a hypothetical patient messaging program that answers routine medication questions and routes the more complex ones to a nurse. A small team builds much of it with an AI coding assistant. It passes the tests. The hospital then asks reasonable questions about accuracy: Do patients get appropriate answers, and do messages needing clinical attention reach someone in time? The team’s natural response is to shrug and just show its test results again, but this is not an adequate response.</p>
+
+
+
+<p class="wp-block-paragraph">The hospital is asking about a different level of success. The clinicians and managers understand that the application can produce a correct-looking response that is misunderstood by the patient. It can route a message correctly into a queue that nobody has time to clear. Every component can satisfy its requirements while the service fails the patients and healthcare system.</p>
+
+
+
+<p class="wp-block-paragraph">To match your own field of work, you can substitute a claims processor, a customer support agent, or a tool that approves supplier invoices for our messaging example. In each case, the failure that’s important to anticipate may happen outside the outcomes that the developers tested.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Keep a second explanation alive</strong></h2>
+
+
+
+<p class="wp-block-paragraph">An AI assistant can offer a plausible explanation for an incident almost immediately. It can also write a patch for that explanation. The ease of getting both tempts a development team to skip the work between them.</p>
+
+
+
+<p class="wp-block-paragraph">Clinicians call one version of this mistake <em>premature closure</em>: settling on a diagnosis before reasonable alternatives have been excluded. In a review of 100 diagnostic errors in internal medicine, Graber and colleagues <a href="https://pubmed.ncbi.nlm.nih.gov/16009864/" target="_blank" rel="noopener">identified premature closure as the most common cause of medical failures</a> they categorized as “cognitive” (as opposed to system-related). Because the study examined selected error cases, not a representative sample of all care, it just tells us about a failure mode, not how often doctors get things wrong.</p>
+
+
+
+<p class="wp-block-paragraph">Suppose our messaging feature fails to get a patient’s question to a nurse who should act on it. There are many potential reasons: A model update may have changed the routing decision, the patient’s phrasing may have confused it, or the application may have routed the message correctly and the nurse’s queue was full. Rewriting the prompt fixes, at most, a subset of those problems.</p>
+
+
+
+<p class="wp-block-paragraph">Whatever your first diagnosis is, before accepting it write down another plausible explanation and the observation that would establish which explanation is correct. Ask an AI assistant for alternatives if that helps, but inspect the records yourself. Keep the evidence that you used to rule out an explanation; the next person investigating the problem should not have to start over.</p>
+
+
+
+<p class="wp-block-paragraph">This doesn’t mean holding a seminar while users suffer. Restore service first if you can. The goal of this exercise in diagnosis is that when you claim to understand the failure, you can show why the competing explanation lost.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Do you understand what you’re shipping?</strong></h2>
+
+
+
+<p class="wp-block-paragraph">We feel the need to justify why this extra insertion into the team’s development cycle matters now. When AI <a href="https://www.cio.com/article/4183045/github-copilot-is-generating-more-code-than-your-team-can-review-why-senior-engineers-are-now-the-bottleneck.html" target="_blank" rel="noopener">generates more code than a team can read</a>, an ever-widening gap appears between what the team ships and what it understands.</p>
+
+
+
+<p class="wp-block-paragraph">We’re not just talking here about the increased pressure on code reviewers, which has been <a href="https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/" target="_blank" rel="noopener">heavily reported and researched</a>. We’re talking about a corollary that’s more subtle and disturbing: Code is being shipped without thorough review and may in fact be impenetrable to the humans reviewing it.</p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;We know of one piece of research about developer comprehension of AI-generated code. Anthropic’s <a href="https://arxiv.org/html/2601.20245v1" target="_blank" rel="noopener">study of 52 mostly junior engineers</a> learning an unfamiliar Python library found poorer subsequent quiz performance among those given AI assistance, with the largest gap found on debugging questions.</p>
+
+
+
+<p class="wp-block-paragraph">We have to evaluate Anthropic’s finding carefully. A short learning exercise does not establish what happens to experienced teams running deployed systems. Moreover, Anthropic also sells coding assistants. The study gives us a reason to investigate new methods of promoting reliability, not permission to declare the case closed.</p>
+
+
+
+<p class="wp-block-paragraph">An article relevant to our discussion, “<a href="https://www.oreilly.com/radar/trusting-an-agent-beyond-your-expertise/">Trusting an Agent Beyond Your Expertise</a>” by Markus Eisele, was recently published on Radar. He lays out some criteria you might find useful in deciding when to check code yourself and when to let testing verify it.</p>
+
+
+
+<p class="wp-block-paragraph">As O’Reilly’s VP of content strategy, Mike Loukides, says, “Software development is changing, and it’s going to have to learn from other disciplines in which there are a lot of unknowns.”</p>
+
+
+
+<p class="wp-block-paragraph">Programming, along with many other knowledge-worker fields, might be entering a new era where humans who can review AI output are actually not up to the task. Many observers claim that entry-level knowledge workers in many industries are being replaced by AI, which <a href="https://www.emerald.com/xjm/article/23/2/174/1389190/The-apprenticeship-void-AI-augmentation-and-entry" target="_blank" rel="noopener">disrupts the pipeline that creates high-level contributors</a>, particularly in <a href="https://utterskills.com/blog/stanford-ai-index-coding-no-longer-the-differentiator" target="_blank" rel="noopener">programming</a>. But how can you become a high-level contributor without starting at the entry point to the pipeline? It’s like asking a violinist to play Paganini before they’ve learned their arpeggios.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Put the evidence beside the promise</strong></h2>
+
+
+
+<p class="wp-block-paragraph">One vendor might call a feature “accurate” after testing a few hundred examples it selected itself. Another vendor could use the same word after observing real users for a year. A buyer has to dig into claims to determine how well a particular claim is backed by evidence.</p>
+
+
+
+<p class="wp-block-paragraph">Medicine has methods for making the strength of evidence explicit. <a href="https://www.gradeworkinggroup.org/" target="_blank" rel="noopener">GRADE</a>, for example, distinguishes <em>high</em>, <em>moderate</em>, <em>low</em>, and <em>very low</em> levels of certainty of evidence. We don’t propose importing its clinical methodology into software release meetings, but we want software teams to borrow from that practice the discipline of saying how they can establish confidence in their work.</p>
+
+
+
+<p class="wp-block-paragraph">Start with one page listing the consequential claims about a feature. Beside each claim, write one of the following labels to show the degree of effort the team has invested in establishing the feature’s reliability. These labels don’t come from GRADE but are inspired by it and reflect how software engineers tend to work:</p>
+
+
+
+<ul class="wp-block-list">
+<li><em>Tested</em>
+<ul class="wp-block-list">
+<li>The feature was shown to be reliable under specified test conditions.<br></li>
+</ul>
+</li>
+
+
+
+<li><em>Observed</em>
+<ul class="wp-block-list">
+<li>The feature worked during a stated period of actual use.<br></li>
+</ul>
+</li>
+
+
+
+<li><em>Assumed</em>
+<ul class="wp-block-list">
+<li>The team has not checked the feature.</li>
+</ul>
+</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">For an important feature, a claim might need both testing and observation; the labels describe where support for your claim comes from, not a ladder on which production evidence automatically outranks a good experiment.</p>
+
+
+
+<p class="wp-block-paragraph">Along with a label, give the claim a context: Which users? Which version? What sample of use cases? What counted as failure? A bare claim of “accurate” is too vague to assess. More usefully, one might say, “In the six weeks from November 1 through December 13, a clinical reviewer found the following errors in this sample of medication replies.” That statement is something a buyer can examine. The rate alone is insufficient: A wrong clinic opening hour and a wrong medication instruction should not disappear into the same average.</p>
+
+
+
+<p class="wp-block-paragraph">For our hypothetical messaging program, the pilot budget could include a nurse reviewing a sample of answers each week, with explicit criteria for correct, incorrect, and unsafe responses. Fifty answers a week would produce 300 reviewed answers after six weeks. Those are illustrative quantities, not a safety standard. A small sample cannot establish the absence of rare serious failures, and clinical reviewers must determine what scrutiny the intended use requires.</p>
+
+
+
+<p class="wp-block-paragraph">The useful result is a narrower, defensible claim along with a list of what remains unknown. If the product changes underneath the evidence, record that too. Last month’s observations of one model version don’t automatically validate this month’s version.</p>
+
+
+
+<p class="wp-block-paragraph">Such feature assessments will make sales conversations less comfortable. That is part of its value. It lets the buyer see which assurances it is being asked to finance.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Watch the people who disappear</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Software teams already know how to release to a small share of users. Google’s Site Reliability Workbook describes <a href="https://sre.google/workbook/canarying-releases/" target="_blank" rel="noopener">canarying</a> as a limited deployment that is evaluated before wider rollout. It also explains why preproduction tests won’t uncover every defect.</p>
+
+
+
+<p class="wp-block-paragraph">Again using the medical comparison as inspiration, a search for reliability pushes us to distinguish between different levels of failure and what kind of accuracy an evaluation is measuring. A service can have excellent uptime and still give people bad advice.</p>
+
+
+
+<p class="wp-block-paragraph">For our messaging feature, one useful measure is whether messages that require a nurse reach one within the promised time. The team must agree on how it will identify those messages; measuring only the ones the model chose to escalate would hide the routing failures that the clinicians care about.</p>
+
+
+
+<p class="wp-block-paragraph">Before exposing a feature, the hospital and vendor should specify the initial client population, what reviewers will examine, who can stop the rollout, and the conditions that require stopping deployment. For example, in a messaging app, an unsafe medication recommendation found by a reviewer might pause expansion and trigger clinical review. The actual conditions need clinical ownership. A pilot is no substitute for the validation and safeguards required for high-risk use.</p>
+
+
+
+<p class="wp-block-paragraph">Pay particular attention to users who stop replying. In our hypothetical example, a patient often receives an answer and disappears from the conversation. The dashboard may count that as a resolved question. That would be proper if the patient actually understood the answer and found it satisfactory, but they might also have given up, called someone else, or sought emergency care. Silence doesn’t tell you which.</p>
+
+
+
+<p class="wp-block-paragraph">So build a way to investigate that uncertainty before declaring success. In a hospital, that may mean an authorized clinical reviewer checking a defined sample against subsequent care records under the hospital’s privacy rules. In customer support, it may mean sampling abandoned conversations rather than surveying only people who reached the end. Your test strategy should identify who does the work and what access they need. Don’t collect information merely because it might be interesting.</p>
+
+
+
+<p class="wp-block-paragraph">The first cohort on which you test a product may also be unusually easy to serve. Staff may have selected cooperative users, watched closely, or quietly corrected mistakes. Wider deployment removes some of that support. Keep track of those interventions during the pilot. Otherwise, you may be measuring the success of the pilot team’s attention and crediting the software.</p>
+
+
+
+<p class="wp-block-paragraph">Medicine doesn’t stop watching a drug at approval. The FDA explicitly notes that <a href="https://www.fda.gov/patients/drug-development-process/step-5-fda-post-market-drug-safety-monitoring" target="_blank" rel="noopener">complete safety information is unavailable at that point</a> and that the picture develops during use. Software teams have even less reason to treat launch as the end of evidence collection when their dependencies can change next week.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Test the full cost of a fallback</strong></h2>
+
+
+
+<p class="wp-block-paragraph">During an outage, Google’s SRE guidance prioritizes <a href="https://sre.google/sre-book/effective-troubleshooting/" target="_blank" rel="noopener">restoring service</a> over immediately finding the cause. Clinicians will recognize the ordering. You have to make the situation safer while you work out what happened.</p>
+
+
+
+<p class="wp-block-paragraph">Suppose a model update causes a hospital’s summaries to omit medication changes. Responsible error handling requires you to restore the previous working version, or disable the affected function, before continuing the investigation. Then assign the investigation to a separate process or person. A rollback can end the immediate incident without explaining it. Unless someone owns the follow-up investigation, the same defect can arrive at the next hospital.</p>
+
+
+
+<p class="wp-block-paragraph">But a reversal has an operational cost that a deployment script won’t show. If switching off the messaging feature routes every message to a nurse, can the nurses handle the volume? For how long? Who handles the backlog? A switch that moves the failure from software into an overwhelmed department hasn’t made the service safe.</p>
+
+
+
+<p class="wp-block-paragraph">Therefore, test the fallback as part of the pilot. Include the people who will actually operate it, on the staffing available when failure is likely to matter. A weekday demonstration with the whole project team present says little about a Saturday night. If the fallback depends on a vendor restoring an old model, verify that the version will remain available. A rollback button cannot restore something the supplier no longer serves.</p>
+
+
+
+<p class="wp-block-paragraph">Some effects cannot be reversed at all. Rolling back code doesn’t retract an answer a patient has already acted on, undo a payment, or repair a disclosure. Those actions need limits and review before execution, plus a plan for handling affected users afterward.</p>
+
+
+
+<p class="wp-block-paragraph">Put the ongoing work in the price of product development. Take into account that someone must review outcomes, someone must be reachable after failure, and someone must recheck behavior after a consequential update. Specify the vendor’s work and the customer’s work separately. If the proposal counts the labor saved by automation but leaves its supervision to unnamed staff, ask for another proposal.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Each incident should change the system</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Medicine offers lessons to engineers partly because it has made serious mistakes. As the Agency for Healthcare Research and Quality (AHRQ) <a href="https://psnet.ahrq.gov/primer/systems-approach" target="_blank" rel="noopener">explains</a>, predictable human errors can turn into patient harm thanks to their context of working conditions and system design.</p>
+
+
+
+<p class="wp-block-paragraph">An incident review that ends with “The engineer trusted the AI” tells us almost nothing. What made that trust seem reasonable? What was the engineer expected to inspect? Which check was supposed to catch the defect? Could a model change reach production without notice? Was an escalation queue visible to anyone responsible for clearing it?</p>
+
+
+
+<p class="wp-block-paragraph">If a person didn’t read the generated code (and nowadays it might not be feasible to read every line) record the evidence that substituted for reading it. The answer may be perfectly sensible: a constrained specification, independent tests, and a limited rollout. Then investigate how those protections failed. Requiring someone to read everything next time is a poor corrective action if the volume of AI-generated code has already made that overwhelming.</p>
+
+
+
+<p class="wp-block-paragraph">Many possible mitigations for AI errors are available:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Choose a change that can be verified</li>
+
+
+
+<li>Add the missed scenario to an independent test set</li>
+
+
+
+<li>Prevent an unreviewed model version from reaching the deployment</li>
+
+
+
+<li>Alert a human about overdue escalations</li>
+
+
+
+<li>Assign an owner and a way to establish that the change works</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The review is unfinished until the change chosen by the reviewers is implemented.</p>
+
+
+
+<p class="wp-block-paragraph">Buyers should ask for evidence of this incident response strategy, not merely a vendor’s assurance that it conducts postmortems. Request appropriately redacted examples showing what process an incident changed and how the change was checked. The details of another customer’s incident may be confidential, but the vendor can still demonstrate how it learns from incidents.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Start with one service</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Experienced reliability engineers will recognize much of the advice in this article. Good troubleshooting already compares hypotheses. Canary releases, incident response, and blameless reviews are established engineering practices. We aren’t claiming that clinicians invented them for software. The useful concept to borrow from medicine is a persistent concern with the person receiving the intervention, the limits of the evidence, and the obligations that continue after the initial decision.</p>
+
+
+
+<p class="wp-block-paragraph">Nor does incomplete understanding excuse sloppy engineering. Software can be copied, instrumented, and tested in ways a human body cannot. Use those advantages. An AI reviewer can be useful too. Its approval still needs to be evaluated against evidence outside its own explanation. More generated tests help only insofar as they catch failures that matter.</p>
+
+
+
+<p class="wp-block-paragraph">Next week, choose one AI-assisted service your team builds or buys. Bring its builder, its operator, and someone who understands the consequences for its users into a short meeting. In healthcare, let the clinical reviewer ask the first questions. Some possible changes to make include:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Write down what previously unconsidered cause could explain the most recent surprise</li>
+
+
+
+<li>Document which claims are tested or observed and which remain assumptions&nbsp;</li>
+
+
+
+<li>Identify the users missing from the success measures&nbsp;</li>
+
+
+
+<li>Ask who can stop the service and demonstrate what happens to the client’s work when it stops&nbsp;</li>
+
+
+
+<li>Look at one recent incident and the change that followed it</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Keep the answers on one page. Every unknown should have an owner and a date for the next decision. Some answers will require work that isn’t in the budget. Put it there before expanding the deployment.</p>
+
+
+
+<p class="wp-block-paragraph">We don’t have a controlled study showing that this combination of practices makes AI-assisted development safer. These are recommendations drawn from clinical reasoning, reliability engineering, and Shahid’s work across both fields. Try them on a bounded service and inspect what they reveal. If the exercise produces only another document and no change in what you measure, permit, or pay for, it hasn’t earned its time.</p>
+
+
+
+<p class="wp-block-paragraph">The next useful hire or guest in an engineering review may be a nurse or other system user who asks where the unanswered messages go. Give that question the same attention you give the code.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>Theorems, Proofs, and Primes</title>
 		<link>https://www.oreilly.com/radar/theorems-proofs-and-primes/</link>
 				<comments>https://www.oreilly.com/radar/theorems-proofs-and-primes/#respond</comments>
@@ -322,7 +664,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662c10b6&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662c10b6" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="(max-width: 1344px) 100vw, 1344px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233d2c4a&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233d2c4a" class="aligncenter size-full wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="(max-width: 1344px) 100vw, 1344px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -802,7 +1144,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662c73e6&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662c73e6" class="aligncenter size-large wp-lightbox-container"><img decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233d87a8&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233d87a8" class="aligncenter size-large wp-lightbox-container"><img decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1334,7 +1676,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d26aa&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d26aa" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e3552&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e3552" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1407,7 +1749,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d3288&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d3288" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e443a&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e443a" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1428,7 +1770,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d39a7&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d39a7" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e4c06&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e4c06" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1475,7 +1817,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d42f5&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d42f5" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e5570&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e5570" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1542,7 +1884,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d4ce1&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d4ce1" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e5f51&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e5f51" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1634,7 +1976,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d5774&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d5774" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e69b0&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e69b0" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1655,7 +1997,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d5ea6&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d5ea6" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e73fc&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e73fc" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1698,7 +2040,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d670d&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d670d" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e7c1c&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e7c1c" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1843,7 +2185,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d775c&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d775c" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e8b64&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e8b64" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1895,7 +2237,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d8047&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d8047" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e9389&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e9389" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1946,7 +2288,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d89da&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d89da" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233e9d59&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233e9d59" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1985,7 +2327,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662d9292&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662d9292" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b194233ea537&quot;}" data-wp-interactive="core/image" data-wp-key="6b194233ea537" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2948,7 +3290,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662e9c6b&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662e9c6b" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19423406905&quot;}" data-wp-interactive="core/image" data-wp-key="6b19423406905" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3235,7 +3577,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662edb00&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662edb00" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1942340a5ce&quot;}" data-wp-interactive="core/image" data-wp-key="6b1942340a5ce" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="993" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png" alt="I just want to know if AI is faster" class="wp-image-20302" style="aspect-ratio:1.6124031007751938" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1600x993.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-300x186.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-767x476.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12-1536x953.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3272,7 +3614,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662ee39d&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662ee39d" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1942340ae4d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1942340ae4d" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="989" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png" alt="Spending efficiency (lower is better)" class="wp-image-20303" style="aspect-ratio:1.6207792207792209" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1600x989.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-767x474.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-300x185.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13-1536x950.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-13.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3326,182 +3668,15 @@ GROUP BY 1, 2</code></pre>
 							<wfw:commentRss>https://www.oreilly.com/radar/assessing-ai-impact-notes-for-your-cfo/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 							</item>
-		<item>
-		<title>Trusting an Agent Beyond Your Expertise</title>
-		<link>https://www.oreilly.com/radar/trusting-an-agent-beyond-your-expertise/</link>
-				<pubDate>Tue, 24 Nov 2026 16:53:28 +0000</pubDate>
-					<dc:creator><![CDATA[Markus Eisele]]></dc:creator>
-						<category><![CDATA[AI & ML]]></category>
-		<category><![CDATA[AI Agents]]></category>
-		<category><![CDATA[AI Governance]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20297</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Trusting-an-agent-beyond-your-expertise-image-created-with-ChatGPT.png" 
-				medium="image" 
-				type="image/png" 
-				width="1755" 
-				height="896" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/Trusting-an-agent-beyond-your-expertise-image-created-with-ChatGPT-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[Maintaining a Raspberry Pi made me think more about what it takes to check an agent’s changes, and how much authority I am comfortable giving it]]></custom:subtitle>
-		
-				<description><![CDATA[I have a Raspberry Pi on my home network running Pi-hole, a flight tracking setup, and a few services around them, with an external solid-state drive attached to it. When I first described the machine to my coding agent, I said there was nothing particularly complicated or compute intensive running on it, or so I [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">I have a Raspberry Pi on my home network running Pi-hole, a flight tracking setup, and a few services around them, with an external solid-state drive attached to it. When I first described the machine to my coding agent, I said there was nothing particularly complicated or compute intensive running on it, or so I thought. Every so often, the Pi would stop responding, and a reboot was the only way I could bring it back. Eventually it became annoying enough that I really wanted to find out what had happened. The logs I needed seemed to disappear with the restart, so I had a way to recover the machine and very little idea of how to investigate the failure.</p>
-
-
-
-<p class="wp-block-paragraph">My Linux knowledge covers the things I’ve needed for server-side Java development over the years, and I can find my way around a terminal or follow familiar procedures. System-wide container configuration, service dependencies, and the details of IPv4 and IPv6 take me well beyond that experience. I knew enough to recognize that changing some of those settings could cut off my access and leave me running up the stairs to wire my computer up to the Pi. My dad also depends on this machine for his flight radar app and enjoys watching planes go by, so I had to consider how a change would affect him too.</p>
-
-
-
-<p class="wp-block-paragraph">Before I could consider changing any of those settings, I needed help deciding where to look. Somebody had to turn “The Pi has stopped responding” into questions I could investigate, and I decided that asking the agent was a reasonable way to do that.</p>
-
-
-
-<p class="wp-block-paragraph">It went a little too well, to be honest. The agent configured persistent logging and regular health samples so there would be information to examine after a restart. We moved to Ethernet and disabled Wi-Fi, and it checked the services, storage, and connection to the router. It later repaired forwarding for local name queries and identified a problem in the order in which the Pi-hole container stopped and its external drive was unmounted.</p>
-
-
-
-<p class="wp-block-paragraph">The container needed the drive to stay mounted until the service had stopped, so the agent added an explicit dependency on the drive’s mount to put those events in the right order. After I later installed updates and rebooted, I asked it to check again, and it found log entries showing the service stopping, followed by a successful unmount of the drive.</p>
-
-
-
-<p class="wp-block-paragraph">I could follow those steps once the agent explained them to me: finding the missing dependency, expressing it in the service configuration, and choosing the log entries to examine all required knowledge I was getting from the agent. I trusted its assessment of that reboot, relying on it to judge changes it had made with the root access I had given it over SSH. That felt very weird and gave me reason to think more carefully about the advice to “trust, but verify.”</p>
-
-
-
-<h2 class="wp-block-heading">Checking a repair I needed help to make</h2>
-
-
-
-<p class="wp-block-paragraph">The agent also suggested the configuration backups and checks after changes, so I relied on it for the precautions as well as the repair. Judging whether I could recover from a failed change required some of the same Linux knowledge I just didn’t have.</p>
-
-
-
-<p class="wp-block-paragraph">In “<a href="https://www.oreilly.com/radar/code-review-after-code-gets-cheap/" target="_blank" rel="noopener">Code Review After Code Gets Cheap</a>,” I described starting with intended behavior, evidence, and the effects of a change elsewhere in the system. <a href="https://www.oreilly.com/radar/the-right-amount-of-spec-for-agentic-development/" target="_blank" rel="noopener">Adjusting enough of the specification to make correctness checkable</a> also depends on knowing what to expect. With my Pi challenges, I needed help establishing those expectations while deciding whether to accept the change, which left me wondering how likely this approach was to succeed and how much trust was justified.</p>
-
-
-
-<p class="wp-block-paragraph">I had given my agent the ability to act on the assessment I was asking it to make. With root access over SSH, it could change the operating system and services, including settings that determined whether I could reach the machine again. My willingness to let it proceed depended partly on what I thought a mistake would cost me. This was my Pi on my home network, with no services exposed directly to the internet, and I was prepared to spend time repairing it if necessary. I expected that to mean writing a fresh image onto an SD card and configuring the handful of things I had done a couple of times before.</p>
-
-
-
-<p class="wp-block-paragraph">The flight radar was the closest thing to a production dependency, and interrupting it would mean a couple of disappointed messages from my dad almost immediately. A Pi-hole change could also interrupt name resolution for devices on my home network. With upstream fallbacks configured in the router, this would probably mean my kids complaining about too many ads in their favorite apps. Thinking through those dependencies was part of deciding how much disruption I was prepared to accept, and another reason to ask for help understanding the machine.</p>
-
-
-
-<h2 class="wp-block-heading">Deciding how much to hand over</h2>
-
-
-
-<p class="wp-block-paragraph">The quadrant below brings together the two things I was trying to judge: how much I understood about the task and what a mistake could affect. Across the horizontal axis is my knowledge of a particular task: how well I can explain the expected behavior, recognize a plausible failure, and assess a check. Up the vertical axis are the consequences of a mistake, including who would be affected and what recovery would involve. I place the Pi toward the lower-left, based on what I understand about it and the disruption I am prepared to accept.</p>
-
-
-<div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b183662f129e&quot;}" data-wp-interactive="core/image" data-wp-key="6b183662f129e" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="1493" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png" alt="Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment." class="wp-image-20298" style="aspect-ratio:1.0707456978967496" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1600x1493.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-300x280.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-767x716.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11-1536x1433.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-11.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button><figcaption class="wp-element-caption"><em>Figure 1. Illustrative positions for particular tasks. The Pi’s position reflects my assessment of the consequences. New dependencies or better understanding can change that assessment.</em></figcaption></figure>
-</div>
-
-
-<p class="wp-block-paragraph">For the Pi, that suggests keeping each change small enough to follow and making sure I can recover before the next one. A developer learning an unfamiliar library in an isolated project with disposable data would be in the same quadrant, with room to try changes whose effects they can contain.</p>
-
-
-
-<p class="wp-block-paragraph">Moving to the right, imagine a local Java utility with familiar inputs and expected outputs. I can give the agent more freedom over the implementation because I know how to assess the result and expect a mistake to have limited effects. My attention can go to whether it does what I asked and what else it changed.</p>
-
-
-
-<p class="wp-block-paragraph">Moving upward changes what I need from the people and systems around me. A developer attempting their first migration of customer data needs somebody who understands the data and its recovery process to review the assumptions with them. The agent can help prepare the migration against a copy, with access controls keeping it away from the live database, while the developer discusses the changes with that experienced colleague.</p>
-
-
-
-<p class="wp-block-paragraph">An experienced maintainer changing customer-access rules would be toward the upper right. Knowing the service helps them anticipate failures and choose representative tests. The consequences for customers also call for review by another person and control over how the change reaches them.</p>
-
-
-
-<p class="wp-block-paragraph">I can be on the right for a familiar Java task and on the left for the Pi’s service configuration. When choosing somebody to review a change, consider their experience with that system and the task, including where they need help.</p>
-
-
-
-<h2 class="wp-block-heading">Learning enough for the next change</h2>
-
-
-
-<p class="wp-block-paragraph">Letting my agent operate as root on a Linux machine gave me another small “It can do that too?” moment, along with the discomfort of doing something I ask developers to avoid. I felt I had missed an opportunity to learn, which bothered me because I’ve always loved learning. I had let the agent do its thing and watched the results, so for further changes to my environment I want to use more of my own understanding and judgment.</p>
-
-
-
-<p class="wp-block-paragraph">In <a href="https://arxiv.org/abs/2601.20245" target="_blank" rel="noopener">a randomized experiment with 52 developers</a> learning the unfamiliar Python library Trio, half were given access to an AI assistant during the coding task. On a quiz taken immediately afterwards without AI, that group scored about four points lower, on average, on a 27-point scale. The result gives me another reason to think about how much I learn while an agent helps me complete an unfamiliar task.</p>
-
-
-
-<p class="wp-block-paragraph">For my next Pi change, I could break the problem down before asking for help, starting with the shutdown sequence. I could describe which events I expect to see and why, before asking the agent for an interpretation. Discussing that prediction with the agent or somebody familiar with the service manager would help me find the parts I need to understand better. I could then follow those parts through the configuration and the result, giving myself something to bring to the next investigation.</p>
-
-
-
-<p class="wp-block-paragraph">Taking those steps would require more effort than asking an agent to “fix things”; and the reward would be a better understanding of the system and, over time, more ability to judge the agent’s decisions and predictions. A team can make room for the same practice by giving a developer a small change, time to understand it, and a colleague to discuss it with. Existing acceptance tests can provide expectations the team has already agreed on, and the colleague can explain what they cover and identify a failure worth investigating. That support needs to be part of asking somebody to review the agent’s changes.</p>
-
-
-
-<h2 class="wp-block-heading">Trusting the next change</h2>
-
-
-
-<p class="wp-block-paragraph">I will probably ask for the same help next time, given that all the changes on my Pi had the intended result. The flight radar kept running, and my dad sent me no text messages complaining about it. That success could make me more comfortable letting the agent take over again, so making time to understand the next change will need to be part of that decision.</p>
-
-
-
-<p class="wp-block-paragraph">If more services and people came to depend on the machine while my understanding changed little, I could find myself allowing more consequential decisions on the strength of repairs I had only partly understood. I would need to consider whether that experience justified giving the agent the same freedom.</p>
-
-
-
-<p class="wp-block-paragraph">If agents become better at planning, making changes, and checking the results, they may carry out more of an investigation before involving us. We could spend years accepting those results while getting less practice investigating systems ourselves. An outage would announce that something had gone wrong; recognizing a more subtle error could require knowledge we have stopped using or never developed. I can imagine needing the agent to tell me that its own solution is wrong.</p>
-
-
-
-<p class="wp-block-paragraph">More capable agents may also prevent and detect failures I would miss today, and relying on their checks could be reasonable. I would then need to consider how a mistake in the checking itself could be discovered, who could question the assessment, and what they would need to understand.</p>
-
-
-
-<p class="wp-block-paragraph">So the amount of trust I can justify depends on the particular task, the evidence available, and the cost of being wrong. A history of successful repairs can support confidence in similar changes. Before giving an agent more freedom on a system with a larger blast radius, build enough understanding to assess the change, bring in somebody who can, or limit what the agent is allowed to affect.</p>
-
-
-
-<p class="wp-block-paragraph">For me, trusting an agent includes the uncertainty I accept on behalf of the people using the system. I want that trust to grow alongside my ability to question its decisions, so as I hand over more of the technical judgment, I need to choose what I make time to learn. That understanding shapes how much authority I am prepared to give it and how I take responsibility for the result.</p>
-]]></content:encoded>
-										</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 116/116 objects using Memcached
+Object Caching 114/117 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-08 16:54:58 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-09 11:57:40 by W3 Total Cache
 -->
