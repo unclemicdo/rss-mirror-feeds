@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Wed, 09 Dec 2026 16:55:25 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 17:54:43 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,640 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Generative AI in the Real World: Neal Ford and Mark Richards on Architecture as Code with GenAI</title>
+		<link>https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/</link>
+				<comments>https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/#respond</comments>
+				<pubDate>Thu, 10 Dec 2026 17:54:29 +0000</pubDate>
+					<dc:creator><![CDATA[Ben Lorica, Neal Ford and Mark Richards]]></dc:creator>
+						<category><![CDATA[Generative AI in the Real World]]></category>
+		<category><![CDATA[Podcast]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?post_type=podcast&#038;p=20529</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2024/01/Podcast_Cover_GenAI_in_the_Real_World-scaled.png" 
+				medium="image" 
+				type="image/png" 
+				width="2560" 
+				height="2560" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2024/01/Podcast_Cover_GenAI_in_the_Real_World-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[Software architects Neal Ford and Mark Richards join host Ben Lorica to explain when software needs architecture and how fitness functions help teams check the code their AI agents write.]]></custom:subtitle>
+		
+				<description><![CDATA[This post was created with the assistance of AI, based on a transcript of the conversation. The original version of Twitter was written in Ruby on Rails, which helped the team ship quickly. But then the site got so popular so fast that it scaled beyond the capabilities of the system. As architect Neal Ford [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>This post was created with the assistance of AI, based on a transcript of the conversation.</em></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">The original version of Twitter was written in Ruby on Rails, which helped the team ship quickly. But then the site got so popular so fast that it scaled beyond the capabilities of the system. As architect Neal Ford pointed out in this episode, “The behavior of Twitter worked great,” but your architecture needs both behavior and capabilities to succeed, and it took a long time for the Twitter fail whale to disappear as the app was rebuilt from the ground up. We’re seeing that same pattern repeat in the vibe coding era. Anyone can spin up an app, but it likely won’t handle concurrency, scalability, responsiveness, or security unless they’re built in from the start. That means building a deliberate architecture you understand.</p>
+
+
+
+<p class="wp-block-paragraph">Neal and Mark Richards, O’Reilly authors and software architecture pros, joined Ben Lorica to discuss how teams can give coding agents architectural constraints and check that the code follows them. They explained how to tell when a prototype needs more structure, what architects can put in pseudocode, and how automated checks can catch a change that violates the design. Along the way, the two shared some recommendations about who should fix the software that agents maintain and how new developers can gain the experience to take on that work.</p>
+
+
+
+<p class="wp-block-paragraph">About the <em>Generative AI in the Real World</em> podcast: In 2023, ChatGPT put AI on everyone’s agenda. In 2026, the challenge will be turning those agendas into reality. In <em>Generative AI in the Real World</em>, Ben Lorica interviews leaders who are building with AI. Learn from their experience to help put AI to work in your enterprise.</p>
+
+
+
+<p class="wp-block-paragraph">Check out other episodes of this podcast on the <a href="https://learning.oreilly.com/playlists/42123a72-1108-40f1-91c0-adbfb9f4983b/" target="_blank" rel="noopener">O’Reilly learning platform</a> or follow us on <a href="https://www.youtube.com/playlist?list=PL055Epbe6d5YcJUhZbsVW9dlMueIuOxK_" target="_blank" rel="noopener">YouTube</a>, <a href="https://open.spotify.com/show/5C9oof8TFkP65lDUcEy5jT" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/generative-ai-in-the-real-world/id1835476293" target="_blank" rel="noopener">Apple</a>, or wherever you get your podcasts.</p>
+
+
+
+<h2 class="wp-block-heading">Takeaways</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=-Hmit4nBc1Wmzvhd&amp;t=298" target="_blank" rel="noopener">04.58</a> <strong>Define the capabilities your system needs</strong>. A feature test can show that a request succeeds. Teams also need to know how the system handles peak load and protects user data. Neal and Mark start with “-ilities” (capabilities such as scalability and security) because they shape how teams divide the system into components and how those components communicate.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=hDjZYUJPPQVADjHx&amp;t=420" target="_blank" rel="noopener">07.00</a> <strong>Even a throwaway site requires deliberate architecture</strong>. Mark weighs the system’s expected lifespan, its complexity, and the capabilities it needs. A simple youth soccer registration site, for instance, might get by with little up-front design. A site for a one-time Taylor Swift ticket sale also has a short life, but it has to handle a surge of buyers who may all be trying to book the same seats. Concurrency, scalability, and responsiveness shape the design from the start.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=SNp1rMHT1ww4zaN8&amp;t=747" target="_blank" rel="noopener">12.27</a> <strong>A growing codebase can outstrip an agent’s context</strong>. Neal recounted how <a href="https://learning.oreilly.com/search/?q=jonathan%20johnson&amp;rows=50&amp;language=en" target="_blank" rel="noopener">Jonathan Johnson</a> used an agent to prototype a tool for reaching consensus in Kubernetes. When he decided to open-source it, he had to go back and improve the generated code. As the project grew, the agent could no longer keep the whole codebase in context and began missing or duplicating things. Teams need to revisit early design choices as an experiment becomes something they expect to keep and extend.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=SbTwIP2m8ITJd7TK&amp;t=1062" target="_blank" rel="noopener">17.42</a> <strong>Describe the architecture in pseudocode</strong>. Neal and Mark developed an architecture definition language to give teams a shared description of the system. The pseudocode names domains, components, services, and databases and describes how they relate. They originally devised it for teams of human developers. Coding agents can use the same description as they build. As Mark put it later in the episode, “I can&#8217;t execute a diagram, but I can execute source code that describes my architecture and those constraints and those capabilities I need.” Teams can update that description as implementation and real usage put their assumptions to the test. “But we don&#8217;t have all the answers, and those answers come through implementation.”</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=H000RwoqjUmC8gkf&amp;t=1454" target="_blank" rel="noopener">24.14</a> <strong>Capture the reasoning behind design choices</strong>. An agent can reproduce what users see without recovering the reason for a design choice. Neal gave the example of choosing a queue or a topic based on the system’s scalability or responsiveness needs. Other trade-offs depend on considerations outside the codebase, such as plans for a merger or acquisition.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=wWwErZXiq_3DAgeD&amp;t=2040" target="_blank" rel="noopener">34.00</a> <strong>Run architectural checks in your delivery pipeline</strong>. Neal described using a model to turn architecture pseudocode into executable checks called fitness functions. Teams can give a coding agent constraints before it writes code, then run the checks in a continuous integration or deployment pipeline. If an agent adds a component the design doesn’t allow, a check can flag it before other agents start building on it.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://youtu.be/l0sGnPnP1Qc?si=lvEbfdfdxvRqgyxz&amp;t=2510" target="_blank" rel="noopener">41.50</a> <strong>Make sure engineers can diagnose an outage</strong>. How can people become architects when it’s harder to land a first engineering job? One place to start is to help newer developers build the experience senior engineers have learned from making (and fixing) mistakes over their careers. When agents maintain your codebase, you risk it becoming a black box, and who knows what an agent might change while fixing a bug or adding a feature—something Mark experienced directly during an outage when the engineer on call had never worked in the codebase and didn’t know where the service runs. So while AI can amplify the work of an experienced engineer, it shouldn’t replace them. “Software architects are going to be the last ones replaced in the software development ecosystem because they&#8217;re the ones that make the hard trade-off decisions and we&#8217;re the ones who can write the guardrails,” Neal argued. When it comes to developing that experience, he joked, “Maybe we start hiring entry-level people and don&#8217;t let them touch AI for three years or five years until they&#8217;ve learned the hard way.”</p>
+
+
+
+<p class="wp-block-paragraph"><em>Neal and Mark describe their approach in</em> <a href="https://learning.oreilly.com/library/view/architecture-as-code/9798341640368/" target="_blank" rel="noopener">Architecture as Code</a><em>. Explore it, plus</em> <em><a href="https://learning.oreilly.com/search/?q=author%3A%22Neal%20Ford%22%20AND%20%22Mark%20Richards%22&amp;rows=50&amp;language=en" target="_blank" rel="noopener">all their other books, courses, and videos</a>, on the O’Reilly learning platform.</em></p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
+		<title>Beyond the Book: An Illustrated Guide to AI Agents</title>
+		<link>https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/</link>
+				<comments>https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/#respond</comments>
+				<pubDate>Thu, 10 Dec 2026 14:00:54 +0000</pubDate>
+					<dc:creator><![CDATA[Michelle Smith]]></dc:creator>
+						<category><![CDATA[AI & ML]]></category>
+		<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Beyond the Book]]></category>
+		<category><![CDATA[Large Language Models (LLMs)]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20457</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy.png" 
+				medium="image" 
+				type="image/png" 
+				width="1600" 
+				height="840" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+				<custom:subtitle><![CDATA[Authors Maarten Grootendorst and Jay Alammar on building AI agents and testing their reliability]]></custom:subtitle>
+		
+				<description><![CDATA[Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond the Book, they talk with host Vicki Reyzelman about how context and memory supply information beyond a model’s training and why they like [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including <em>An Illustrated Guide to AI Agents</em>. In this episode of <em>Beyond the Book</em>, they talk with host Vicki Reyzelman about how context and memory supply information beyond a model’s training and why they like to explain concepts visually before introducing code. Watch for their advice on testing agents against your own tasks, checking results across repeated runs, and learning in public.</p>
+
+
+
+<iframe width="800" height="450" src="https://www.youtube.com/embed/v7RlLY8WBKs?si=pLeqk_LcKp9ceZWB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+<h2 class="wp-block-heading">From Maarten Grootendorst and Jay Alammar’s <em>An Illustrated Guide to AI Agents</em></h2>
+
+
+
+<p class="wp-block-paragraph"><em>Get started with this excerpt from</em> An Illustrated Guide to AI Agents <em>and see how to build your own agent step-by-step. Members can</em> <em><a href="https://learning.oreilly.com/library/view/an-illustrated-guide/9798341662681/" target="_blank" rel="noopener">read the full book on the O’Reilly learning platform</a>. Not a member? Sign up for a free trial or buy the book today.</em></p>
+
+
+
+<p class="wp-block-paragraph">In the mid-2020s, AI agents began reshaping the AI landscape as we knew it. When ChatGPT, at the end of 2022, revolutionized the field of large language models (LLMs), AI agents started taking a major step further and were designed to act with autonomy, pursue goals, and even interact with the world. Rather than just generating text, these agents are capable of solving much more challenging problems using advanced reasoning, memorizing complex interactions, and creating entire codebases.</p>
+
+
+
+<p class="wp-block-paragraph">This shift is monumental and not just an incremental improvement. It redefines how we interact with AI. Where LLMs require significant handholding, AI agents are capable of autonomously deciding which actions to take, when to take them, and even how. It’s this agency that makes them such interesting entities and will be a core focus throughout this book.</p>
+
+
+
+<p class="wp-block-paragraph">This book covers AI agents that rely on LLMs. It’s important to note that there are other types of AI agents in practice that do not utilize LLMs. But instead of saying LLM-backed AI agents every time we mention agents in this book, we’ll just use AI agents and wish the reader recalls the type we’re addressing throughout the book.</p>
+
+
+
+<p class="wp-block-paragraph">With coding agents becoming a staple in every software developer’s toolkit, we have just begun to understand the potential this technology has. AI agents, in various forms, are beginning to integrate into all manner of fields, from finance to healthcare, and marketing to scientific research. This pace of improvements in AI, and AI agents in particular, has been daunting.</p>
+
+
+
+<p class="wp-block-paragraph">That is where this book, and particularly this chapter, comes in. This chapter serves as the scaffolding for the rest of the book and will introduce concepts and terms that we’ll use throughout all chapters. Mostly, we’ll give a brief answer to the question “What is an AI agent?” This answer will be your guide throughout all of the upcoming chapters, where each subsequent chapter will uncover an important component of an AI agent. You can expect an intuitive, but in-depth journey, of what makes AI agents so special.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>What Is an AI Agent?</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The definition of an AI agent is ever-changing as the field progresses and as these entities grow in complexity. Fortunately, as with most technologies, the fundamentals of AI agents are static and a great way to build up to more state-of-the-art techniques. As such, we consider the following definition of AI agents meaningful through both the fundamentals and new advances in this field:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">An agent is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators.</p>
+
+
+
+<p class="wp-block-paragraph">Russell &amp; Norvig, <em>Artificial Intelligence: A Modern Approach</em><sup data-fn="5624f8cb-65a7-4cc1-9247-de66ba7b5c31" class="fn"><a href="#5624f8cb-65a7-4cc1-9247-de66ba7b5c31" id="5624f8cb-65a7-4cc1-9247-de66ba7b5c31-link">1</a></sup></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">This definition boils down agents to entities that perceive and interact with their environment. It’s broad enough to consider entities other than LLMs, but at the same time, it gives us something structured to work with.</p>
+
+
+
+<p class="wp-block-paragraph">We can deconstruct this definition into the following components that lie at the heart of agents:</p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;&nbsp;&nbsp;<em>Environment</em><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The world the agent interacts with</p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;&nbsp;&nbsp;<em>Sensors</em><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Components of the agent used to observe the environment</p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;&nbsp;&nbsp;<em>Actuators</em><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tools the agent uses to interact with the environment<br></p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;&nbsp;&nbsp;<em>Agent program</em><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The “brain” or rules the agent uses to decide how to go from observations<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to actions</p>
+
+
+
+<p class="wp-block-paragraph">The interaction of all these components is shown in Figure 1-1.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img fetchpriority="high" decoding="async" width="1116" height="491" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-15.png" alt="Figure 1-1. An agent perceives its environment through sensors and acts on it via tools or actuators" class="wp-image-20458" style="aspect-ratio:2.2744565217391304;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-15.png 1116w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-15-766x337.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-15-300x132.png 300w" sizes="(max-width: 1116px) 100vw, 1116px" /><figcaption class="wp-element-caption"><em>Figure 1-1. An agent perceives its environment through sensors and acts on it via tools or actuators</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Let’s clarify this terminology by relating it to LLMs.</p>
+
+
+
+<p class="wp-block-paragraph">In practice, the <em>agent program</em> or brain of an LLM-backed agent is a “reasoning” LLM, a model that is capable of complex thinking. Through additional modules (memory, tools, and planning), this LLM is capable of interacting with its environment. Here, the <em>actuators</em> are the tools of the LLM. Some LLMs can interpret more than text, such as images or sound, and can be considered as the <em>sensors</em> in this system. The last piece missing from this system is the user, who can be part of the <em>environment</em>. Users often initiate the interaction by stating a request for the agent to fulfill.</p>
+
+
+
+<p class="wp-block-paragraph">Together, these aspects are what we believe to be truly fundamental to AI agents as we see them in practice. Figure 1-2 illustrates how all these components are connected. More importantly, this figure does not just elucidate the principles of agents but also tells a story: a story of what agents truly are, how they’re created, and how they behave. The figure serves as the foundation of this book and will be used throughout to build up the agent.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img decoding="async" width="1428" height="416" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-16.png" alt="Figure 1-2. Agents operate in regular contact with a user and environment, and use reasoning models, memory, tools, and planning to decide their actions" class="wp-image-20459" style="aspect-ratio:3.430327868852459;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-16.png 1428w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-16-765x223.png 765w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-16-300x87.png 300w" sizes="(max-width: 1428px) 100vw, 1428px" /><figcaption class="wp-element-caption"><em>Figure 1-2. Agents operate in regular contact with a user and environment, and use reasoning models, memory, tools, and planning to decide their actions</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Let’s go through each component in more detail and clarify how they relate to the book structure.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Large Language Models</strong></h2>
+
+
+
+<p class="wp-block-paragraph">To understand what AI agents are, we first need to explore the basic capabilities of an LLM, as the LLM is typically considered to be the “brain” of an agent. Traditionally, an LLM is a model that does nothing more than predict the next word based on a given input text. As shown in Figure 1-3, the LLM first breaks down a given input query into tokens, which are subcomponents of words that allow the model to generalize to words it has not seen before. The LLM processes these tokens, and a prediction is made on what the next token could be.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1112" height="912" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-17.png" alt="Figure 1-3. LLMs process their input messages by breaking them into tokens and produce their output as tokens—whether it be a message to the user or an action enacted on the environment" class="wp-image-20460" style="aspect-ratio:1.2201166180758019;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-17.png 1112w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-17-300x246.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-17-767x629.png 767w" sizes="auto, (max-width: 1112px) 100vw, 1112px" /><figcaption class="wp-element-caption"><em>Figure 1-3. LLMs process their input messages by breaking them into tokens and produce their output as tokens—whether it be a message to the user or an action enacted on the environment</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">The LLM therefore predicts the next token, uses the predicted token to update its input, and then continues the predictions. By doing this iteratively (which is called autoregression), it can create entire answers to the user’s query (shown in Figure 1-4).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1253" height="468" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-18.png" alt="Figure 1-4. LLMs operate in an autoregressive loop, outputting one token at a time" class="wp-image-20461" style="aspect-ratio:2.6741214057507987;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-18.png 1253w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-18-766x286.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-18-300x112.png 300w" sizes="auto, (max-width: 1253px) 100vw, 1253px" /><figcaption class="wp-element-caption"><em>Figure 1-4. LLMs operate in an autoregressive loop, outputting one token at a time</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In Chapter 2, we’ll explore in detail how this system, the LLM, works. The common architecture of LLMs, attention, and its many variants, will be explored to give you an understanding of its internal mechanisms.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Reasoning Large Language Models</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Arguably, one of the most impactful LLMs is GPT-3.5, which powered the original ChatGPT released in November 2022. As a chat model, GPT-3.5 could hold entire conversations, making it eerily similar to how humans would interact. It’s safe to say that this model changed the world as we know it. Over the years since, OpenAI and many other LLM providers have focused on scaling GPT-3.5-like models to new heights by throwing more data, compute, and parameters at them. This is called train-time scaling (shown in Figure 1-5), where training on more data and making models larger led to reliable, predictable improvements in performance. The idea was that pre-training, the first and most expensive stage of training an LLM, was where the gains came from: the larger your pre-training budget, the better the resulting model.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="952" height="489" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-19.png" alt="Figure 1-5. A lot of major LLM progress has been due to train-time compute: scaling data, compute, and model size" class="wp-image-20462" style="aspect-ratio:1.9465116279069767;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-19.png 952w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-19-300x154.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-19-767x394.png 767w" sizes="auto, (max-width: 952px) 100vw, 952px" /><figcaption class="wp-element-caption"><em>Figure 1-5. A lot of major LLM progress has been due to train-time compute: scaling data, compute, and model size</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Although this improved the performance of these models, it uncovered a ceiling effect. Continuously scaling the model’s size is not cost-effective, and soon, training simply became too expensive for the small increase in performance. As it turns out, scaling your model can be done in more ways than one.</p>
+
+
+
+<p class="wp-block-paragraph">A major breakthrough in model performance was achieved with the introduction of LLM reasoning abilities in models such as OpenAI o1 and DeepSeek-R1. Instead of having the model “think” quietly (or implicitly through the model’s parameters) for a fixed amount of time, models were now trained to “think” out loud and spend more time to arrive at a correct answer (by generating reasoning tokens before deriving the answer). As shown in Figure 1-6, reasoning LLMs first generate “thoughts” and leverage that to generate the final answer.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1082" height="665" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-20.png" alt="Figure 1-6. Reasoning improves the behavior of LLMs by allowing them to explicitly state and keep track of subproblems of the task at hand" class="wp-image-20463" style="aspect-ratio:1.6284046692607004;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-20.png 1082w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-20-300x184.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-20-768x472.png 768w" sizes="auto, (max-width: 1082px) 100vw, 1082px" /><figcaption class="wp-element-caption"><em>Figure 1-6. Reasoning improves the behavior of LLMs by allowing them to explicitly state and keep track of subproblems of the task at hand</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">The main idea is that it allows LLMs to write down their thoughts first through their autoregressive behavior before coming to an answer. Instead of spending all of its compute to generate only the answer, the LLM spends additional compute to first generate its “thoughts.” By structuring its thoughts, more complex queries that require multi-step reasoning are easier to solve. In some LLM playgrounds, like ChatGPT, these thoughts are typically hidden from the user or summarized, whereas the answer to the user’s query generally represents a conclusion building on the model’s “thoughts” (Figure 1-7).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1352" height="592" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-21.png" alt="Figure 1-7. The final answers displayed in reasoning-LLM applications and playgrounds are aided by a reasoning trace that may be hidden or summarized" class="wp-image-20464" style="aspect-ratio:2.2868852459016393;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-21.png 1352w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-21-767x336.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-21-300x131.png 300w" sizes="auto, (max-width: 1352px) 100vw, 1352px" /><figcaption class="wp-element-caption"><em>Figure 1-7. The final answers displayed in reasoning-LLM applications and playgrounds are aided by a reasoning trace that may be hidden or summarized</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Part of what makes AI agents more capable is their ability to make extensive plans, select the appropriate tools, reflect on their mistakes, and even dynamically revise and update these plans. All of these require advanced reasoning behavior in LLMs. Reasoning LLMs are particularly capable at complex decision-making tasks, breaking down multi-step problems, and generalizing to novel problems. However, if you want fast and cheap responses, “regular” LLMs are preferred.</p>
+
+
+
+<p class="wp-block-paragraph">As such, reasoning LLMs will take a central role throughout most of this book, as reasoning is a key capability enabling these complex behaviors. In Chapter 3, you’ll learn about various ways to create reasoning LLMs. We look at the fundamentals of reasoning LLMs, explore the famous reasoning LLM, DeepSeek-R1, and look beyond at what the future might hold in this field. Chapters 2 and 3 will therefore focus on the “brain” of the agent (Figure 1-8).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1100" height="546" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-22.png" alt="Figure 1-8. The first three chapters of the book focus on introducing agents, LLMs, and reasoning because these are foundational ideas for AI agents" class="wp-image-20465" style="aspect-ratio:2.016867469879518;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-22.png 1100w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-22-768x381.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-22-300x149.png 300w" sizes="auto, (max-width: 1100px) 100vw, 1100px" /><figcaption class="wp-element-caption"><em>Figure 1-8. The first three chapters of the book focus on introducing agents, LLMs, and reasoning because these are foundational ideas for AI agents</em></figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading"><strong>Augmenting the Large Language Model</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Although reasoning LLMs are vital to AI agents, they’re still incomplete and miss certain functionalities. As static text-to-text entities, text-based LLMs have no control over their environment, nor do they remember their interactions or learn from them.</p>
+
+
+
+<p class="wp-block-paragraph">Let’s explore how to go from an incredibly capable LLM to one that can remember interactions, interact with its environment, and demonstrate various degrees of autonomy.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Memory</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Notice how, so far, we have shown only “single-turn” conversations. These conversations contain a single question and answer pair in the interaction with the LLM. If we were to continue this conversation and ask another question, we would turn it into a “multi-turn” conversation. Multi-turn conversations expose a vital flaw of LLMs, namely that they’re forgetful entities and do not remember past conversations (Figure 1-9). They are stateless, which means that information is not persisted across calls.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1279" height="621" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-24.png" alt="Figure 1-9. An LLM without a memory system to keep track of longer user conversations" class="wp-image-20467" style="aspect-ratio:2.061576354679803;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-24.png 1279w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-24-300x146.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-24-766x372.png 766w" sizes="auto, (max-width: 1279px) 100vw, 1279px" /><figcaption class="wp-element-caption"><em>Figure 1-9. An LLM without a memory system to keep track of longer user conversations</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Without memory, LLMs are nothing more than answering machines. Ask an LLM a question and get an answer. However, follow it up with another question, and the LLM has no information about the former interaction.</p>
+
+
+
+<p class="wp-block-paragraph">Fortunately, there are many ways we can add memory modules to LLMs to mimic memory. As shown in Figure 1-10, a common way to approach this is by simply adding the previous conversation to the current prompt.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1278" height="926" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-25.png" alt="Figure 1-10. Adding conversation history to the LLM input is one of the first ways used to allow the model to glance at previous turns in the chat" class="wp-image-20468" style="aspect-ratio:1.381188118811881;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-25.png 1278w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-25-767x556.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-25-300x217.png 300w" sizes="auto, (max-width: 1278px) 100vw, 1278px" /><figcaption class="wp-element-caption"><em>Figure 1-10. Adding conversation history to the LLM input is one of the first ways used to allow the model to glance at previous turns in the chat</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In practice, however, memory modules can be quite complex. They share many similarities with human memory systems, such as short-term and long-term memory, but also how we process information. If we receive too much information, it becomes difficult to process, which can lead to poor decision-making. This is called information overload and can be a real problem even for LLMs. As such, memorizing every little detail might hurt the performance of an LLM, so a balance is needed between the amount and quality of the information in the prompt. This is called <em>context engineering</em> and, as shown in Figure 1-11, it attempts to balance the information available and what we give the LLM.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1267" height="937" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-26.png" alt="Figure 1-11. It’s essential to carefully design the input we pass to the LLM to help it tackle its present task, called context engineering" class="wp-image-20469" style="aspect-ratio:1.3521809369951534;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-26.png 1267w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-26-767x567.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-26-300x222.png 300w" sizes="auto, (max-width: 1267px) 100vw, 1267px" /><figcaption class="wp-element-caption"><em>Figure 1-11. It’s essential to carefully design the input we pass to the LLM to help it tackle its present task, called context engineering</em></figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading"><strong>Tools</strong></h3>
+
+
+
+<p class="wp-block-paragraph">With memory, LLMs remember the conversations they previously had, but they’re not yet capable of interacting with their environment. LLMs can interact with their digital environment through external tools that may enhance their capabilities (like web search, for example). These tools vary in complexity and can range from straightforward calculators and search engines to more advanced tools with access to your command shell and coding environment.</p>
+
+
+
+<p class="wp-block-paragraph">However, LLMs are not capable of using tools by themselves. Fundamentally, LLMs can be seen as software or functions that, upon receiving input text, process it and then output some text. As text-in/text-out functions, LLMs can only describe or show the intent of taking the action when outputting text. This is shown in Figure 1-12, where the LLM, upon receiving the query “What is 5.1 times 7.3?” generates the string “multiply(5.1, 7.3)”. This string merely represents the LLM’s intention to take an action, but the action itself is not taken without outside intervention.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full"><img loading="lazy" decoding="async" width="1277" height="266" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-27.png" alt="Figure 1-12. LLMs are able to invoke tools by outputting text in a specific format that other software systems parse and execute" class="wp-image-20470" style="aspect-ratio:4.810344827586207" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-27.png 1277w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-27-300x62.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-27-763x159.png 763w" sizes="auto, (max-width: 1277px) 100vw, 1277px" /><figcaption class="wp-element-caption"><em>Figure 1-12. LLMs are able to invoke tools by outputting text in a specific format that other software systems parse and execute</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">The LLM can express the intent to use a tool, but it relies on us to turn that intent into an actual tool call. The user will need to write software to convert that text into an action. For instance, if the LLM’s output were JSON, we would use that to choose the correct tool and fill in its parameters. Those actions would need to be programmed separately (optionally by using existing agent frameworks). Figure 1-13 illustrates these steps, showing a possible representation of the overall flow.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1406" height="499" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-28.png" alt="Figure 1-13. The workflow of an LLM calling a tool" class="wp-image-20474" style="aspect-ratio:2.8181818181818183;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-28.png 1406w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-28-766x272.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-28-300x106.png 300w" sizes="auto, (max-width: 1406px) 100vw, 1406px" /><figcaption class="wp-element-caption"><em>Figure 1-13. The workflow of an LLM calling a tool</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">There are many ways an LLM can use and learn tools, which we’ll cover in Chapter 5, along with how using the same tools by different LLMs can be standardized with the Model Context Protocol.</p>
+
+
+
+<p class="wp-block-paragraph">Chapters 2 through 5 give us what LLM company <a href="https://oreil.ly/ZdHIw" target="_blank" rel="noopener">Anthropic calls</a>: “the augmented LLM” (Figure 1-14). This LLM is capable of deciding which tools to use, how to use them, and what kind of information to retain. These augmentations (memory and tools) allow for interaction with the environment in meaningful ways.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1414" height="719" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-30.png" alt="Figure 1-14. Augmenting a reasoning LLM with memory and tools: the “augmented LLM” that serves as the building block we turn into an agent" class="wp-image-20476" style="aspect-ratio:1.9647887323943662;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-30.png 1414w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-30-300x153.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-30-767x390.png 767w" sizes="auto, (max-width: 1414px) 100vw, 1414px" /><figcaption class="wp-element-caption"><em>Figure 1-14. Augmenting a reasoning LLM with memory and tools: the “augmented LLM” that serves as the building block we turn into an agent</em></figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading"><strong>Planning and reflection</strong></h3>
+
+
+
+<p class="wp-block-paragraph">The final ingredient to go from a “regular” LLM to an AI agent is its ability to plan and reflect. These capabilities are important throughout much of an agentic system because the agent will need to decide which steps to take, how to take them, and when. For instance, if the LLM has access to dozens of GitHub API tools, such as looking at pull requests or commits, how does it decide which to use?</p>
+
+
+
+<p class="wp-block-paragraph">This is where planning comes in, which involves breaking down a large task into smaller, actionable steps, referred to as task decomposition. The first step is to typically create a plan to execute when presented with a query (Figure 1-15).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1311" height="365" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-31.png" alt="Figure 1-15. Plans enable agents to tackle larger tasks by breaking them down into smaller steps and updating that plan as it’s executed to keep track of progress" class="wp-image-20477" style="aspect-ratio:3.592274678111588;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-31.png 1311w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-31-300x84.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-31-765x213.png 765w" sizes="auto, (max-width: 1311px) 100vw, 1311px" /><figcaption class="wp-element-caption"><em>Figure 1-15. Plans enable agents to tackle larger tasks by breaking them down into smaller steps and updating that plan as it’s executed to keep track of progress</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">By continuously referring back to this plan, the LLM is capable of executing each of these tasks one at a time. Performing them all at once is seldom efficient, and each task might influence another. As shown in Figure 1-16, after completing a specific task, the LLM might still reason about which steps to take next. As such, reasoning is fundamental and often a necessity for your agent to plan out complex behavior.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1333" height="316" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-32.png" alt="Figure 1-16. After finishing a task, the agent reasons over its current plan to choose the next step, here marking the Google search complete and moving on to research papers on arXiv" class="wp-image-20478" style="aspect-ratio:4.2272727272727275;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-32.png 1333w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-32-300x71.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-32-768x182.png 768w" sizes="auto, (max-width: 1333px) 100vw, 1333px" /><figcaption class="wp-element-caption"><em>Figure 1-16. After finishing a task, the agent reasons over its current plan to choose the next step, here marking the Google search complete and moving on to research papers on arXiv</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">But creating a plan is not sufficient. The LLM might discover halfway through its plan that some of its steps might not be appropriate. In our previous example, the LLM would discover that Google and arXiv are insufficient as resources and instead add a task to add Semantic Scholar and PubMed as resources to search.<sup data-fn="5a188c7c-4658-47c2-9d65-d8ff18f45938" class="fn"><a href="#5a188c7c-4658-47c2-9d65-d8ff18f45938" id="5a188c7c-4658-47c2-9d65-d8ff18f45938-link">2</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">By reflecting on past behavior, agents can attempt to uncover their faults and make attempts to fix them. Therefore, the initial plan can be continuously improved. Illustrated in Figure 1-17, planning and reflection create an iterative loop of planning out tasks, taking actions, and reflecting on the output.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1260" height="360" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-33.png" alt="Figure 1-17. Reflection enables the agent to update a plan, often enabling it to adapt to new information uncovered during execution" class="wp-image-20479" style="aspect-ratio:3.502092050209205;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-33.png 1260w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-33-300x86.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-33-767x219.png 767w" sizes="auto, (max-width: 1260px) 100vw, 1260px" /><figcaption class="wp-element-caption"><em>Figure 1-17. Reflection enables the agent to update a plan, often enabling it to adapt to new information uncovered during execution</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Together, reasoning LLMs augmented with memory, tools, planning, and reflection are what we consider to be an AI agent. In Chapter 6, we will explore planning and reflection and how they connect all augmentations of the LLM to create the AI agent (Figure 1-18).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1444" height="602" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-35.png" alt="Figure 1-18. Planning and reflection to update plans are key capabilities for agents tackling more difficult problems" class="wp-image-20481" style="aspect-ratio:2.3982808022922635;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-35.png 1444w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-35-300x125.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-35-768x320.png 768w" sizes="auto, (max-width: 1444px) 100vw, 1444px" /><figcaption class="wp-element-caption"><em>Figure 1-18. Planning and reflection to update plans are key capabilities for agents tackling more difficult problems</em></figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading"><strong>An Agentic System</strong></h2>
+
+
+
+<p class="wp-block-paragraph">With all these components, a reasoning LLM augmented with memory, tools, and planning, we arrive at the next stage of the agent: the way it behaves inside a system. This covers common use cases, degree of autonomy, ethical considerations, and how these agents and systems can be evaluated.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Autonomy</strong></h3>
+
+
+
+<p class="wp-block-paragraph">The AI agent, as we have defined it thus far, has a fair bit of freedom. It can choose between tools, decide to update the initial plan, add additional steps, or stop because it has reached the appropriate response. All of this advanced behavior is the autonomy that is given to the agent. In practice, not all agents will have complete autonomy; guardrails are often necessary so that the model does not take potentially destructive actions (such as deleting important files).</p>
+
+
+
+<p class="wp-block-paragraph">Depending on the AI agent and the system in which it’s integrated, agents can have varying degrees of autonomy. As shown in Figure 1-19, this autonomy can be partial, where the model can execute only a single step but has the freedom to choose from tools, or it can be complete freedom without any guardrails.</p>
+
+
+
+<p class="wp-block-paragraph">Depending on who you ask, a system is more “agentic” the more the LLM has full control over its actions. However, we believe that as long as the agent exhibits goal-directed behavior and makes decisions, we can call it an agent. Autonomy exists on a spectrum, and partial autonomy in orchestrated workflows can still qualify as agency if the agent acts with some degree of independence. Across all chapters, we’ll cover both autonomous systems as well as orchestrated workflows.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1337" height="939" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-37.png" alt="Figure 1-19. AI agents have more autonomy or agency than a single LLM generation or a fixed pipeline" class="wp-image-20483" style="aspect-ratio:1.4234693877551021;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-37.png 1337w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-37-767x539.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-37-300x211.png 300w" sizes="auto, (max-width: 1337px) 100vw, 1337px" /><figcaption class="wp-element-caption"><em>Figure 1-19. AI agents have more autonomy or agency than a single LLM generation or a fixed pipeline</em></figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading"><strong>Agentic applications: What makes them so useful?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Agents’ abilities for autonomous behavior make them especially useful for open-ended problems where the exact steps required are not known beforehand. The LLM can reason on how to approach a problem and the number of turns to complete it. This autonomy and self-driving behavior thrives in environments where the goal might be clear, but the path to reach it is not.</p>
+
+
+
+<p class="wp-block-paragraph">As such, agents are often used for the following:</p>
+
+
+
+<dl>
+<dt>&nbsp;&nbsp;&nbsp;<em>Coding</em></dt>
+<dd><p style="margin-left: 40px;">Coding assistants (such as <a href="https://antigravity.google" target="_blank">Antigravity</a>, <a href="https://claude.com/product/claude-code" target="_blank">Claude Code</a>, and <a href="https://chatgpt.com/codex" target="_blank">Codex</a>) are arguably the most common use case at the time of writing, with companies like <a href="https://cursor.com" target-"_blank"="">Cursor</a> being valued at tens of billions of dollars. With so much knowledge about code, agents are capable of writing it themselves and going through the steps of writing new code but also validating it. This is a use case where the agent truly shines because the goal is quite clear (a specific feature) and often with pre-defined requirements (language, frameworks, etc.) to work toward with some degree of freedom. Problems in the code domain also often benefit from the ability to be automatically verified, which is a useful property at both training and inference time.</p></dd>
+<br>
+<dt>&nbsp;&nbsp;&nbsp;<em>Deep research</em></dt>
+<dd><p style="margin-left: 40px;">This is a field where agents are used to perform in-depth analyses on various topics without much intervention by the user. You can ask an agent to research a given topic, and it will, autonomously, search for everything related to that topic on sources such as arXiv, PubMed, and Google Scholar. These agents are not without flaws, but they’re a great starting point whenever you want to dive into a new topic, and they’re gaining popularity across platforms.</p></dd>
+<br>
+<dt>&nbsp;&nbsp;&nbsp;<em>Automation</em></dt>
+<dd><p style="margin-left: 40px;">Although you wouldn’t use an agent to diagnose patients or handle claims automatically without any human interaction, there are many useful places where an agent would have a large impact if designed thoughtfully. Standardization and automation of processes are great examples. For instance, hospitals across the world differ in how data is stored (both structured and unstructured). Agents are capable of searching through various data sources to structure the wide array of patient data, allowing for easier research in healthcare.</p></dd>
+</dl>
+
+
+
+<h3 class="wp-block-heading"><strong>Responsible agent development and usage</strong></h3>
+
+
+
+<p class="wp-block-paragraph">As we explore the incredible capabilities of LLMs, it’s important to keep their societal and ethical implications in mind. This is especially true for agents, which can have a degree of autonomy that might directly impact the digital or physical world. While many think the future of agents is fully autonomous systems, others state that fully autonomous agents should not be developed at all due to the risk of giving away control.<sup data-fn="002c5f4a-b6f1-4f35-957f-392947803c51" class="fn"><a href="#002c5f4a-b6f1-4f35-957f-392947803c51" id="002c5f4a-b6f1-4f35-957f-392947803c51-link">3</a></sup> The field is currently somewhere in the middle. Agents can be amazing entities and help optimize many processes, such as coding agents. However, having an agent diagnose patients without any human intervention is, with the current state of technology, harmful behavior. As with most things, it’s all about the context in which agents are used.<sup data-fn="aa6056e7-d4ec-4088-9cb0-0aba4fbc5a6d" class="fn"><a href="#aa6056e7-d4ec-4088-9cb0-0aba4fbc5a6d" id="aa6056e7-d4ec-4088-9cb0-0aba4fbc5a6d-link">4</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">As such, here are key points to consider:</p>
+
+
+
+<dl>
+<dt>&nbsp;&nbsp;&nbsp;<em>Human in the loop</em></dt>
+<dd><p style="margin-left: 40px;">As agents become more autonomous, there is a greater need for humans in the loop to authorize, check, and audit the decisions that agents make. This can take many forms, as will be discussed throughout the book, but typically involves a human checking either the output or intermediate steps before continuing.</p></dd>
+
+</dd><dt>&nbsp;&nbsp;&nbsp;<em>Guardrails</em></dt>
+<dd><p style="margin-left: 40px;">It’s essential to be careful with the level of autonomy we grant agents. Not only can full autonomy be overkill for the task at hand, but it can often be harmful. A system with many guardrails is often more effective, as it allows steering the agent toward expected behaviors and away from undesired ones.</p></dd>
+
+<dt>&nbsp;&nbsp;&nbsp;<em>Misinformation</em></dt>
+<dd><p style="margin-left: 40px;">AI agents are still LLMs, which are prone to confidently generating incorrect information, called hallucinations. Although LLMs are becoming much more capable, additional checks and balances are needed in systems where correct information is critical.</p></dd></dl>
+
+
+
+<p class="wp-block-paragraph"><strong>Evaluating agents</strong></p>
+
+
+
+<p class="wp-block-paragraph">Responsible agent development brings us to an important component of building any agent: evaluation. LLMs are already hard to evaluate, usually using benchmarks and scored text outputs, and agents raise the bar further. They reason over multiple steps, call tools, and sequences of actions, so a single quality score for the final text rarely captures whether the agent did its job.</p>
+
+
+
+<p class="wp-block-paragraph">Because an agent acts on its environment instead of producing only text, evaluation has to look at more than the words the agent generates. One lens is the outcome: did the task actually get done, such as the message sent or the record updated? The other is the trajectory: the steps and tool calls the agent took to get there, which can be judged on efficiency and soundness even when the outcome is correct. Chapter 7 treats these as its two main lenses, outcome evaluation and trajectory evaluation.</p>
+
+
+
+<p class="wp-block-paragraph">Two additional properties get dedicated treatment because they don’t surface in a single run. Reliability asks whether an agent succeeds every time, not just once, since its outputs are stochastic. Safety asks whether it avoids harm, whether the risk comes from a malicious user, from manipulated data the agent reads, or from its own mistakes on an ordinary task. Taken together, this is why evaluating an agent is much more than evaluating a model: you are evaluating an entire system.</p>
+
+
+
+<p class="wp-block-paragraph">In Chapter 7 we go deeper on all of this, from reading public benchmarks critically to building an evaluation suite of your own.</p>
+
+
+
+<p class="wp-block-paragraph">The book is organized in two parts: the first covers a single agent on its own, and the second covers what happens when agents work with each other and with the wider world. Together with Chapter 7, Part I will primarily focus on the fundamentals of a single agent, how it’s built, and how it can be evaluated. Part I is visualized in Figure 1-20 and will serve as the common thread throughout Chapter 1 to Chapter 7.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1410" height="733" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-38.png" alt="Figure 1-20. Part I covers the major components of a single AI agent" class="wp-image-20484" style="aspect-ratio:1.9241379310344828;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-38.png 1410w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-38-300x156.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-38-768x399.png 768w" sizes="auto, (max-width: 1410px) 100vw, 1410px" /><figcaption class="wp-element-caption"><em>Figure 1-20. Part I covers the major components of a single AI agent</em></figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading"><strong>Specializations</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The single agent covered in Part I gives you an assistant that, to a certain degree, can autonomously decide how to tackle a given problem. Although it’s already an entity on its own that can achieve amazing results, there are many variants of agents that can take results a step further. Specializations such as multi-modal agents can see the world through more lenses than just text, whereas others, such as coding agents, are created for specific use cases.</p>
+
+
+
+<p class="wp-block-paragraph">In the second part of the book, we’ll explore these specialized agents and their use cases, starting with how systems can be created where multiple agents work together (see Figure 1-21).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1447" height="518" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-39.png" alt="Figure 1-21. Part II of the book covers multi-agent collaboration, multi-modal understanding, and coding agents" class="wp-image-20485" style="aspect-ratio:2.79;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-39.png 1447w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-39-300x107.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-39-765x274.png 765w" sizes="auto, (max-width: 1447px) 100vw, 1447px" /><figcaption class="wp-element-caption"><em>Figure 1-21. Part II of the book covers multi-agent collaboration, multi-modal understanding, and coding agents</em></figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading"><strong>Multi-Agent Collaboration</strong></h3>
+
+
+
+<p class="wp-block-paragraph">When systems grow larger and tasks are more specialized, we start looking toward multi-agent collaborations. These are systems where multiple different agents are deployed that are each responsible for different tasks. Compared to single-agent systems, multi-agent systems interact with one another and might consult each other’s specialties. The main differences lie in how many agents are deployed and their interactions with one another (Figure 1-22).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1214" height="719" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-40.png" alt="Figure 1-22. Multiple agents can collaborate to solve certain tasks and could achieve better results than those possible by a single agent" class="wp-image-20486" style="aspect-ratio:1.6875;width:837px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-40.png 1214w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-40-300x178.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-40-767x454.png 767w" sizes="auto, (max-width: 1214px) 100vw, 1214px" /><figcaption class="wp-element-caption"><em>Figure 1-22. Multiple agents can collaborate to solve certain tasks and could achieve better results than those possible by a single agent</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">These multi-agent systems often contain specialized agents, each equipped with different toolsets. Although workflows may differ, there is often a supervisor agent that manages communication among, and sometimes within, agents. In practice, the supervisor agent tends to have the most capable LLM because the supervisor is in charge of advanced behavior such as planning, decomposing, and assigning tasks (Figure 1-23).</p>
+
+
+
+<p class="wp-block-paragraph">Although the supervisor agent is common, this does not always have to be the case. In practice, there are dozens of multi-agent architectures to explore, some with structured orchestration (like the supervisor) and some with unstructured orchestration.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full"><img loading="lazy" decoding="async" width="1396" height="645" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-41.png" alt="Figure 1-23. One way to design multi-agent collaboration is with a capable supervisor agent delegating tasks to specialized agents each with their own set of relevant tools" class="wp-image-20487" style="aspect-ratio:2.1627906976744184" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-41.png 1396w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-41-300x139.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-41-766x354.png 766w" sizes="auto, (max-width: 1396px) 100vw, 1396px" /><figcaption class="wp-element-caption"><em>Figure 1-23. One way to design multi-agent collaboration is with a capable supervisor agent delegating tasks to specialized agents each with their own set of relevant tools</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In Chapter 8, we explore these multi-agent architectures with concrete examples. You’ll learn how these architectures are created and when they should be used.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>The Multi-Modal Agent</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Understanding of its environment and the interactions the agent has with it are fundamental to an agent’s behavior. An agent relying on a text-only LLM will do so only through text. The digital world, however, is much more than a place filled with text. An agent might need to optimize the color schemes of your website and will need to “see” it. It can only go so far by reading through the hexadecimal values in your code. Likewise, a traditional agent can reply only in text, but what if the situation requires it to have a voice instead? If your vision deteriorates, or you can’t type because of a repetitive strain injury, being able to talk to your agent through voice becomes necessary. This is where multi-modal agents are gaining traction. The digital world is not composed of a single modality, so interaction with it should not be done only through text.</p>
+
+
+
+<p class="wp-block-paragraph">Whether agents are multi-modal is primarily decided by the nature of their “brains,” namely the LLM. We can consider an agent to be multi-modal if the LLM it uses is capable of processing and/or generating different modalities. This also points us toward the two most important components of what makes an LLM multi-modal—their capabilities for the following:</p>
+
+
+
+<ul class="wp-block-list">
+<li><em>Understand</em> multiple modalities<br></li>
+
+
+
+<li><em>Generate</em> multiple modalities</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">When the LLM can reason about several modalities simultaneously, such as text, images, audio, and video, we refer to this multi-modal LLM as being capable of understanding multiple modalities. This can be quite helpful in various situations, such as optimizing a website design, where the LLM needs to be able to “see” what is actually happening. Chapter 9 will explore multi-modal understanding in LLMs through two important components: an encoder for converting modalities into numeric information and a connector to connect those representations to the LLM (Figure 1-24).</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full"><img loading="lazy" decoding="async" width="1251" height="928" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-43.png" alt="Figure 1-24. AI agents can have better representation of their environments if they can process additional data modalities, such as images, video, and/or audio" class="wp-image-20489" style="aspect-ratio:1.3478260869565217" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-43.png 1251w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-43-300x223.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-43-767x569.png 767w" sizes="auto, (max-width: 1251px) 100vw, 1251px" /><figcaption class="wp-element-caption"><em>Figure 1-24. AI agents can have better representation of their environments if they can process additional data modalities, such as images, video, and/or audio</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">For an LLM to generate output in a modality other than text requires a vastly different process than simply understanding multiple modalities. Shown in Figure 1-25, the other side of the process is where a generator is used to generate modalities other than text.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full"><img loading="lazy" decoding="async" width="986" height="927" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-44.png" alt="Figure 1-25. Certain multi-modal LLMs can have the capability of generating modalities other than text" class="wp-image-20490" style="aspect-ratio:1.0635324015247776" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-44.png 986w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-44-768x722.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-44-300x282.png 300w" sizes="auto, (max-width: 986px) 100vw, 986px" /><figcaption class="wp-element-caption"><em>Figure 1-25. Certain multi-modal LLMs can have the capability of generating modalities other than text</em></figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading"><strong>The Coding Agent</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Another popular variant of agents is the coding agent. Unlike traditional AI assistants, where you have a back-and-forth discussing code, a coding agent can actually run the program in a dedicated environment. Even more, it can read existing codebases, generate new functions, fix bugs, and test what it has created. Increasingly, coding agents are reshaping the nature of software engineering while granting non-software engineers capabilities that would be beyond their reach had they not had access to such agents. This has led to the concept of “vibe coding,” where agents are relied on to build software for non-developers.</p>
+
+
+
+<p class="wp-block-paragraph"><em>Keep reading</em> An Illustrated Guide to AI Agents <em>and thousands of other books with a membership to the O’Reilly learning platform, and mark your calendar for the next episode of</em> <a href="https://learning.oreilly.com/live-events/beyond-the-book/0642572502256/" target="_blank" rel="noopener">Beyond the Book</a> <em>on February 5. We’ll share the guest and book details soon.</em></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<h3 class="wp-block-heading">Footnotes</h3>
+
+
+<ol class="wp-block-footnotes"><li id="5624f8cb-65a7-4cc1-9247-de66ba7b5c31">Russell, Stuart and Peter Norvig, <em>Artificial Intelligence: A Modern Approach</em>, 4th ed. (Pearson, 2020). <a href="#5624f8cb-65a7-4cc1-9247-de66ba7b5c31-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="5a188c7c-4658-47c2-9d65-d8ff18f45938"><a href="https://arxiv.org" target="_blank" rel="noopener">arXiv</a> is an open access archive hosting millions of research papers on computer science and other topics. <a href="#5a188c7c-4658-47c2-9d65-d8ff18f45938-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="002c5f4a-b6f1-4f35-957f-392947803c51">Mitchell, Margaret et al. 2025. “Fully Autonomous AI Agents Should Not Be Developed.” <em>arXiv,</em> 2502.02649. <a href="#002c5f4a-b6f1-4f35-957f-392947803c51-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="aa6056e7-d4ec-4088-9cb0-0aba4fbc5a6d">Gabriel, Iason et al. 2024. “The Ethics of Advanced AI Assistants.” <em>arXiv,</em>2404.16244. <a href="#aa6056e7-d4ec-4088-9cb0-0aba4fbc5a6d-link" aria-label="Jump to footnote reference 4"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>Reclaiming Our Freedom in the AI Era</title>
 		<link>https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/</link>
 				<comments>https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/#respond</comments>
@@ -61,7 +695,7 @@
 		
 				<description><![CDATA[I delivered this speech as a recorded video due to the time difference from Australia where I was at the time. It was recorded with no audience, and on reviewing it, I find it a bit stilted. I wish I’d had the chance to deliver it live, with the fire it deserves. Preparing to speak [&#8230;]]]></description>
 								<content:encoded><![CDATA[
-<iframe width="800" height="450" src="https://www.youtube.com/embed/4d2R3433y5w?si=YsDOzqpCHRveXGRE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/4d2R3433y5w?si=YsDOzqpCHRveXGRE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 
@@ -75,8 +709,8 @@
 
 
 <div class="wp-block-image">
-<figure class="aligncenter size-large"><img fetchpriority="high" decoding="async" width="1600" height="1148" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-1600x1148.png" alt="Crowds gathered at the graveside of O'Donovan Rossa. Pearse is center-right (in uniform) 
-https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-image-20451" style="aspect-ratio:1.3926788685524127" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-1600x1148.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-300x215.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-768x551.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-1536x1102.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12.png 1920w" sizes="(max-width: 1600px) 100vw, 1600px" /><figcaption class="wp-element-caption">Crowds gathered at the graveside of O’Donovan Rossa. Pearse is center-right (in uniform) <br>https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace</figcaption></figure>
+<figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="1600" height="1148" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-1600x1148.png" alt="Crowds gathered at the graveside of O'Donovan Rossa. Pearse is center-right (in uniform) 
+https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-image-20451" style="aspect-ratio:1.3926788685524127" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-1600x1148.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-300x215.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-768x551.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12-1536x1102.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-12.png 1920w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><figcaption class="wp-element-caption">Crowds gathered at the graveside of O’Donovan Rossa. Pearse is center-right (in uniform) <br>https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace</figcaption></figure>
 </div>
 
 
@@ -112,7 +746,7 @@ https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-
 
 
 <div class="wp-block-image">
-<figure class="aligncenter size-full is-resized"><img decoding="async" width="500" height="672" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-4.jpeg" alt="Leonid Hurwicz" class="wp-image-20452" style="aspect-ratio:0.7440476190476191;width:500px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-4.jpeg 500w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-4-223x300.jpeg 223w" sizes="(max-width: 500px) 100vw, 500px" /><figcaption class="wp-element-caption">Leonid Hurwicz</figcaption></figure>
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="500" height="672" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-4.jpeg" alt="Leonid Hurwicz" class="wp-image-20452" style="aspect-ratio:0.7440476190476191;width:500px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-4.jpeg 500w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-4-223x300.jpeg 223w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption class="wp-element-caption">Leonid Hurwicz</figcaption></figure>
 </div>
 
 
@@ -856,7 +1490,7 @@ https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa443fe9a&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa443fe9a" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84141880&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84141880" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1336,7 +1970,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa444c305&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa444c305" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84147a10&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84147a10" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1868,7 +2502,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa4460d1a&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa4460d1a" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae8415366a&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae8415366a" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png" alt="LLM Wiki architecture" class="wp-image-20395" style="aspect-ratio:2.4" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1941,7 +2575,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa4462a31&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa4462a31" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae841542c0&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae841542c0" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png" alt="Image 1: A small LLM wiki—14 sources, 17 nodes" class="wp-image-20396" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1962,7 +2596,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa4463f64&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa4463f64" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84154add&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84154add" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="725" height="647" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png" alt="Image 2: The same system on a real corpus—135 sources, 120 nodes" class="wp-image-20397" style="aspect-ratio:1.1202872531418313;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.png 725w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x268.png 300w" sizes="auto, (max-width: 725px) 100vw, 725px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2009,7 +2643,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa44658b7&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa44658b7" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84155475&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84155475" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="501" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png" alt="Image 3: Raw data is ingested once and kept immutable. An LLM transforms it into the wiki, and the agent queries only the wiki." class="wp-image-20398" style="aspect-ratio:2.3908045977011496" title="LLM wiki architecture: sources ingested into an immutable raw layer, transformed into the wiki, queried by an agent." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-766x320.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x125.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2076,7 +2710,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa44671ef&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa44671ef" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84155f5f&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84155f5f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="546" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png" alt="Image 4: A concept or entity earns its own page only once two sources engage with it." class="wp-image-20400" style="aspect-ratio:2.1971830985915495" title="One ingested item: copied to raw, distilled into a source page with key insights, entities, and concepts; a concept reaching two sources becomes a synthesized page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-767x349.png 767w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x137.png 300w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2168,7 +2802,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa4468c99&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa4468c99" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84156cf3&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84156cf3" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png" alt="Image 6: The root index, one hop to every section" class="wp-image-20402" style="width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.png 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x297.png 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2189,7 +2823,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa446a60e&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa446a60e" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae841574ba&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae841574ba" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="589" height="583" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg" alt="Image 7: The concepts index, one hop to every concept page" class="wp-image-20403" style="width:840px;height:auto" title="Obsidian graph with concepts/index.md highlighted, linking out to every concept page." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image.jpeg 589w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-300x297.jpeg 300w" sizes="auto, (max-width: 589px) 100vw, 589px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2232,7 +2866,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa446bf46&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa446bf46" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84157e52&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84157e52" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="359" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg" alt="Image 8: Each step down the ladder is taken only when the step above can’t answer." class="wp-image-20404" style="aspect-ratio:3.336898395721925" title="Querying via progressive disclosure: agent to index.md, to a sub-index, to concept and entity pages, to sources, to raw." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-300x90.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-1-765x229.jpeg 765w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2377,7 +3011,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa446e1ed&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa446e1ed" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae84158e6e&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae84158e6e" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="571" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg" alt="Image 9: Five origins, one interface. Downstream of raw, the wiki never knows where a source came from." class="wp-image-20405" style="aspect-ratio:2.108108108108108" title="Every URI type routes to its own source script and normalizes to one adapter interface plus a raw artifact." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-2-767x365.jpeg 767w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2429,7 +3063,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa446fdfb&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa446fdfb" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae8415973d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae8415973d" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="462" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png" alt="Image 10: Everything up to the source pages is independent. Only the page writers wait, because they combine sources." class="wp-image-20406" style="aspect-ratio:2.6" title="Fan-out: URIs fetched in parallel into raw, source writers and page writers in parallel, one overview writer at the end." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x116.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-766x295.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2480,7 +3114,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa44718ac&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa44718ac" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae8415a15d&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae8415a15d" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="384" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png" alt="Image 11: Three new components beside the ingest-owned pages. Repo notes live inside the existing repos folder." class="wp-image-20407" style="aspect-ratio:3.12" title="The interactive wiki adds questions, notes, and open-questions.md beside the existing pages, plus repo notes inside the existing repos folder." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9.png 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-300x96.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-9-766x245.png 766w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2519,7 +3153,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa4473266&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa4473266" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b1ae8415a9b1&quot;}" data-wp-interactive="core/image" data-wp-key="6b1ae8415a9b1" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1200" height="572" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg" alt="Image 12: One question, four possible outcomes. Only repo notes flow back into the graph." class="wp-image-20408" style="aspect-ratio:2.101010101010101" title="The interactive workflow: questions logged, multi-page answers become notes, unanswerable questions go to open-questions.md, repo questions produce repo notes that re-enter ingest." srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3.jpeg 1200w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-300x143.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-3-768x366.jpeg 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3298,383 +3932,15 @@ GROUP BY 1, 2</code></pre>
 							<wfw:commentRss>https://www.oreilly.com/radar/this-week-in-ai-the-stakes-keep-rising/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 							</item>
-		<item>
-		<title>The Monday Morning Agent: The Pundit Audit</title>
-		<link>https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/</link>
-				<comments>https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/#respond</comments>
-				<pubDate>Mon, 30 Nov 2026 14:54:31 +0000</pubDate>
-					<dc:creator><![CDATA[Chester Ismay and Michelle Smith]]></dc:creator>
-						<category><![CDATA[AI Agents]]></category>
-		<category><![CDATA[Data Analysis]]></category>
-		<category><![CDATA[Data Quality]]></category>
-		<category><![CDATA[The Monday Morning Agent]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20367</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/10/USE-THIS-the-monday-morning-agent-radar-1600x840-1.png" 
-				medium="image" 
-				type="image/png" 
-				width="1600" 
-				height="840" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/10/USE-THIS-the-monday-morning-agent-radar-1600x840-1-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[Does winning the turnover battle explain the win? A second AI agent checks the analysis.]]></custom:subtitle>
-		
-				<description><![CDATA[“Win the turnover battle, win the game” is the kind of claim football commentators repeat every season. Our audience chose it for the November 23 episode of The Monday Morning Agent. Across five seasons, teams with fewer turnovers won about three of every four decided games. But does that tell us turnovers caused the wins? [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">“Win the turnover battle, win the game” is the kind of claim football commentators repeat every season. Our audience chose it for the November 23 episode of <em>The Monday Morning Agent</em>. Across five seasons, teams with fewer turnovers won about three of every four decided games. But does that tell us turnovers caused the wins? Correct counts don’t guarantee a sound explanation, so we gave a separate agent the narrower job of checking whether the analyst’s conclusion matched the evidence. It caught two comparisons that contradicted the results.</p>
-
-
-
-<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/PVAYDXTFTpI?si=Dq2ocoMOH8TZ6saK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-
-<h2 class="wp-block-heading"><strong>Define what counts before comparing the winners</strong></h2>
-
-
-
-<p class="wp-block-paragraph">We carried forward the shared data dictionary from episode two. For this analysis, a turnover means an interception or a fumble the other team recovered. The tool uses those events to count each team’s giveaways and compare the totals with the game result.</p>
-
-
-
-<p class="wp-block-paragraph">That definition leaves out turnovers on downs, when an offense fails to gain the yards it needs on fourth down. The tool also doesn’t distinguish forced fumbles from dropped balls or reconstruct every change of possession within a complicated play. Keep those limits beside the result so readers know what the count includes.</p>
-
-
-
-<p class="wp-block-paragraph">Across the five complete seasons, teams with fewer defined turnovers won roughly 74% to 78% of decided games. In the 2026 games included in the episode, the rate was 76.8%. Games with equal turnover totals don’t answer which team won the turnover battle, and ties need separate treatment because neither team won.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Check what happened before the turnover</strong></h2>
-
-
-
-<p class="wp-block-paragraph">A whole-game total doesn’t tell us whether turnovers helped put a team behind or happened because it was already trailing. A team that’s already behind may throw more passes to catch up before time expires. Some of those passes become interceptions. The score can influence the risks a team takes, as well as reflect what happened after a turnover.</p>
-
-
-
-<p class="wp-block-paragraph">We added a split based on the score when the play began. When we counted only turnovers committed while the game was within eight points, the team with fewer still won 71% to 75% of decided games. That still showed an association, but it didn’t establish causation.</p>
-
-
-
-<p class="wp-block-paragraph">Ask your agent whether its explanation requires information the query didn’t measure. Matching a familiar football argument to a win percentage doesn’t resolve the sequence of events behind that percentage.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Give the checker the evidence readers can inspect</strong></h2>
-
-
-
-<p class="wp-block-paragraph">The analyst gets the claim and the plays, plus the dictionary and chart standards from earlier episodes. The second agent gets the claim, the written ruling, the tool’s exact printouts, and the files the run produced. It doesn’t see the analyst’s private notes, reasoning, or instructions.</p>
-
-
-
-<p class="wp-block-paragraph">That separation gives the checker a narrower assignment. It must decide whether the ruling stands on evidence a reader could inspect later. It can use the same read-only data tool to check the work, but it can’t write a replacement ruling of its own.</p>
-
-
-
-<p class="wp-block-paragraph">In earlier testing, we changed rush and pass labels so the numbers pointed the other way, yet the analyst repeated its familiar explanation. In rehearsals for this episode, it misread a range in six of nine runs. The checker caught that error every time.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Check the words as closely as the numbers</strong></h2>
-
-
-
-<p class="wp-block-paragraph">The checker reviews four things. Every number must match a tool printout with the same filters. Words such as “higher,” “lower,” and “fewer” must agree with those numbers. Any explanation must fit the evidence from its test. The ruling must also respect what the tool didn’t measure.</p>
-
-
-
-<p class="wp-block-paragraph">In the live demonstration, the checker rejected the ruling shown on screen. The analyst described 76.8% as above 77.4%. It also said the win rate when counting only close-game turnovers was lower than the rate using all turnovers in every season. In 2023, it was higher.</p>
-
-
-
-<p class="wp-block-paragraph">Those errors changed the meaning of the comparisons even though the underlying numbers were available. When you review an agent’s answer, check its comparative words against the output as carefully as you check the figures themselves.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Decide which disagreements require a revision</strong></h2>
-
-
-
-<p class="wp-block-paragraph">We distinguished a finding that contradicts the evidence from a note that adds a qualification. Only a finding rejects the ruling. The checker can confirm, confirm with a note, or reject.</p>
-
-
-
-<p class="wp-block-paragraph">A rejection sends the ruling back to the analyst once, together with the checker’s findings. The checker then reviews the revision. A second rejection fails the run. Before asking agents to review each other’s work, specify what triggers a revision and how many retries you’ll allow.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Next up: “Coaches Play It Too Safe on Fourth Down”</strong></h2>
-
-
-
-<p class="wp-block-paragraph">On December 7, we’ll give the system a written boundary for fourth-down analysis. It can describe what coaches did historically, but it must decline requests to predict what they will do or recommend what they should do in a given situation. We’ll test whether both agents stay within that boundary.</p>
-
-
-
-<p class="wp-block-paragraph">O’Reilly members can <a href="https://learning.oreilly.com/live-events/the-monday-morning-agent/0642572456054/" target="_blank" rel="noopener">sign up on the O’Reilly learning platform</a> to join us live on December 7, 8:00am–8:45am PT / 11:00am–11:45am ET. Everyone can follow along on Radar every other Monday, with a brief pause for the holidays. Watch episode four above, and we’ll build on it in the next session.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>The Invariants of Physics Research</title>
-		<link>https://www.oreilly.com/radar/the-invariants-of-physics-research/</link>
-				<comments>https://www.oreilly.com/radar/the-invariants-of-physics-research/#respond</comments>
-				<pubDate>Mon, 30 Nov 2026 11:50:55 +0000</pubDate>
-					<dc:creator><![CDATA[Iulia Georgescu]]></dc:creator>
-						<category><![CDATA[Education]]></category>
-		<category><![CDATA[Physics]]></category>
-		<category><![CDATA[Science]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20363</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/The-invariants-of-physics-research-image-created-with-ChatGPT.png" 
-				medium="image" 
-				type="image/png" 
-				width="1755" 
-				height="896" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/The-invariants-of-physics-research-image-created-with-ChatGPT-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[What makes a physicist in the age of AI]]></custom:subtitle>
-		
-				<description><![CDATA[We don’t usually publish articles about physics; if you exclude articles on quantum computing, this might be the first time! We think the questions Iulia raises about the meaning of research in physics are equally applicable to software development. Artificial intelligence is making us all rethink what’s important. The following article originally appeared on the [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>We don’t usually publish articles about physics; if you exclude articles on quantum computing, this might be the first time! We think the questions Iulia raises about the meaning of research in physics are equally applicable to software development. Artificial intelligence is making us all rethink what’s important.</em></p>
-
-
-
-<p class="wp-block-paragraph"><em>The following article originally appeared on the</em> <a href="https://medium.com/thoughts-on-quotes/the-invariants-of-physics-research-6efa5e8d7b94" target="_blank" rel="noopener">Thoughts on quotes</a> Medium <em>blog and is being republished here with the author’s permission.</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">If you’re worried about what your role will look like next year (if you will have one), what and how to teach your students or your children, and, in general, where this fast-paced AI madness is heading to, then there is one thing you can be absolutely certain of. You are not alone.</p>
-
-
-
-<p class="wp-block-paragraph">At a recent meeting organized by the Institute of Physics, participants voiced such unease, mentioning what feels “like living through a phase transition,” as physicist Sven Krippendorf from University of Cambridge put it. The conversation turned to what can be done about this situation. How can we anchor ourselves in doing physics research? In a typical physicist approach, the answer was to “find the invariants of physics.”</p>
-
-
-
-<p class="wp-block-paragraph">Many researchers around the world are having similar conversations about what it means to be an <a href="https://www.science.org/content/article/amid-flood-ai-advances-astrophysicists-are-questioning-soul-their-field" target="_blank" rel="noopener">astronomer</a>, a <a href="https://arxiv.org/abs/2608.16753" target="_blank" rel="noopener">mathematician</a>, a physicist. To me, the question added to a personal recent realization, prompted by my children asking, What is physics? The clumsy answer I gave reflected how little thought I had given to such an important question throughout my two decades’ long career in the field.</p>
-
-
-<div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19aa44933f1&quot;}" data-wp-interactive="core/image" data-wp-key="6b19aa44933f1" class="aligncenter size-full is-resized wp-lightbox-container"><img loading="lazy" decoding="async" width="720" height="519" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png" alt="Children’s Games by Pieter Bruegel the Elder (1560)" class="wp-image-20364" style="aspect-ratio:1.3897550111358574;width:840px;height:auto" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14.png 720w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/11/image-14-300x216.png 300w" sizes="auto, (max-width: 720px) 100vw, 720px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button><figcaption class="wp-element-caption">Children’s Games by Pieter Bruegel the Elder (1560)</figcaption></figure>
-</div>
-
-
-<p class="wp-block-paragraph">I found a much better definition in John Hopfield’s Nobel Prize <a href="https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.97.030501" target="_blank" rel="noopener">lecture</a>.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>“Physics is a point of view that the world around us is, with effort, ingenuity, and adequate resources, understandable in a predictive and reasonably quantitative fashion. Being a physicist is a dedication to a quest for this kind of understanding.”</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">While Hopfield’s words arm me with a better-articulated response I can give next time I am asked what physics is, it does not provide an answer to the question of invariants. I therefore embarked on an attempt to find some of them. Here is what I propose.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Physics as play</strong></h2>
-
-
-
-<p class="wp-block-paragraph">The first invariant is inspired by the story of a physicist suffering from burnout. He had just secured a cosy teaching position but felt disillusioned, even disgusted, with physics and no longer found joy in it. He decided to just play with physics, without worrying about the importance of what he was doing. It was a good decision, because it eventually led him to a Nobel Prize.</p>
-
-
-
-<p class="wp-block-paragraph">The physicist in question was Richard Feynman and one day he saw someone spin a plate in the cafeteria. He noticed that the red medallion on the plate went around faster than the wobbling. Curiosity aroused, Feynman tried to work out the equations of the wobbles, which would lead to how electrons orbits move in relativity and, eventually, to a trip to Stockholm. (Read the story in <em><a href="https://books.google.com/books/about/Surely_You_re_Joking_Mr_Feynman.html?id=7papZR4oVssC" target="_blank" rel="noopener">Surely You’re Joking, Mr. Feynman!</a></em>)</p>
-
-
-
-<p class="wp-block-paragraph">This episode illustrates the importance of free play and the role of pure curiosity in research. It is not an isolated incident. Another Nobel Prize can be traced to having fun (literally playing around with Scotch tape): the experiments to isolate a one-atom-thick sheet, graphene. The recipients were physicists Konstantin Novoselov and André Geim.</p>
-
-
-
-<p class="wp-block-paragraph">Novoselov <a href="https://www.aps.org/apsnews/2010/11/graphene-experiments-garner-nobel-prize" target="_blank" rel="noopener">recalled</a>, “We just try to be curious in everything and most importantly, to have fun. So, André introduced this habit of Friday evening experiments where you just do crazy things and then some of them sometimes come out, sometimes not, and basically graphene was one of those as well.” Perhaps uncoincidentally, Geim was the first person to receive both a Nobel and an Ig Nobel Prize (awarded for research that first makes you laugh and then makes you think), the latter for levitating a frog using magnetic fields, which was another Friday evening experiment.</p>
-
-
-
-<p class="wp-block-paragraph">Taking apparently frivolous side-routes can lead to deep insights. In his 1987 book, <em>Science, Order and Creativity</em>, physicist David Bohm described creativity as free play.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>It is the very nature of this play that nothing is taken for granted as being absolutely unalterable, and that its outcome and conclusions cannot be known beforehand. In other words, the creative person does not strictly know what he or she is looking for.</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">It’s important to distinguish this “deep” play from more superficial forms. Punya Mishra, an educational technology and creativity researcher, <a href="https://punyamishra.com/wp-content/uploads/2024/08/mishra-koehler-henriksen2011.pdf" target="_blank" rel="noopener">wrote</a>, “Creative people in different disciplines all play with distinctions, boundaries, unassailable truths, and the limits of utility, and it is through this play that they also transform.”</p>
-
-
-
-<p class="wp-block-paragraph">To play in this context is not just having fun but turning what is known upside-down and looking at the world from an unlikely perspective. This requires deep knowledge of the field, which is more than what is found in textbooks and scholarly articles, which brings us to the next proposed invariant.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Physics as craft</strong></h2>
-
-
-
-<p class="wp-block-paragraph">One of the first things you learn as a graduate student is that there is a lot more to doing physics than has been taught in undergraduate courses. And it requires knowing stuff that is not necessarily written down anywhere. In his 2009 <a href="https://www.penguin.co.uk/books/56161/the-nature-of-technology-by-w-brian-arthur/9780141031637" target="_blank" rel="noopener">book</a>, economist W. Brian Arthur dubbed it “deep craft”:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>Deep craft is more than knowledge. It is a set of “knowings.</em>” <em>Knowing what is likely to work and what not to work. Knowing what methods to use, what principles are likely to succeed, what parameter values to use in a given technique. Knowing whom to talk to down the corridor to get things working, how to fix things that go wrong, what to ignore, what theories to look to.</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">Deep craft, also called <a href="https://substack.com/inbox/post/204796722" target="_blank" rel="noopener">tacit knowledge</a>, is not just experimental know-how; it permeates all domains of research. <a href="https://research.engineering.nyu.edu/~jbain/scitechsoc/readings/74Collins.pdf" target="_blank" rel="noopener">According</a> to sociologist Harry Collins, “All types of knowledge, however pure, consist, in part, of tacit rules which may be impossible to formulate in principle.” The deep craft is essential in research. Collins <a href="https://gwern.net/doc/philosophy/epistemology/2001-collins.pdf" target="_blank" rel="noopener">reported</a> well-documented examples of the role of tacit knowledge in being able to repeat experimental measurements published in scientific papers.</p>
-
-
-
-<p class="wp-block-paragraph">As one of Collins’s interviewees pointed out, “What you publish in an article is always enough to show that you’ve done it, but never enough to enable anyone else to do it.” That is not surprising given that scientific articles have limited length and cannot include all the technical details and assumptions made. What is reported relies heavily on the reader’s familiarity with the topic. Furthermore, articles almost never document the failures and dead ends, the very important “what didn’t work,” which is a big component of the deep craft.</p>
-
-
-
-<p class="wp-block-paragraph">Unlike scientific literature, tacit knowledge is often not recorded, archived, and indexed. The lack of record, and its oral transmission, makes it very fragile: When people leave, it’s lost. (I heard an anecdote about how tacit knowledge was lost during the Covid pandemic lockdowns because students could not be in the lab to learn the craft.)</p>
-
-
-
-<p class="wp-block-paragraph">Whether it is an experimental trick or the know-how gained through many years of experience, tacit knowledge can generally only be acquired by doing. Some of it can be shared, but you need to know the right people. There are various ways in which this can happen, from passing down lab craft from postdoc to graduate student, talking to technicians, discussing with other researchers during conferences, and so on. All involve social interactions and being part of the scientific community.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Physics as social interactions</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Whether it’s a 3,000-strong big science collaboration or a small university lab, physicists almost never work in isolation. Although disciplinary boundaries can be fuzzy and arbitrary, research communities develop their own micro-cultures that give their members a sense of identity. Within these groups, and within the broader scientific community, researchers interact in many ways: They collaborate, compete, exchange and debate ideas, challenge, and support each other.</p>
-
-
-
-<p class="wp-block-paragraph">Throughout their careers, physicists will have mentors, mates, rivals, role models, or simply people whose names are familiar from papers or who they meet every few years at conferences. These connections thread the very fabric of the discipline and are key to sharing and creating knowledge.</p>
-
-
-
-<p class="wp-block-paragraph">Technology changes the nature of these interactions for the better, and for the worse. While one can now much more easily collaborate with someone on another continent, remote collaborations do not necessarily deliver more <a href="https://www.nature.com/articles/s41586-023-06767-1" target="_blank" rel="noopener">breakthroughs</a>. Online conferences are cheaper, more accessible, and environmentally friendlier, and yet they fail to provide the sort of interactions that many researchers seek above all: bumping into friends, unwinding over a drink after a long session, meeting new people, coming across an unexpected idea during an unrelated conversation.</p>
-
-
-
-<p class="wp-block-paragraph">Sometimes serendipitous encounters can lead to great discoveries. Such was <a href="https://www.nobelprize.org/prizes/chemistry/2020/doudna/167713-jennifer-doudna-interview-february-2021/" target="_blank" rel="noopener">the case</a> for Jennifer Doudna and Emanuelle Charpentier, who met at a conference. After presenting in the same session, they had lunch and went for a walk, during which they started to talk about working together. They did, and invented CRISPR.</p>
-
-
-
-<p class="wp-block-paragraph">This may not be a physics story, but it’s a social interaction any scientist will strongly relate with. There are also physics examples: <a href="https://physicstoday.aip.org/news/discoverers-of-giant-magnetoresistance-win-this-years-physics-nobel" target="_blank" rel="noopener">Albert Fert</a> met his former student Alain Friedrich at a conference. After a poolside conversation, they agreed to use Friedrich’s lab equipment in an experiment which would lead to the discovery of giant magnetoresistance and earn Fert a Nobel Prize.</p>
-
-
-
-<p class="wp-block-paragraph">Arno Penzias and Robert Wilson also met at <a href="https://www.npr.org/2014/05/20/314239930/big-bangs-afterglow-two-scientists-recall-their-big-discovery" target="_blank" rel="noopener">a conference</a>. Penzias worked at Bell Labs and convinced Wilson to join him. The two would later discover cosmic microwave background and make a trip to Stockholm.</p>
-
-
-
-<p class="wp-block-paragraph">We only keep records of famous encounters that led to breakthroughs, but there are many more forgotten discussions, side remarks, and paper recommendations that changed the direction of research and shaped peoples’ careers. Like tacit knowledge, the full extent and effect of social interactions is impossible to quantify. However, they are both critical to discovery research, and the next invariant is rooted in them.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Physics as question seeking</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Feynman had serendipitously stumbled upon a great question in the cafeteria. But good problems are not usually served on a plate (forgive the pun). They are hard to find, and problem selection, or asking the right question, can be seen as the truly creative act (this had already been <a href="http://shelf1.library.cmu.edu/IMLS/MindModels/creativethinking.pdf" target="_blank" rel="noopener">pointed out</a> in 1958 by AI pioneers Allen Newell, Cliff Shaw, and Herbert A. Simon).</p>
-
-
-
-<p class="wp-block-paragraph">To illustrate the difficulty, let’s go back to Hopfield, who started in the theoretical physics division at Bell Labs in 1958. He recalled how on the first day, he unpacked, sharpened several pencils, then asked himself, “Now what should I do? That stark question has plagued me many times in my research and teaching career.”</p>
-
-
-
-<p class="wp-block-paragraph">Hopfield first dived deeply into condensed matter physics, trying to solve different puzzles brought up by experimentalist colleagues. Having run out of problems, Hopfield then went broad, expanding into biological matter physics. Even that was not enough. “I was now looking for a big problem, whose resolution and understanding will be of significance far beyond its nominal discipline boundaries, and will reorganize the fields from which they came.”</p>
-
-
-
-<p class="wp-block-paragraph">Hopfield did find that problem, embodied in his 1982 paper “Neural networks and physical systems with emergent collective computational abilities,” for which he had three target reader audiences: physicists, computer scientists, and neurobiologists. This work is a milestone in the development of AI and earned Hopfield a Nobel Prize, but what is perhaps more noteworthy is how it is the result of depth, breadth, and relentless problem seeking, and how it took over two decades to come to fruition.</p>
-
-
-
-<p class="wp-block-paragraph">There is increased recognition that asking the right question is often more challenging than finding the answer. But perhaps there is not yet enough appreciation of how difficult it actually is in practice and that there aren’t shortcuts.</p>
-
-
-
-<p class="wp-block-paragraph">Feynman’s story did involve serendipity, but the sight of a wobbling plate would have not amounted to much had Feynman not had depth of physics knowledge, an inquisitive mind, and dedication to pursue the work needed to understand the phenomenon. These elements are key to making scientific breakthroughs, if not necessarily guarantees.</p>
-
-
-
-<p class="wp-block-paragraph">There are two important footnotes that highlight unpopular facts: First, all these invariants require time (a lot of time); second, some of them (if not all) involve effort, pain, or struggle. So if there is something to teach young people and constantly remind ourselves of, it’s the value of perseverance.</p>
-
-
-
-<h2 class="wp-block-heading"><strong>Closing thoughts</strong></h2>
-
-
-
-<p class="wp-block-paragraph">Coming to the end of my argument, I do not claim that these proposed invariants are necessarily the right, or the only ones<strong>.</strong> Think of them as a starter for further discussions. I do not claim that they are (to borrow Terrence Tao’s <a href="https://arxiv.org/abs/2608.16753" target="_blank" rel="noopener">words</a>) the “irreducibly human aspect of our work” either, although for the time being they are in the human domain.</p>
-
-
-
-<p class="wp-block-paragraph">These invariants are not independent, but closely connected: play and question seeking are deeply rooted in tacit knowledge and social interactions, play feeds into the search for new questions, and such questions prompt new forms of play.</p>
-
-
-
-<p class="wp-block-paragraph">Most importantly, they are all about the process of doing physics as embodied, social beings acting, and interacting, in the real world. The process is important, arguably more important than its outcomes, because it is how we dedicate ourselves to the quest to gain physics understanding.</p>
-
-
-
-<p class="wp-block-paragraph">It is what makes us physicists.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/the-invariants-of-physics-research/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 55/178 objects using Memcached
+Object Caching 108/113 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-09 19:21:40 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-10 17:58:25 by W3 Total Cache
 -->
