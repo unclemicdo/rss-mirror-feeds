@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Mon, 14 Dec 2026 18:09:11 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 17:01:43 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,188 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Your AI Policy Isn’t Governance (Yet)</title>
+		<link>https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/</link>
+				<comments>https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/#respond</comments>
+				<pubDate>Tue, 15 Dec 2026 17:01:20 +0000</pubDate>
+					<dc:creator><![CDATA[Kord Davis]]></dc:creator>
+						<category><![CDATA[AI Ethics]]></category>
+		<category><![CDATA[AI Governance]]></category>
+		<category><![CDATA[Governance]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20533</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Your-AI-policy-isnt-governance-yet-image-created-with-Adobe-Firefly.png" 
+				medium="image" 
+				type="image/png" 
+				width="1280" 
+				height="720" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Your-AI-policy-isnt-governance-yet-image-created-with-Adobe-Firefly-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+		
+				<description><![CDATA[Most organizations now have an AI policy. Very few have changed how decisions actually get made. The pattern is familiar. A working group meets for a few months. Legal reviews the draft. Leadership approves it, someone announces it in an all-hands, and the document lands on the intranet. Then Monday arrives, and a product manager [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Most organizations now have an AI policy. Very few have changed how decisions actually get made.</p>
+
+
+
+<p class="wp-block-paragraph">The pattern is familiar. A working group meets for a few months. Legal reviews the draft. Leadership approves it, someone announces it in an all-hands, and the document lands on the intranet. Then Monday arrives, and a product manager wants to try a new model on customer support tickets, an analyst wants to paste a spreadsheet into a chatbot, and a team lead wonders whether the vendor’s “AI-powered” feature counts as AI under the policy at all.</p>
+
+
+
+<p class="wp-block-paragraph">None of them opens the policy. If they did, it probably wouldn’t answer their question. The policy says to protect sensitive data, use AI responsibly, and keep a human in the loop. Nobody disagrees with any of that. The trouble is that none of it tells you what to do on Monday.</p>
+
+
+
+<p class="wp-block-paragraph">Rules don’t exist so we can have rules. The point is to change practice. Measured that way, most AI governance hasn’t started yet.</p>
+
+
+
+<h2 class="wp-block-heading">No rule applies itself</h2>
+
+
+
+<p class="wp-block-paragraph">It’s tempting to treat this as a precision problem. If the policy were clearer, more specific, better organized, people would follow it. So the next version gets longer, adds definitions, and grows an appendix of approved tools.</p>
+
+
+
+<p class="wp-block-paragraph">It doesn’t help, and there’s a good reason why. Every rule has to be interpreted the moment a real situation shows up. Is this use case “high risk”? Does a customer’s first name count as personal data? Is a summary of a confidential document still confidential? You can write another rule to answer each question, but that rule will need interpreting too.</p>
+
+
+
+<p class="wp-block-paragraph">The philosopher Ludwig Wittgenstein spent years on exactly this problem. His conclusion was that the chain of interpretation never ends on paper. It ends in practice: in what a group of people actually does, over and over, until a shared sense of “this is how we handle that” takes hold. Rules point the way, but practice is what actually walks it.</p>
+
+
+
+<p class="wp-block-paragraph">His favorite example was the word “game.” Try to define it and you’ll come up short. Board games, card games, ball games, solitaire, a kid bouncing a ball off a wall: some have winners and some don’t, some take skill and some are pure luck. No single feature runs through all of them. What they share instead is what Wittgenstein called a family resemblance: a web of overlapping similarities, the way a family shares a nose here and a laugh there without any one trait belonging to everyone. And yet nobody is confused about what counts as a game. We learn what games are by playing them.</p>
+
+
+
+<p class="wp-block-paragraph">The words that carry most AI policies work the same way. “Fair,” “harmful,” “sensitive,” “appropriate,” “responsible”: none of them comes with a definition you can check a real situation against. Their meaning lives in how they’re used, in the examples people point to and the calls they’ve seen made. Wittgenstein’s shorthand was that <em>meaning</em> is <em>use</em>. A policy written with these words doesn’t define behavior. It names a family, and only practice teaches people who belongs in it.</p>
+
+
+
+<p class="wp-block-paragraph">That’s why better-written policies won’t close the gap. Governance has to build the practice, not just publish the rules.</p>
+
+
+
+<h2 class="wp-block-heading">The AI labs learned this first</h2>
+
+
+
+<p class="wp-block-paragraph">There’s an irony here. The companies building AI models ran into the same problem, and they’ve been moving in the same direction.</p>
+
+
+
+<p class="wp-block-paragraph">Early approaches to making models behave well leaned heavily on rules: lists of things the system should never say or do. Rules are easy to audit, but they break in exactly the situations nobody anticipated, which turn out to be most of the interesting ones. So the field has shifted toward something closer to cultivating judgment: a smaller set of principles, many worked examples, and a lot of practice on hard cases.</p>
+
+
+
+<p class="wp-block-paragraph">That shift comes with real trade-offs. Judgment is harder to inspect than a rulebook, and it can fail in ways that are hard to predict. But the people closest to the technology have concluded that rules alone can’t carry the load. Organizations governing their own use of AI shouldn’t expect a document to do better.</p>
+
+
+
+<h2 class="wp-block-heading">What building practice looks like</h2>
+
+
+
+<p class="wp-block-paragraph">This year I helped facilitate a large public-sector change program built around a new financial system. The system was a real challenge. But the deeper issue was what it did to practice: It changed, and in places disrupted, how departments actually did their work. Habits, handoffs and judgment calls that had worked for years didn’t map cleanly onto the new tools, and no configuration document could settle that. The people doing the work had to rebuild their practice together. The organizations that get AI governance right will do the same thing through a handful of plain habits.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Pair every rule with cases.</strong> Law already works this way: statutes plus case law. A policy that prohibits sharing sensitive data with external AI tools becomes useful when it comes with 10 real examples, including two or three where reasonable people disagreed and how the disagreement was settled. In the program I mentioned, one of the most productive exercises asked people to write the single instruction they wished had existed before a testing step, and where a colleague would actually encounter it. The answers were cases: specific, local, and immediately reusable.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Make interpretation visible.</strong> When someone makes a tricky call, write down what they decided and why somewhere others can find it. We did this with a simple weekly field log. Each person spent five minutes answering three questions: What did I try? What happened? What would I do differently? An AI model synthesized the entries into a short weekly digest the whole group could see. Over a few months, those entries became a record of how the work was actually changing as well as the raw material for a practical guide that other departments could use.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Build a place for the question.</strong> People need a low-friction way to ask, “Is this okay?” before they act. That might be a channel, a short weekly review, or a named person. In our program it was a standing weekly call where program leaders heard what the field log was surfacing and adjusted. It was a feedback loop between what people were experiencing and how the program responded. If asking is harder than guessing, people will guess.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Name an owner for the gray areas.</strong> Every policy runs out eventually. When it does, someone has to own the call and the escalation path has to be clear. One of the clearest signals our field log picked up was uncertainty about who signed off on what. The process was documented but the ownership, in practice, wasn’t. Left alone, hard decisions get made quietly, inconsistently, or not at all.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Test on scenarios, not paperwork.</strong> Instead of asking whether the policy covers a situation, run real scenarios through it with the people who’ll face them and with the AI systems themselves. What actually happens is the only measure that matters.</p>
+
+
+
+<p class="wp-block-paragraph">None of it was frictionless. Participation dipped when workloads peaked, and there were weeks when we suspected people were telling us what they thought we wanted to hear. That’s data too. You can’t mandate practice any more than you can codify judgment. You can only make it easier to do and visible when it happens. </p>
+
+
+
+<p class="wp-block-paragraph">None of this is exotic. It’s how good teams already handle safety, security, and editorial standards. AI governance just hasn’t caught up.</p>
+
+
+
+<h2 class="wp-block-heading">Where to start</h2>
+
+
+
+<p class="wp-block-paragraph">You don’t need a new framework. You need a few weeks of deliberate practice.</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Collect ten real cases.</strong> Ask teams what AI decisions they’ve actually faced in the last month. Pick ten, including a few messy ones. </li>
+
+
+
+<li><strong>Work through them together.</strong> Put the people who made those calls in a room with whoever owns the policy. Decide what the right answer was and why. Write it down. </li>
+
+
+
+<li><strong>Publish the cases next to the policy.</strong> Short, plain, searchable. Update them as new cases come in. </li>
+
+
+
+<li><strong>Open the question channel.</strong> Make it easy to ask before acting, and make sure someone answers within a day. </li>
+
+
+
+<li><strong>Name the owners.</strong> Decide who makes the call when the policy runs out, and tell everyone. </li>
+
+
+
+<li><strong>Review in 90 days.</strong> Look at the questions people asked and the calls that got made. Revise the policy to match what you learned.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">At the end of 90 days you’ll have something most organizations don’t: a policy that people actually use because it reflects how they actually work.</p>
+
+
+
+<h2 class="wp-block-heading">Winging it well</h2>
+
+
+
+<p class="wp-block-paragraph">Nobody has AI governance figured out. Not the regulators, not the vendors, and not the labs building the models. Fourteen years after I wrote about the ethics of big data, we’re still working out how to align what organizations do with what they say they value. AI just raised the stakes and the speed.</p>
+
+
+
+<p class="wp-block-paragraph">That isn’t a reason for despair; it’s a reason to stop pretending a document can settle questions that only practice can answer. We are all, to some degree, winging it. The goal is to wing it well, out loud, and in good company.</p>
+
+
+
+<p class="wp-block-paragraph">Your AI policy is a starting point. Governance is what your people do with it next.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>The Monday Morning Agent: Too Safe on Fourth Down?</title>
 		<link>https://www.oreilly.com/radar/the-monday-morning-agent-too-safe-on-fourth-down/</link>
 				<comments>https://www.oreilly.com/radar/the-monday-morning-agent-too-safe-on-fourth-down/#respond</comments>
@@ -549,7 +731,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2031049b824&quot;}" data-wp-interactive="core/image" data-wp-key="6b2031049b824" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png" alt="Your agent environment" class="wp-image-20516" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e6d93&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e6d93" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png" alt="Your agent environment" class="wp-image-20516" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -594,7 +776,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2031049c162&quot;}" data-wp-interactive="core/image" data-wp-key="6b2031049c162" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png" alt="Why agent configuration rots" class="wp-image-20517" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e751c&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e751c" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png" alt="Why agent configuration rots" class="wp-image-20517" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -627,7 +809,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2031049c8ab&quot;}" data-wp-interactive="core/image" data-wp-key="6b2031049c8ab" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg" alt="What the research actually found" class="wp-image-20518" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e7b9b&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e7b9b" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg" alt="What the research actually found" class="wp-image-20518" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -680,7 +862,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2031049d16f&quot;}" data-wp-interactive="core/image" data-wp-key="6b2031049d16f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg" alt="What a context file is for" class="wp-image-20520" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e8334&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e8334" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg" alt="What a context file is for" class="wp-image-20520" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -705,7 +887,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2031049d87a&quot;}" data-wp-interactive="core/image" data-wp-key="6b2031049d87a" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg" alt="Two things called doctor" class="wp-image-20521" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e8916&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e8916" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg" alt="Two things called doctor" class="wp-image-20521" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -758,7 +940,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2031049e1c4&quot;}" data-wp-interactive="core/image" data-wp-key="6b2031049e1c4" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg" alt="Audit on a cadence, then test removal" class="wp-image-20523" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e90f8&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e90f8" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg" alt="Audit on a cadence, then test removal" class="wp-image-20523" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2244,7 +2426,7 @@ https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b203104d08bb&quot;}" data-wp-interactive="core/image" data-wp-key="6b203104d08bb" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2172782173f&quot;}" data-wp-interactive="core/image" data-wp-key="6b2172782173f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2724,7 +2906,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b203104d5bfd&quot;}" data-wp-interactive="core/image" data-wp-key="6b203104d5bfd" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2172782624d&quot;}" data-wp-interactive="core/image" data-wp-key="6b2172782624d" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2938,279 +3120,15 @@ GROUP BY 1, 2</code></pre>
 							<wfw:commentRss>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 							</item>
-		<item>
-		<title>Beyond the Book: Mapping Experiences, Third Edition</title>
-		<link>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/</link>
-				<comments>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/#respond</comments>
-				<pubDate>Wed, 02 Dec 2026 17:13:42 +0000</pubDate>
-					<dc:creator><![CDATA[David Michelson]]></dc:creator>
-						<category><![CDATA[Beyond the Book]]></category>
-		<category><![CDATA[Collaboration]]></category>
-		<category><![CDATA[Customer Experience]]></category>
-		<category><![CDATA[Design Process]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20415</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy.png" 
-				medium="image" 
-				type="image/png" 
-				width="1600" 
-				height="840" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-				<custom:subtitle><![CDATA[Author Jim Kalbach on using experience maps to align teams and put customer needs first]]></custom:subtitle>
-		
-				<description><![CDATA[Customer journey maps give teams a shared view of problems they need to solve, and Jim Kalbach wrote the book on planning, creating, and using them. Mapping Experiences has just been rereleased in an updated third edition, so Jim sat down with host Vicki Reyzelman on Beyond the Book to talk about what’s changed and [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Customer journey maps give teams a shared view of problems they need to solve, and Jim Kalbach wrote the book on planning, creating, and using them. <em>Mapping Experiences</em> has just been rereleased in an updated third edition, so Jim sat down with host Vicki Reyzelman on <em>Beyond the Book</em> to talk about what’s changed and how to put mapping methods to work. Through examples from healthcare and event planning, Jim shows how short exercises, including dot voting, help teams set priorities. He and Vicki also discuss how maps can help you decide which tasks AI agents should handle and what customers need when technology acts on their behalf. Watch it now.</p>
-
-
-
-<iframe loading="lazy" width="800" height="450" src="https://www.youtube.com/embed/p7615tsYXD4?si=c3Nc4zg-osHk18I1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-
-<h2 class="wp-block-heading">From Jim Kalbach’s <em>Mapping Experiences</em>, third edition</h2>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>Go deeper with this excerpt from the introduction of</em> Mapping Experiences<em>. Members can</em> <em><a href="https://learning.oreilly.com/library/view/mapping-experiences-3rd/0642572266486/" target="_blank" rel="noopener">read the full book on the O’Reilly learning platform</a>. Not a member? Sign up for a free trial or buy the book today.</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">It’s not the map. It’s the mapping.</p>
-
-
-
-<p class="wp-block-paragraph">A lot has changed since I wrote the first edition of <em>Mapping Experiences</em> in 2016. Back then, the question was: what is an experience map and how do I create one? By the time the second edition was published in 2020, I’d started getting more questions about what to do with the map when it’s finished and incorporated more about the necessary follow-through.</p>
-
-
-
-<p class="wp-block-paragraph">This third edition goes one step further. It uses maps as a centripetal force for conversation and collaboration, showing that the process of mapping is just as important as the map itself.</p>
-
-
-
-<p class="wp-block-paragraph">Some practitioners argue that journey mapping is dead. They say static maps built for workshops can’t keep pace with real-time data and AI-driven personalization. This critique, however, confuses the artifact with the activity.</p>
-
-
-
-<p class="wp-block-paragraph">The problem stems from treating maps as deliverables rather than catalysts for ongoing dialogue. Those decorative “wall maps” with butterflies and unicorns never had a chance to be strategic tools. They failed because no one facilitated conversations around them. They were documentation, not dialogue to challenge assumptions, foster healthy debate, drive decisions, and sustain team alignment.</p>
-
-
-
-<p class="wp-block-paragraph">Critics also tend to narrow their focus too much, typically taking aim specifically at customer journey maps. This is just one type of diagram. My scope for mapping experiences includes far more than maps of a current customer experience. For example:</p>
-
-
-
-<ul class="wp-block-list">
-<li>&nbsp;&nbsp;&nbsp;&nbsp;Service blueprints connect frontstage and backstage operations.</li>
-
-
-
-<li>&nbsp;&nbsp;&nbsp;&nbsp;Job maps show what people are trying to accomplish.</li>
-
-
-
-<li>&nbsp;&nbsp;&nbsp;&nbsp;Mental model diagrams reveal how people think.</li>
-
-
-
-<li>&nbsp;&nbsp;&nbsp;&nbsp;Day-in-the-life diagrams capture broader contexts.</li>
-
-
-
-<li>&nbsp;&nbsp;&nbsp;&nbsp;Ecosystem models show relationships among stakeholders.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Each type of map serves a unique purpose and has its own sources of information beyond just customer data. Chapter 4 reviews the full range of options in more detail.</p>
-
-
-
-<p class="wp-block-paragraph">Organizations absolutely need the real-time visibility into customer experience that journey management platforms provide. Chapter 10 is devoted entirely to this evolution. But platforms solve for data integration and visibility, not organizational alignment or fostering a broader culture of customer centricity.</p>
-
-
-
-<p class="wp-block-paragraph">Mapping experiences focuses on the very real human challenge of interpreting all the available data and facilitating team conversations. It’s about helping teams move from “we see the problem” to “we’re aligned on the solution.”</p>
-
-
-
-<p class="wp-block-paragraph">The critics who say, “We need prescriptive, not descriptive” miss a fundamental truth: prescription without shared understanding leads to misalignment. AI can optimize journeys at scale, but it can’t create the moment when a cross-functional team collectively recognizes how its silos create customer pain.</p>
-
-
-
-<p class="wp-block-paragraph">That shared recognition is a differentiator. When AI can handle routine interactions, your competitive advantage lies in your organization’s collective ability to understand and respond to complex human needs. Mapping is part of the equation for building that capability. In my experience, mapping is one of the most frequently cited methods that demonstrates customer centricity, along with creating personas.</p>
-
-
-
-<p class="wp-block-paragraph">This book is about building collaborative sensemaking capability. All the real-time data in the world won’t truly get your teams aligned on what it means and what to do about it. You need to create a shared vision of reality, and you need to act on it.</p>
-
-
-
-<p class="wp-block-paragraph">You want a valid map, to be sure; it should be represented well and visually compelling. But it is of little value if you don’t activate it. The process matters as much as the artifact.</p>
-
-
-
-<h2 class="wp-block-heading">Customer Centricity Demands Better Collaboration</h2>
-
-
-
-<p class="wp-block-paragraph">A key addition to this third edition is the explicit inclusion of collaborative methods. At the end of Chapters 5–14, you’ll find instructions for techniques that are most compatible and most effective with mapping.</p>
-
-
-
-<p class="wp-block-paragraph">Customer centricity demands new ways of working. The customer’s experience crosses departmental lines. It doesn’t care about your org chart, your reporting structures, or your key performance indicators. A single customer journey might involve marketing, sales, service, operations, finance, IT, legal, and HR.</p>
-
-
-
-<p class="wp-block-paragraph">Yet while customer experience is inherently cross-functional, organizations are usually structured in silos. Journey management platforms can expose this tension by visualizing the end-to-end experience—but exposing the problem isn’t the same as solving it.</p>
-
-
-
-<p class="wp-block-paragraph">To become customer-centric, organizations must strive to work differently. They need the following:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Shared mental models across functions about what matters to customers</li>
-
-
-
-<li>Regular rhythms of collaboration that honor the cross-functional nature of customer experiences</li>
-
-
-
-<li>Facilitated conversations that surface conflicting priorities and build sustained alignment</li>
-
-
-
-<li>Trust and relationships that enable coordinated action despite siloed structures</li>
-
-
-
-<li>A common language for discussing customer needs that transcends departmental jargon</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Software platforms for journey management, discussed in Chapter 10, don’t provide these capabilities. The aspects of customer-centric organizations outlined here are instead cultivated through practice. Mapping, done as an ongoing collaborative exercise, is one way organizations can build customer centricity and align teams around the experience.</p>
-
-
-
-<p class="wp-block-paragraph">When marketing, operations, and IT get together to map a customer journey, they’re not just documenting an experience. They’re learning to see the world through the customer’s eyes and discovering how their individual actions create collective outcomes. And they’re building team connections that are fundamental when it comes to delivering and improving those experiences.</p>
-
-
-
-<p class="wp-block-paragraph">Modern AI-driven data platforms are powerful. But tools are only as effective as the people using them. If those people haven’t learned to work collaboratively across boundaries, the most sophisticated platform in the world won’t make you customer-centric.</p>
-
-
-
-<p class="wp-block-paragraph">Visual artifacts contribute to strategy making, outlined in Chapter 12. A job map, a mental model diagram, or an ecosystem visualization reveals patterns and opportunities that spreadsheets and reports obscure. After all, our growth plans are ultimately driven by customer action. Mapping supports the creation of customer-centered strategies and does so in a modern, open way that invites participation and creativity.</p>
-
-
-
-<h2 class="wp-block-heading">AI and Mapping</h2>
-
-
-
-<p class="wp-block-paragraph">AI is transforming how we create and analyze maps. Tools can now automatically generate draft journey maps from data, identify friction points, and surface patterns in minutes that would take humans hours to uncover. Organizations are moving from static maps to “living maps” that update continually based on real-time data.</p>
-
-
-
-<p class="wp-block-paragraph">But AI can’t replace the human judgment needed to navigate ambiguous situations. It also can’t replace empathy, ethical understanding, and imagination.</p>
-
-
-
-<p class="wp-block-paragraph">AI makes the human side of mapping more critical, not less. When every competitor has access to the same AI tools and real-time data, your competitive advantage lies in your organization’s collective ability to understand and respond to human needs in ways AI cannot.</p>
-
-
-
-<p class="wp-block-paragraph">Consider the speed at which AI enables execution. With AI, it’s now possible to go from idea to working software in hours, not weeks or months. Against this backdrop, the human side of the organization needs even more attention. Sustaining healthy, cohesive teams requires regular collaborative activities that maintain alignment and shared understanding.</p>
-
-
-
-<p class="wp-block-paragraph">But speed also changes what we can focus on. When execution time approaches zero, teams can be more strategic and visionary. They can focus more deeply on customer needs rather than getting mired in implementation details. AI-driven workflows and agents should give us more time to be more human. In this sense, mapping becomes even more strategic and critical in an AI-driven world.</p>
-
-
-
-<p class="wp-block-paragraph">As an example, consider the billing story I share at the start of Chapter 1: after research and mapping revealed that customers contesting invoices could still receive late payment warnings, a workshop produced collective outrage at this misalignment. AI couldn’t create that moment, or facilitate the shared recognition of organizational failure and the commitment to change that come from humans confronting evidence together.</p>
-
-
-
-<p class="wp-block-paragraph">I view AI as a complementary tool to human decision making. While it’s possible to have AI create a map with all the needed information, that misses the point: it’s not the artifact (the map), it’s the process (the mapping).</p>
-
-
-
-<h2 class="wp-block-heading">Further Trends</h2>
-
-
-
-<p class="wp-block-paragraph">Apart from the advent of AI, several other trends have shaped this third edition:</p>
-
-
-
-<h3 class="wp-block-heading">Journey management and orchestration</h3>
-
-
-
-<p class="wp-block-paragraph">Journey managers now use real-time data to coordinate diverse experiences across organizations. We’re seeing the emergence of “living maps” that update continually based on behavioral data, feedback, and contextual signals. Given the high costs and technical configuration, journey management remains the purview of an elite few, while mapping is for everyone. Chapter 10 covers experience intelligence platforms and continual mapping practices.</p>
-
-
-
-<h3 class="wp-block-heading">Systems thinking in experience design</h3>
-
-
-
-<p class="wp-block-paragraph">Customer experiences don’t exist in isolation. They’re interconnected with employee experiences, partner ecosystems, supply chains, and broader societal systems. This edition expands significantly on systems mapping approaches and frameworks for visualizing multistakeholder systems and complex interdependencies.</p>
-
-
-
-<h3 class="wp-block-heading">New models for work</h3>
-
-
-
-<p class="wp-block-paragraph">The COVID-19 pandemic accelerated changes in team collaboration. Distributed teams and hybrid work are now the norm. Experience mapping has proven its value not only as a tool for building customer centricity but as a fundamental capability for organizational resilience and adaptation.</p>
-
-
-
-<h3 class="wp-block-heading">Sustainability and regenerative experiences</h3>
-
-
-
-<p class="wp-block-paragraph">People increasingly evaluate experiences based on environmental and social impact, not just convenience and satisfaction. Chapter 13 introduces circular design, helping organizations visualize the environmental footprint of their services.</p>
-
-
-
-<p class="wp-block-paragraph">Each of these challenges requires organizations to step back, visualize their current state, and collectively envision better futures. Experience mapping provides the shared language and visual framework necessary for this work.</p>
-
-
-
-<p class="wp-block-paragraph"><em>Read</em> Mapping Experiences <em>and thousands of other books on the O’Reilly learning platform with a membership. And don’t forget to</em> <em><a href="https://learning.oreilly.com/live-events/beyond-the-book-kyle-stratis-on-ai-agents-with-mcp/0642572472214/" target="_blank" rel="noopener">join us this Friday, December 4</a>, for the next episode of Beyond the Book, where Kyle Stratis will be chatting about</em> AI Agents with MCP<em>.</em></p>
-]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/beyond-the-book-mapping-experiences-third-edition/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 95/100 objects using Memcached
+Object Caching 96/103 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-14 18:10:12 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-15 17:01:44 by W3 Total Cache
 -->
