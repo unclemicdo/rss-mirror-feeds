@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Tue, 15 Dec 2026 17:01:43 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 17:56:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -31,6 +31,164 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Weight-Space Programming: Can AI Agents Improve Without Training?</title>
+		<link>https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/</link>
+				<comments>https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/#respond</comments>
+				<pubDate>Wed, 16 Dec 2026 17:55:49 +0000</pubDate>
+					<dc:creator><![CDATA[Nicole Koenigstein]]></dc:creator>
+						<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Large Language Models (LLMs)]]></category>
+		<category><![CDATA[Machine Learning]]></category>
+		<category><![CDATA[Commentary]]></category>
+
+		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20536</guid>
+
+		
+					<media:content 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Weight-space-programming-image-created-with-Adobe-Firefly.png" 
+				medium="image" 
+				type="image/png" 
+				width="1280" 
+				height="720" 
+			/>
+
+			<media:thumbnail 
+				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Weight-space-programming-image-created-with-Adobe-Firefly-160x160.png" 
+				width="160" 
+				height="160" 
+			/>
+		
+		
+				<description><![CDATA[There has been a lot of noise around weight-space programming (WSP) lately. I admit the idea sounds almost too good if you have spent years fighting optimizers and gradient descent. Take a highly capable reasoning model, let it read the weights of another model, and have it edit those weights directly. No gradient descent, no [&#8230;]]]></description>
+								<content:encoded><![CDATA[
+<p class="wp-block-paragraph">There has been a lot of noise around weight-space programming (WSP) lately. I admit the idea sounds almost too good if you have spent years fighting optimizers and gradient descent. Take a highly capable reasoning model, let it read the weights of another model, and have it edit those weights directly. No gradient descent, no conventional fine-tuning run. The <a href="https://rikiyat.github.io/blog/weight-space-programming/" target="_blank" rel="noopener">original post</a> from MIT CSAIL showed a tiny 0.8B model jumping from about 8% to 48% on MATH-500 after such an edit. A <a href="https://arxiv.org/abs/2611.09382" target="_blank" rel="noopener">follow-up paper</a> takes the idea further, arguing that WSP can achieve substantial performance gains through highly localized interventions. That made me want to look deeper, because the question behind the hype matters to anyone who builds agents.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Can AI agents improve without training?</strong></h3>
+
+
+
+<p class="wp-block-paragraph">The short answer is yes; the long answer is in this article. Harness engineering alone brought the unedited model to 50.7% on MATH-500, matching the released edit while using 62% fewer generated tokens. Combining weight edits with an engineered harness pushed accuracy to 63.2%. To understand those gains, let’s first look at what the editing model actually corrected and then at how I pushed the model’s accuracy further while using fewer tokens.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>What the edit actually fixes</strong></h2>
+
+
+
+<p class="wp-block-paragraph">In my own tests, the published results hold up. I used the released weights and code, and measured 50.0% on MATH-500 for the edited Qwen3.5-0.8B against the 48.1% the authors report. I also ran a control they didn’t publish: a weight change of the same size, applied at the same location in the network, but in a randomly chosen direction rather than the direction selected by the original authors’ LLM editor. It scored 8.8%. The direction that editor found matters. This is a real effect, not a lucky perturbation.</p>
+
+
+
+<p class="wp-block-paragraph">For me, the more interesting question was what the edits actually repair. With thinking switched on, the unedited model scores 7.6%. At first sight, that looks like a model that can’t do math. Look at how it fails and the picture changes: 93% of its answers run into the token limit. While reasoning, it doubts itself, writes &#8220;Wait,&#8221; starts over, and never finishes. So I switched thinking off, and the same unedited model scored 45.1%.</p>
+
+
+
+<p class="wp-block-paragraph">Read those two numbers together. Much of the model’s mathematical ability was already there. With thinking enabled, it repeatedly failed to turn that ability into a finished answer. What the edit repairs is mostly that failure to finish. For an agent engineer, that means wasted tokens and higher inference costs. That made me ask how much I could recover by engineering the execution loop in the harness.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>The harness nobody built</strong></h2>
+
+
+
+<p class="wp-block-paragraph">If the problem is a loop, the first question is what a harness can do about it. So I built the most boring one I could think of. Thinking off, sample an answer, and keep sampling until two answers agree, with at most four attempts. No weights touched, no editor model. I extended the test to three benchmarks: MATH-500, GSM8K, and IFEval. Table 1 shows my results for MATH-500 and GSM8K.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Benchmark</strong></td><td><strong>Released edit, one attempt</strong></td><td><strong>Unedited model, agreement harness</strong></td></tr><tr><td>MATH-500</td><td>50.0% at 21,861 tokens</td><td>50.7% at 8,243 tokens</td></tr><tr><td>GSM8K</td><td>65.8% at 11,812 tokens</td><td>65.1% at 3,029 tokens</td></tr></tbody></table><figcaption class="wp-element-caption">Table 1. A simple harness on the unedited model against the released edit</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">On IFEval, where there is no single answer to agree on, a simple cap on the thinking budget scores 68.3% against the edit’s 65.7%.</p>
+
+
+
+<p class="wp-block-paragraph">So the edit works. But its headline gain was measured against a model that spent most of its token budget failing to finish. For an agent engineer, the practical comparison is also against what the unedited model can achieve with an engineered harness, and that comparison was missing. The original authors acknowledge that fixing loops differs from adding mathematical ability. These experiments show how much that distinction matters in practice. This is why, in the first two chapters of my book <em>Harness</em> <em>Engineering</em>, I explain why harness components matter and how they interact.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Harness first, then the edit</strong></h2>
+
+
+
+<p class="wp-block-paragraph">However, the harness and an edit don’t have to be rivals. I put the same simple harness around the edited model, and MATH-500 goes to 63.2%. That is 13 points above the edit.</p>
+
+
+
+<p class="wp-block-paragraph">The catch is that they also combine expensively: about 73,000 generated tokens per answer, because a third of the attempts still run into the limit. My intuition from working with transformers was that edits to earlier layers might help the model stop sooner. So I restricted the LLM editor to the first two thirds of the layers. The edit it found acts on attention outputs in layers 10 to 15. On full MATH-500, it reached 49.6% at 16,373 generated tokens per answer, compared with the released edit’s 50.0% at 21,861. This is a comparable accuracy but with 25% fewer tokens.</p>
+
+
+
+<p class="wp-block-paragraph">This is where I think weight edits earn their place. If your agent loops or stalls in a procedure, you improve the procedure, the model, or both. I recommend you start with the harness, because it needs no access to the weights, it’s reversible, and you can test it like any other code change. When the harness works but its token bill is the problem, the edit can be the next step if you’re using an open weight model.</p>
+
+
+
+<p class="wp-block-paragraph">Next I applied my edit to the model that already contained the authors’ released edit. I refer to this combination as the stacked edits. With one attempt, the stacked model reached 59.0% at 10,605 tokens, which is 9 points above the released edit while using roughly half the tokens. On the harness side, I also replaced blind resampling with an engineered loop: stop an attempt the moment it repeats itself verbatim, tell the model why the last attempt failed, and start with a small token budget that only grows when needed. Table 2 shows my results on this.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Setup</strong></td><td><strong>MATH-500</strong></td><td><strong>GSM8K</strong></td><td><strong>IFEval</strong></td></tr><tr><td>Released edit, one attempt</td><td>50.0% at 21,861</td><td>65.8% at 11,812</td><td>65.7% at 3,938</td></tr><tr><td>Unedited model, engineered loop</td><td>not run</td><td>68.6% at 3,208</td><td>76.8% at 601</td></tr><tr><td>Released edit, simple harness</td><td>63.2% at 73,193</td><td>not tested</td><td>not tested</td></tr><tr><td>Stacked edits, engineered loop</td><td><strong>63.2% at 23,914</strong></td><td><strong>74.1% at 7,706</strong></td><td><strong>86.3% at 4,370</strong></td></tr></tbody></table><figcaption class="wp-element-caption">Table 2. Accuracy at generated tokens per answer</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">On MATH-500 the combination holds 63.2% at a third of the tokens. On GSM8K and IFEval, it’s the best setup I measured. Under the same loop, the stacked model beats the unedited one by 5.5 and 9.5 points, respectively. Look at the second row too: On those two benchmarks the engineered loop alone, on the unedited model, is already ahead of the released edit. This is why you should improve your harness first, not the model.</p>
+
+
+
+<p class="wp-block-paragraph">These results come from single runs on one small model. The stacked model includes the authors’ released edit, so its gains build on their work. On IFEval, the engineered loop retries until the benchmark’s own checker passes. Those two scores should therefore be read as upper bounds for a harness that should supply its own checks. You can find the harnesses, the edits, and the scripts to rerun these experiments in my <a href="https://github.com/Nicolepcx/radar_wsp_article" target="_blank" rel="noopener">GitHub repository</a>.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Who checks the editor?</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Every team experimenting with WSP should ask who checks the editor’s results. An LLM that edits weights is an agent. It runs experiments, picks a direction, and reports a gain. So I ran the editor myself for three rounds under the original rules, using Fable 5.2 rather than GPT-6 Astra as in the released edits. Then I compared what it reported with what I measured on the full benchmark.</p>
+
+
+
+<p class="wp-block-paragraph">The gains were real in every round. But in the first round, the editor reported a 45-point gain on its practice problems; the full benchmark showed 27. Every round compared its edit with the broken starting model. None compared it with the free alternative of switching thinking off. On MATH-500, all three edits ended up below that alternative. One round also gained on math and quietly lost almost 9 points on instruction following.</p>
+
+
+
+<p class="wp-block-paragraph">None of this is a flaw in the editor model. It’s just a missing harness. The editor defined its own success, chose its own baseline, and checked its own work. I made this point in my last <a href="https://www.oreilly.com/radar/choose-your-coding-harness-by-what-you-need-to-control-not-by-who-built-it/" target="_blank" rel="noopener">Radar article</a>: This is a flawed design. You already know how that ends with coding agents, and it ends the same way with agents that write weights. If you let an LLM edit a model, the evaluation has to live outside the editor. For me that meant a frozen baseline with the cheap alternatives included, held-out problems the editor never sees, a random-direction control, and checks on tasks the edit wasn’t aimed at.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>So, can agents improve without training?</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Yes. But the order matters. So does who verifies the result. Here’s how I’d approach it, using the same reasoning I teach in my Harness Engineering cohort:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Look at how the model fails before you decide where to fix it. A model that hits the token limit on 93% of its answers has a control problem, not a knowledge problem. </li>
+
+
+
+<li>Engineer the harness first. Stop rules, validation, precise feedback, and budgets need no weight access, and you can test and roll them back like any other code change. </li>
+
+
+
+<li>Reach for a weight edit when the harness works and its token bill is the problem. That requires open weights, and it’s where the edit cut my token use to a third at the same accuracy. </li>
+
+
+
+<li>Verify every edit outside the editor, including a comparison against a well-engineered harness on the unedited model.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Weight-space programming is useful. I expect we’ll see much more of it. But it still needs a solid harness. The edit changed what the model does. The harness decided when it stops, what counts as an answer, and whether the improvement was real. Without that control you aren’t programming in weight space; you’re guessing in it.</p>
+]]></content:encoded>
+							<wfw:commentRss>https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+							</item>
+		<item>
 		<title>Your AI Policy Isn’t Governance (Yet)</title>
 		<link>https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/</link>
 				<comments>https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/#respond</comments>
@@ -731,7 +889,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e6d93&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e6d93" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png" alt="Your agent environment" class="wp-image-20516" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10410195&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10410195" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png" alt="Your agent environment" class="wp-image-20516" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -776,7 +934,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e751c&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e751c" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png" alt="Why agent configuration rots" class="wp-image-20517" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10410aad&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10410aad" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png" alt="Why agent configuration rots" class="wp-image-20517" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -809,7 +967,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e7b9b&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e7b9b" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg" alt="What the research actually found" class="wp-image-20518" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10411294&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10411294" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg" alt="What the research actually found" class="wp-image-20518" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -862,7 +1020,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e8334&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e8334" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg" alt="What a context file is for" class="wp-image-20520" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10411b9f&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10411b9f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg" alt="What a context file is for" class="wp-image-20520" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -887,7 +1045,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e8916&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e8916" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg" alt="Two things called doctor" class="wp-image-20521" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d104122b4&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d104122b4" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg" alt="Two things called doctor" class="wp-image-20521" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -940,7 +1098,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b217277e90f8&quot;}" data-wp-interactive="core/image" data-wp-key="6b217277e90f8" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg" alt="Audit on a cadence, then test removal" class="wp-image-20523" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10412c48&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10412c48" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg" alt="Audit on a cadence, then test removal" class="wp-image-20523" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2426,7 +2584,7 @@ https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2172782173f&quot;}" data-wp-interactive="core/image" data-wp-key="6b2172782173f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10442171&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10442171" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2906,7 +3064,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b2172782624d&quot;}" data-wp-interactive="core/image" data-wp-key="6b2172782624d" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10447565&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10447565" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2968,167 +3126,15 @@ GROUP BY 1, 2</code></pre>
 							<wfw:commentRss>https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/feed/</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 							</item>
-		<item>
-		<title>The Scaffolding Under the Speed</title>
-		<link>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/</link>
-				<comments>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/#respond</comments>
-				<pubDate>Thu, 03 Dec 2026 11:54:34 +0000</pubDate>
-					<dc:creator><![CDATA[Sar Haidar]]></dc:creator>
-						<category><![CDATA[AI Agents]]></category>
-		<category><![CDATA[DevOps]]></category>
-		<category><![CDATA[Software Development]]></category>
-		<category><![CDATA[Commentary]]></category>
-
-		<guid isPermaLink="false">https://www.oreilly.com/radar/?p=20419</guid>
-
-		
-					<media:content 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/The-scaffolding-underneath-the-speed-image-created-with-ChatGPT.png" 
-				medium="image" 
-				type="image/png" 
-				width="1755" 
-				height="896" 
-			/>
-
-			<media:thumbnail 
-				url="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/The-scaffolding-underneath-the-speed-image-created-with-ChatGPT-160x160.png" 
-				width="160" 
-				height="160" 
-			/>
-		
-		
-				<description><![CDATA[In early October, I was watching 60 Minutes when Jon Wertheim started interviewing Brendan Foody, the CEO of Mercor. I hadn’t heard of the company. Mercor has assembled “an army of more than 100,000 freelancers,” including winemakers, music producers, and a physician, who are paid $20 to $200 an hour to teach AI models how [&#8230;]]]></description>
-								<content:encoded><![CDATA[
-<p class="wp-block-paragraph">In early October, I was watching <em>60 Minutes</em> when Jon Wertheim started interviewing Brendan Foody, the CEO of <a href="https://www.cbsnews.com/news/will-ai-take-my-job-60-minutes-transcript/" target="_blank" rel="noopener">Mercor</a>. I hadn’t heard of the company. Mercor has assembled “an army of more than 100,000 freelancers,” including winemakers, music producers, and a physician, who are paid <a href="https://www.cbsnews.com/news/artificial-intelligence-trained-to-help-with-careers-60-minutes/" target="_blank" rel="noopener">$20 to $200 an hour</a> to teach AI models how to do their jobs. The physician said that on one project, “We were training the AI to be able to accurately interpret laboratory results.”</p>
-
-
-
-<p class="wp-block-paragraph">The segment got me thinking about my own work. I’m a DevOps engineer. AI now reaches into almost every stage of the software lifecycle I work in. My wife is an executive director in healthcare administration. Her work has, as of now, very little to do with AI. The difference between us is that my profession spent decades building the scaffolding that AI now climbs. Hers, which works in a different way, hasn&#8217;t built it.</p>
-
-
-
-<p class="wp-block-paragraph">The speed we’re seeing from AI in software is not merely the brilliance of the models. It is decades of tooling, automation, and process that developers built for themselves.</p>
-
-
-
-<h2 class="wp-block-heading">The scaffolding</h2>
-
-
-
-<p class="wp-block-paragraph">Watch a coding agent close a GitHub issue and count what it relies on. It clones a repository, reads its history, changes some files, runs the tests, pushes a branch, and waits for the pipeline to go green. Developers built that machinery over decades, well before using AI to generate code made any sense. Each piece fixed a human problem: losing work, shipping broken code, configuring servers by hand, throwing releases over the wall to operations. Solving those problems had a side effect: Software work became something a machine could read, check, and change.</p>
-
-
-
-<p class="wp-block-paragraph">It started with the most basic frustration: losing track of what changed. Version control runs from SCCS <a href="https://en.wikipedia.org/wiki/Version_control" target="_blank" rel="noopener">in 1972</a> through CVS and Subversion to Git in 2005, with <a href="https://en.wikipedia.org/wiki/GitHub" target="_blank" rel="noopener">GitHub</a> arriving in 2008. Every change became recorded, attributed, and reversible. For developers, that meant they could experiment without fear of breaking something for good.</p>
-
-
-
-<p class="wp-block-paragraph">Knowing what changed was only half the problem. A program was assembled from many source files. After every change, someone had to remember which ones to recompile. Stuart Feldman wrote Make at Bell Labs in the mid-1970s (his <a href="https://doi.org/10.1002/spe.4380090402" target="_blank" rel="noopener">1979 paper</a> says it had been “in use on UNIX systems since 1975”) after Steve Johnson came “<a href="http://www.catb.org/esr/writings/taoup/html/ch15s04.html" target="_blank" rel="noopener">storming into my office</a>, cursing the Fates that had caused him to waste a morning debugging a correct program.” The bug had been fixed; the file just hadn’t been recompiled. Feldman’s answer was to let the machine compare what had changed against what had been built. That pattern repeats: A developer gets frustrated, the frustration becomes a tool, and the tool becomes infrastructure.</p>
-
-
-
-<p class="wp-block-paragraph">Make came out of Unix, which gave this whole tradition its shape. Doug McIlroy summed up the <a href="https://en.wikipedia.org/wiki/Unix_philosophy" target="_blank" rel="noopener">Unix philosophy</a> as: “Write programs that do one thing and do it well. Write programs to work together. Write programs to handle text streams, because that is a universal interface.” In 1991 Linus Torvalds announced a free Unix-like system that was “<a href="https://en.wikipedia.org/wiki/History_of_Linux" target="_blank" rel="noopener">just a hobby, won’t be big and professional like gnu</a>.” Linux became the floor nearly everything else stands on. A coding agent works the way a sysadmin does, by typing commands into a shell and reading the text that comes back. The universal interface McIlroy described turned out to be the one a language model speaks natively.</p>
-
-
-
-<p class="wp-block-paragraph">Automating builds raised the next question: Did the thing that was built work? Testing frameworks answered it. As <a href="https://martinfowler.com/bliki/Xunit.html" target="_blank" rel="noopener">Martin Fowler tells it</a>, “JUnit was born on a flight from Zurich to the 1997 OOPSLA in Atlanta,” pair-programmed by Kent Beck and Erich Gamma. Automated tests turned “it works” from an opinion into something a machine could check. Continuous integration, which Fowler’s <a href="https://martinfowler.com/articles/continuousIntegration.html" target="_blank" rel="noopener">2000 essay</a> helped spread, ran those checks on every change. GitHub Actions moved them inside the repository in 2019. That loop of change, test, and fix is the loop an agent runs today. A model can’t understand why a codebase is correct. The tests tell it when it isn’t.</p>
-
-
-
-<p class="wp-block-paragraph">Operations was still handcraft. A server was a physical machine that someone named, racked, and nursed back to health. Virtualization changed that. With <a href="https://en.wikipedia.org/wiki/VMware" target="_blank" rel="noopener">ESX Server in 2001</a>, VMware turned a server into a file that could be copied. In 2006 Amazon launched EC2, which cut “<a href="https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/" target="_blank" rel="noopener">the time required to obtain and boot new server instances to minutes</a>.”</p>
-
-
-
-<p class="wp-block-paragraph">The habits took longer to change than the hardware. Randy Bias popularized Bill Baker’s analogy of <a href="https://cloudscaling.com/blog/cloud-computing/the-history-of-pets-vs-cattle/" target="_blank" rel="noopener">pets and cattle</a>: Pets are “manually built, managed, and ‘hand fed’”; cattle are “built using automated tools and are designed for failure.” Fowler warned that a hand-configured server becomes “<a href="https://martinfowler.com/bliki/SnowflakeServer.html" target="_blank" rel="noopener">a unique snowflake</a>—good for a ski resort, bad for a data center.” The cure was to describe servers in code, with tools like <a href="https://en.wikipedia.org/wiki/Infrastructure_as_code" target="_blank" rel="noopener">Puppet, Chef, Ansible and Terraform</a>. Once infrastructure was code, it could be versioned, reviewed, and tested like any other software.</p>
-
-
-
-<p class="wp-block-paragraph">Cloud migrations did the rest. Moving to the cloud forced every team to write down what had only ever lived in someone’s head: which services talk to which, what each one needs to start, what breaks if it moves. Many teams used the move to break monoliths into smaller services with defined interfaces.</p>
-
-
-
-<p class="wp-block-paragraph">Developers and operations still worked on opposite sides of a wall. DevOps took it down. In 2009 Patrick Debois, a sysadmin frustrated by that wall, <a href="https://developer.hpe.com/blog/celebrate-the-beginning-of-devops" target="_blank" rel="noopener">organized the first devopsdays</a> in Ghent. The same year, John Allspaw and Paul Hammond showed how Flickr managed “<a href="https://www.slideshare.net/slideshow/10-deploys-per-day-dev-and-ops-cooperation-at-flickr/1628368" target="_blank" rel="noopener">10+ Deploys Per Day</a>” at O’Reilly’s Velocity conference. DevOps joined the two halves into one pipeline, wrote operations knowledge down, automated it and, with the <a href="https://en.wikipedia.org/wiki/DevOps" target="_blank" rel="noopener">DORA metrics</a>, measured it. By the late 2010s, the whole path from a line of code to a running service was text: versioned, tested, and measured.</p>
-
-
-
-<p class="wp-block-paragraph">Much of that text was also public. Decades of <a href="https://en.wikipedia.org/wiki/Open_source" target="_blank" rel="noopener">open source</a> had put millions of working projects in the open. OpenAI trained Codex on code from <a href="https://ar5iv.labs.arxiv.org/html/2107.03374" target="_blank" rel="noopener">54 million public GitHub repositories</a> and graded it with unit tests. <a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener">SWE-bench</a>, the benchmark for coding agents, counts a fix only if it passes the repository’s own “<a href="https://www.swebench.com/original.html" target="_blank" rel="noopener">Fail-to-Pass</a>” tests.</p>
-
-
-
-<p class="wp-block-paragraph">Monthly questions on Stack Overflow, meanwhile, are down <a href="https://en.wikipedia.org/wiki/Stack_Overflow" target="_blank" rel="noopener">more than 99% from their 2014 peak</a>, partly because people now ask the models instead. The machines are drinking from a well they’ve stopped refilling.</p>
-
-
-
-<p class="wp-block-paragraph">AI codes fast because developers spent decades making their own work legible to machines.</p>
-
-
-
-<h2 class="wp-block-heading">Where the scaffolding was never built</h2>
-
-
-
-<p class="wp-block-paragraph">Mercor’s own research shows the other side. Its <a href="https://www.mercor.com/research/labor-index/benchmark-map/" target="_blank" rel="noopener">Benchmark Map</a> checks 29 AI benchmarks, the test suites labs use to measure their models, against the Department of Labor’s 923 occupations. It finds that “90% of American working hours are spent on tasks with little or no coverage.” Benchmarks cover 29 of 36 computer and math occupations and 12 of 89 healthcare practitioner occupations. That isn’t a ranking of what AI is good at. It’s a map of where the scaffolding exists. Where AI doesn’t “perform,” it’s mostly because those fields never built the tooling and automation the software industry did, partly because so much of their work happens in the physical world and between people. My wife’s work isn’t missing AI because it’s simple. It’s missing AI because no one ever turned it into a pipeline.</p>
-
-
-
-<p class="wp-block-paragraph">Under software there’s a second layer of scaffolding: the internet itself, and the Linux machines it runs on. Writing code and having AI agents running around doing things is comparatively easy because the whole environment is already digital. Every resource has an address, every action is an API call, and every mistake leaves a log. The physical world offers none of that. Self-driving cars show what that costs.</p>
-
-
-
-<p class="wp-block-paragraph">In 2004 DARPA ran its first <a href="https://en.wikipedia.org/wiki/DARPA_Grand_Challenge" target="_blank" rel="noopener">Grand Challenge</a>, a 150-mile autonomous race across the Mojave Desert. No vehicle finished; the best got 7.32 miles before it got hung up on a rock. Google started its self-driving project in 2009. <a href="https://en.wikipedia.org/wiki/Waymo" target="_blank" rel="noopener">Waymo</a>, as it became, didn’t offer public rides without a safety driver until October 2020. By June 2026 it was delivering 500,000 paid rides a week. Driving took more than two decades to get from a desert rock to a robotaxi you can hail. Software went from Codex in 2021 to agents that close real GitHub issues in a few years.</p>
-
-
-
-<p class="wp-block-paragraph">A big part of the delay was data. A codebase comes with its own history. A road doesn’t. Every edge case has to be met in the physical world and recorded by a vehicle that happened to be there. Tesla’s answer was to sell cars to the people who would collect that data. Since 2016 its cars have run Autopilot in “<a href="https://spectrum.ieee.org/tesla-autopilot-data-deluge" target="_blank" rel="noopener">shadow mode</a>,” predicting what to do alongside the human driver and capturing a snapshot when the two disagree. “Essentially everyone’s training the network all the time,” Elon Musk said in 2019. Andrej Karpathy admitted, “I’m not exactly sure how you build out a dataset like this without the fleet.” Mercor pays experts to teach its clients’ models. Tesla got its drivers to pay for the privilege.</p>
-
-
-
-<h2 class="wp-block-heading">Fitted to the machine’s mold</h2>
-
-
-
-<p class="wp-block-paragraph">The obvious fix is to let AI build the missing scaffolding. If healthcare administration, plant operations, and legal support lack the structure that made software tractable, have the models write it: the standard operating procedures, the checklists, the intake workflows. It’s fast, it’s cheap, and it looks like progress.</p>
-
-
-
-<p class="wp-block-paragraph">The products already exist. <a href="https://scribe.com/" target="_blank" rel="noopener">Scribe</a> promises to “automatically capture how work gets done” and to “discover and improve workflows with AI.” <a href="https://www.harvey.ai/en-US/blog/introducing-workflow-builder" target="_blank" rel="noopener">Harvey’s Agent Builder</a> turns a law firm’s “best practices into one-click, guided experiences.” Siemens has announced an <a href="https://assets.new.siemens.com/siemens/assets/api/uuid:ce0ea29d-0431-4b8f-96c9-47d986eb4624/HQDIPR202505097159EN.pdf" target="_blank" rel="noopener">Operations Copilot</a> for the shop floor that will “provide machine instructions and operator guidance,” under the banner of “automating automation.”</p>
-
-
-
-<p class="wp-block-paragraph">Software’s scaffolding was built by the people who did the work. This scaffolding would be built for them.</p>
-
-
-
-<p class="wp-block-paragraph">If AI develops the structure with minimal feedback or instruction from humans, it will develop it as it best sees it, and we humans will then have to fit into that AI-defined structure. The structure will be fluent, consistent, and plausible. It will also miss what Michael Polanyi meant in 1966 when he wrote that “<a href="https://en.wikipedia.org/wiki/Tacit_knowledge" target="_blank" rel="noopener">we can know more than we can tell</a>.” The plant operator who hears that a pump sounds wrong and the healthcare administrator who knows which approval actually matters both carry knowledge that never made it into a document, and so never made it into the training data. Lisanne Bainbridge saw the consequence in “<a href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf" target="_blank" rel="noopener">Ironies of Automation</a>” (1983): “The designer who tries to eliminate the operator still leaves the operator to do the tasks which the designer cannot think how to automate.”</p>
-
-
-
-<p class="wp-block-paragraph">I’ve argued <a href="https://www.oreilly.com/radar/soloists-copy-pasters-and-tourists/" target="_blank" rel="noopener">before on Radar</a> that structure is now the scarce part of software work. Software’s history shows that the structure worth having is built from the inside. No two engineering teams run the same pipeline. Branching rules, review habits, deploy windows, the check someone added after an outage nobody wants to repeat: Every team’s scaffolding carries its own history. Git doesn’t tell you how to work. It records how you do.</p>
-
-
-
-<p class="wp-block-paragraph">A model asked to write a process from scratch has none of that history. Ask it for a hospital discharge workflow and you’ll get a reasonable one: the version in the textbook, not the one at your hospital, with its staffing, its patients, and the step that exists because of something that went wrong years ago. Roll the same tool out across a thousand organizations and you get a thousand copies of the same reasonable process, with the local knowledge that made each one work quietly written out.</p>
-
-
-
-<p class="wp-block-paragraph">Some work shouldn’t be scaffolded at all. Not every gap in Mercor’s map is a pipeline waiting to be built. A nurse sitting with a frightened family, a manager telling someone their job is changing, a director talking a department through a hard quarter: In those moments the human contact isn’t overhead to automate away. It is the work. A process can make room for that conversation or route around it. A tool sold on efficiency will drift toward routing around it unless someone decides otherwise.</p>
-
-
-
-<p class="wp-block-paragraph">So lead it. Let AI do the typing, the formatting, even the first draft. The people who do the work decide what goes in and what stays between people, and they keep the right to change it. Version the process the way developers version code, so it can be argued with. The intricacies that make a process yours are exactly what a model will smooth away if no one is there to put them back.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://www.oreilly.com/radar/the-scaffolding-under-the-speed/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
 	</channel>
 </rss>
 
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 96/103 objects using Memcached
+Object Caching 97/99 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-15 17:01:44 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-16 17:57:24 by W3 Total Cache
 -->

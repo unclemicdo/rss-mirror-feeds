@@ -5,7 +5,15 @@
     <link>https://www.anthropic.com/news</link>
     <description>News and announcements from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:48:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:22:45 +0000</lastBuildDate>
+    <item>
+      <title>Advancing the Model Hardware Standard with Arm</title>
+      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+      <description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>News</category>
+    </item>
     <item>
       <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
       <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
