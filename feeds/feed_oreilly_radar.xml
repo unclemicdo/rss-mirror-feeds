@@ -15,7 +15,7 @@
 	<atom:link href="https://www.oreilly.com/radar/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.oreilly.com/radar</link>
 	<description>Now, next, and beyond: Tracking need-to-know trends at the intersection of business and technology</description>
-	<lastBuildDate>Wed, 16 Dec 2026 17:56:09 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 13:32:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -105,7 +105,7 @@
 
 
 
-<p class="wp-block-paragraph">So the edit works. But its headline gain was measured against a model that spent most of its token budget failing to finish. For an agent engineer, the practical comparison is also against what the unedited model can achieve with an engineered harness, and that comparison was missing. The original authors acknowledge that fixing loops differs from adding mathematical ability. These experiments show how much that distinction matters in practice. This is why, in the first two chapters of my book <em>Harness</em> <em>Engineering</em>, I explain why harness components matter and how they interact.</p>
+<p class="wp-block-paragraph">So the edit works. But its headline gain was measured against a model that spent most of its token budget failing to finish. For an agent engineer, the practical comparison is also against what the unedited model can achieve with an engineered harness, and that comparison was missing. The original authors acknowledge that fixing loops differs from adding mathematical ability. These experiments show how much that distinction matters in practice. This is why, in the first two chapters of my book <a href="https://learning.oreilly.com/library/view/harness-engineering/0642572422783/" target="_blank" rel="noopener"><em>Harness</em> <em>Engineering</em></a>, I explain why harness components matter and how they interact.</p>
 
 
 
@@ -141,6 +141,12 @@
 
 
 
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>If you’d like to learn more about how harness engineering matters helps you improve your agent’s reliability and efficiency, join Nicole for a free 30-minute live lesson on January 20.</em> <em><a href="https://www.oreilly.com/live/live-lesson-build-more-reliable-agents-by-engineering-the-harness.html" target="_blank" rel="noopener">Save your spot here</a>.</em></p>
+</blockquote>
+
+
+
 <h2 class="wp-block-heading"><strong>Who checks the editor?</strong></h2>
 
 
@@ -161,20 +167,20 @@
 
 
 
-<p class="wp-block-paragraph">Yes. But the order matters. So does who verifies the result. Here’s how I’d approach it, using the same reasoning I teach in my Harness Engineering cohort:</p>
+<p class="wp-block-paragraph">Yes. But the order matters. So does who verifies the result. Here’s how I’d approach it, using the same reasoning I teach in my <a href="https://www.oreilly.com/live/intensive-harness-engineering.html" target="_blank" rel="noopener">Harness Engineering cohort</a>:</p>
 
 
 
 <ul class="wp-block-list">
-<li>Look at how the model fails before you decide where to fix it. A model that hits the token limit on 93% of its answers has a control problem, not a knowledge problem. </li>
+<li>Look at how the model fails before you decide where to fix it. A model that hits the token limit on 93% of its answers has a control problem, not a knowledge problem.&nbsp;</li>
 
 
 
-<li>Engineer the harness first. Stop rules, validation, precise feedback, and budgets need no weight access, and you can test and roll them back like any other code change. </li>
+<li>Engineer the harness first. Stop rules, validation, precise feedback, and budgets need no weight access, and you can test and roll them back like any other code change.&nbsp;</li>
 
 
 
-<li>Reach for a weight edit when the harness works and its token bill is the problem. That requires open weights, and it’s where the edit cut my token use to a third at the same accuracy. </li>
+<li>Reach for a weight edit when the harness works and its token bill is the problem. That requires open weights, and it’s where the edit cut my token use to a third at the same accuracy.&nbsp;</li>
 
 
 
@@ -889,7 +895,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10410195&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10410195" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png" alt="Your agent environment" class="wp-image-20516" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b7c4d50&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b7c4d50" class="aligncenter size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png" alt="Your agent environment" class="wp-image-20516" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-45.png 2048w" sizes="(max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -934,7 +940,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10410aad&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10410aad" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png" alt="Why agent configuration rots" class="wp-image-20517" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b7c556c&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b7c556c" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="900" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png" alt="Why agent configuration rots" class="wp-image-20517" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1600x900.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-300x169.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-768x432.png 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46-1536x864.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-46.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -967,7 +973,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10411294&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10411294" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg" alt="What the research actually found" class="wp-image-20518" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b7c5c22&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b7c5c22" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg" alt="What the research actually found" class="wp-image-20518" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-5-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1020,7 +1026,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10411b9f&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10411b9f" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg" alt="What a context file is for" class="wp-image-20520" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b7c6433&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b7c6433" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg" alt="What a context file is for" class="wp-image-20520" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-7-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1045,7 +1051,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d104122b4&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d104122b4" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg" alt="Two things called doctor" class="wp-image-20521" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b7c6a73&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b7c6a73" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg" alt="Two things called doctor" class="wp-image-20521" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-768x432.jpeg 768w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-8-300x169.jpeg 300w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -1098,7 +1104,7 @@
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10412c48&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10412c48" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg" alt="Audit on a cadence, then test removal" class="wp-image-20523" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b7c73c8&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b7c73c8" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1456" height="819" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg" alt="Audit on a cadence, then test removal" class="wp-image-20523" style="aspect-ratio:1.7777777777777777" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.jpeg 1456w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x169.jpeg 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-768x432.jpeg 768w" sizes="auto, (max-width: 1456px) 100vw, 1456px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -2584,7 +2590,7 @@ https://en.wikipedia.org/wiki/Ireland_unfree_shall_never_be_at_peace" class="wp-
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10442171&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10442171" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b80246b&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b80246b" class="aligncenter size-full wp-lightbox-container"><img loading="lazy" decoding="async" width="1344" height="508" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png" alt="Trust rises at every boundary between raw data and an agent" class="wp-image-20433" style="aspect-ratio:2.6422018348623855" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11.png 1344w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-300x113.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-11-767x290.png 767w" sizes="auto, (max-width: 1344px) 100vw, 1344px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3064,7 +3070,7 @@ GROUP BY 1, 2</code></pre>
 
 
 <div class="wp-block-image">
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b22d10447565&quot;}" data-wp-interactive="core/image" data-wp-key="6b22d10447565" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b23e4b80742c&quot;}" data-wp-interactive="core/image" data-wp-key="6b23e4b80742c" class="aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1600" height="683" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png" alt="Task success rate" class="wp-image-20425" style="aspect-ratio:2.337078651685393" srcset="https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1600x683.png 1600w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-766x327.png 766w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-300x128.png 300w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10-1536x656.png 1536w, https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-10.png 2048w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -3132,9 +3138,9 @@ GROUP BY 1, 2</code></pre>
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 97/99 objects using Memcached
+Object Caching 97/105 objects using Memcached
 Page Caching using Disk: Enhanced (Page is feed) 
 Minified using Memcached
 
-Served from: www.oreilly.com @ 2026-12-16 17:57:24 by W3 Total Cache
+Served from: www.oreilly.com @ 2026-12-17 13:33:44 by W3 Total Cache
 -->
